@@ -1,1 +1,509 @@
-{}
+{
+  "schema": "sylva-atlas-transfer/v1",
+  "sites": 187,
+  "counts": [
+    56,
+    51,
+    54,
+    0,
+    26
+  ],
+  "results": [
+    {
+      "layout": "current",
+      "timing": "reference",
+      "mode": "normal",
+      "year": {
+        "days": 365,
+        "food": 0.47368225850112006,
+        "fiber": 0.9064741634261086,
+        "jointDays": 144,
+        "minStructure": 0.2643555799067703
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.8143930088553438,
+        "fiber": 1.0000000000000009,
+        "jointDays": 132,
+        "minStructure": 0.2643555799067703
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.11835157088303772,
+        "fiber": 0.7939898074960268,
+        "jointDays": 7,
+        "minStructure": 0.27491452171974545
+      },
+      "recoveryDays": 173,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 4.921275831293315e-9,
+      "disturbanceEvap": 394.1860388688142,
+      "disturbanceOutflow": 47.731579681600124
+    },
+    {
+      "layout": "current",
+      "timing": "reference",
+      "mode": "drought",
+      "year": {
+        "days": 365,
+        "food": 0.2782424476986289,
+        "fiber": 0.580013906271588,
+        "jointDays": 67,
+        "minStructure": 0.06861453382539076
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.42532459763328356,
+        "fiber": 0.9148799048639875,
+        "jointDays": 55,
+        "minStructure": 0.10554024617005325
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.03043998843437894,
+        "fiber": 0.0879613253575291,
+        "jointDays": 5,
+        "minStructure": 0.06861453382539076
+      },
+      "recoveryDays": 175,
+      "peakError": 5.115907697472721e-13,
+      "waterError": 3.3215883377124555e-9,
+      "disturbanceEvap": 244.25843242107635,
+      "disturbanceOutflow": 0.1489958030588241
+    },
+    {
+      "layout": "current",
+      "timing": "reference",
+      "mode": "cold",
+      "year": {
+        "days": 365,
+        "food": 0.592955437275949,
+        "fiber": 0.9034968264550975,
+        "jointDays": 195,
+        "minStructure": 0.2748703904138227
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 1.0000000000000018,
+        "fiber": 0.9939626222532282,
+        "jointDays": 172,
+        "minStructure": 0.2996295649564074
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.17460408114289755,
+        "fiber": 0.7731533663153808,
+        "jointDays": 18,
+        "minStructure": 0.2876646309698873
+      },
+      "recoveryDays": 173,
+      "peakError": 7.389644451905042e-13,
+      "waterError": 5.320089258020744e-9,
+      "disturbanceEvap": 322.6539465193896,
+      "disturbanceOutflow": 85.80708564495797
+    },
+    {
+      "layout": "current",
+      "timing": "reference",
+      "mode": "heat",
+      "year": {
+        "days": 365,
+        "food": 0.2963909205578117,
+        "fiber": 0.7148959496945057,
+        "jointDays": 28,
+        "minStructure": 0.0731186774077763
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.44127530186430836,
+        "fiber": 0.9168121191855749,
+        "jointDays": 14,
+        "minStructure": 0.0731186774077763
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.1217567794004473,
+        "fiber": 0.44352379040581524,
+        "jointDays": 12,
+        "minStructure": 0.14621407680199186
+      },
+      "recoveryDays": 170,
+      "peakError": 5.684341886080801e-13,
+      "waterError": 3.874447429552674e-9,
+      "disturbanceEvap": 473.5334751334299,
+      "disturbanceOutflow": 20.998042693937123
+    },
+    {
+      "layout": "current",
+      "timing": "shifted",
+      "mode": "normal",
+      "year": {
+        "days": 365,
+        "food": 0.47368225850112006,
+        "fiber": 0.9064741634261086,
+        "jointDays": 144,
+        "minStructure": 0.2643555799067703
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.429892529827507,
+        "fiber": 1.0000000000000009,
+        "jointDays": 62,
+        "minStructure": 0.2643555799067703
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.5028520499108728,
+        "fiber": 0.7939898074960261,
+        "jointDays": 77,
+        "minStructure": 0.2731627855361122
+      },
+      "recoveryDays": 83,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 4.921275831293315e-9,
+      "disturbanceEvap": 257.55353066199837,
+      "disturbanceOutflow": 11.0259334086129
+    },
+    {
+      "layout": "current",
+      "timing": "shifted",
+      "mode": "drought",
+      "year": {
+        "days": 365,
+        "food": 0.46060810520396295,
+        "fiber": 0.8510693735626705,
+        "jointDays": 142,
+        "minStructure": 0.12890691319197142
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.4033810523082713,
+        "fiber": 0.970984731665808,
+        "jointDays": 60,
+        "minStructure": 0.147584175896166
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.4757278395641766,
+        "fiber": 0.6575831523615208,
+        "jointDays": 78,
+        "minStructure": 0.12246315422479975
+      },
+      "recoveryDays": 83,
+      "peakError": 5.115907697472721e-13,
+      "waterError": 4.001776687800884e-9,
+      "disturbanceEvap": 221.46364606496013,
+      "disturbanceOutflow": 0
+    },
+    {
+      "layout": "current",
+      "timing": "shifted",
+      "mode": "cold",
+      "year": {
+        "days": 365,
+        "food": 0.4773048524448714,
+        "fiber": 0.8678061420574069,
+        "jointDays": 160,
+        "minStructure": 0.23964382835743786
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.43723834532455763,
+        "fiber": 1.0000000000000009,
+        "jointDays": 78,
+        "minStructure": 0.2597529783435541
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.46951871657753946,
+        "fiber": 0.6627482891232871,
+        "jointDays": 75,
+        "minStructure": 0.22526293731309874
+      },
+      "recoveryDays": 82,
+      "peakError": 6.252776074688882e-13,
+      "waterError": 5.632273314404301e-9,
+      "disturbanceEvap": 235.00242754974943,
+      "disturbanceOutflow": 32.24826387274106
+    },
+    {
+      "layout": "current",
+      "timing": "shifted",
+      "mode": "heat",
+      "year": {
+        "days": 365,
+        "food": 0.45628601224263854,
+        "fiber": 0.9064741634261086,
+        "jointDays": 89,
+        "minStructure": 0.13993232884841952
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.39461680824780965,
+        "fiber": 1.0000000000000009,
+        "jointDays": 7,
+        "minStructure": 0.13993232884841952
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.5084076054664284,
+        "fiber": 0.7659431289079784,
+        "jointDays": 78,
+        "minStructure": 0.27043981365022474
+      },
+      "recoveryDays": 83,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 4.015646482002921e-9,
+      "disturbanceEvap": 330.957199612493,
+      "disturbanceOutflow": 0
+    },
+    {
+      "layout": "combined",
+      "timing": "reference",
+      "mode": "normal",
+      "year": {
+        "days": 365,
+        "food": 0.5015155251263909,
+        "fiber": 0.9056674101745995,
+        "jointDays": 154,
+        "minStructure": 0.22729135523915694
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.870830766729993,
+        "fiber": 1.0000000000000009,
+        "jointDays": 143,
+        "minStructure": 0.2644938282985831
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.11835349255407765,
+        "fiber": 0.7923654396730153,
+        "jointDays": 6,
+        "minStructure": 0.22733583913325578
+      },
+      "recoveryDays": 174,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 5.117840373713989e-9,
+      "disturbanceEvap": 392.5632207339904,
+      "disturbanceOutflow": 48.19614938011068
+    },
+    {
+      "layout": "combined",
+      "timing": "reference",
+      "mode": "drought",
+      "year": {
+        "days": 365,
+        "food": 0.31136122059683347,
+        "fiber": 0.5887903402882301,
+        "jointDays": 76,
+        "minStructure": 0.06988367719576263
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.4924818577886032,
+        "fiber": 0.9343444302548949,
+        "jointDays": 65,
+        "minStructure": 0.10828801932845539
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.03128713784502006,
+        "fiber": 0.09202174861552012,
+        "jointDays": 5,
+        "minStructure": 0.06986664695551865
+      },
+      "recoveryDays": 175,
+      "peakError": 5.684341886080801e-13,
+      "waterError": 3.4134473025915213e-9,
+      "disturbanceEvap": 244.1961133303787,
+      "disturbanceOutflow": 0.12372472680686997
+    },
+    {
+      "layout": "combined",
+      "timing": "reference",
+      "mode": "cold",
+      "year": {
+        "days": 365,
+        "food": 0.5929639214128297,
+        "fiber": 0.9018216068114907,
+        "jointDays": 193,
+        "minStructure": 0.22729135523915694
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 1.0000000000000018,
+        "fiber": 0.9922015654025856,
+        "jointDays": 171,
+        "minStructure": 0.2797876008904341
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.17462128508712768,
+        "fiber": 0.7649110267667911,
+        "jointDays": 17,
+        "minStructure": 0.22485665739478833
+      },
+      "recoveryDays": 174,
+      "peakError": 7.958078640513122e-13,
+      "waterError": 5.53370682609966e-9,
+      "disturbanceEvap": 323.0499536987645,
+      "disturbanceOutflow": 86.27448027389289
+    },
+    {
+      "layout": "combined",
+      "timing": "reference",
+      "mode": "heat",
+      "year": {
+        "days": 365,
+        "food": 0.30041348619695085,
+        "fiber": 0.719242854209304,
+        "jointDays": 26,
+        "minStructure": 0.07315602887065524
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.4499815067697401,
+        "fiber": 0.928862916041936,
+        "jointDays": 14,
+        "minStructure": 0.07315602887065524
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.1214369293876064,
+        "fiber": 0.43905215244780815,
+        "jointDays": 10,
+        "minStructure": 0.14625833054979284
+      },
+      "recoveryDays": 171,
+      "peakError": 6.252776074688882e-13,
+      "waterError": 3.994728103862144e-9,
+      "disturbanceEvap": 472.33133757813516,
+      "disturbanceOutflow": 21.323523973923272
+    },
+    {
+      "layout": "combined",
+      "timing": "shifted",
+      "mode": "normal",
+      "year": {
+        "days": 365,
+        "food": 0.5015155251263909,
+        "fiber": 0.9056674101745995,
+        "jointDays": 154,
+        "minStructure": 0.22729135523915694
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.43749085464948756,
+        "fiber": 1.0000000000000009,
+        "jointDays": 73,
+        "minStructure": 0.2644938282985831
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.5516934046345805,
+        "fiber": 0.7923654396730153,
+        "jointDays": 76,
+        "minStructure": 0.22733583913325578
+      },
+      "recoveryDays": 84,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 5.117840373713989e-9,
+      "disturbanceEvap": 256.75151003274846,
+      "disturbanceOutflow": 11.916148983877179
+    },
+    {
+      "layout": "combined",
+      "timing": "shifted",
+      "mode": "drought",
+      "year": {
+        "days": 365,
+        "food": 0.4900925268985456,
+        "fiber": 0.8589175021398335,
+        "jointDays": 152,
+        "minStructure": 0.1382839804451813
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.4143275526874677,
+        "fiber": 0.9885349087072819,
+        "jointDays": 71,
+        "minStructure": 0.1586552348208861
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.49982174688056985,
+        "fiber": 0.6545787235310688,
+        "jointDays": 84,
+        "minStructure": 0.1304219218448038
+      },
+      "recoveryDays": 83,
+      "peakError": 6.252776074688882e-13,
+      "waterError": 4.065213943249546e-9,
+      "disturbanceEvap": 222.8741670657696,
+      "disturbanceOutflow": 0
+    },
+    {
+      "layout": "combined",
+      "timing": "shifted",
+      "mode": "cold",
+      "year": {
+        "days": 365,
+        "food": 0.5032819937578832,
+        "fiber": 0.8657328961088583,
+        "jointDays": 160,
+        "minStructure": 0.19774385264513122
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.441072860485569,
+        "fiber": 1.0000000000000009,
+        "jointDays": 79,
+        "minStructure": 0.2231962474810924
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.540401814347299,
+        "fiber": 0.6576459246984256,
+        "jointDays": 74,
+        "minStructure": 0.17356029941610213
+      },
+      "recoveryDays": 83,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 5.798597157991026e-9,
+      "disturbanceEvap": 236.14040520402023,
+      "disturbanceOutflow": 30.926802121984792
+    },
+    {
+      "layout": "combined",
+      "timing": "shifted",
+      "mode": "heat",
+      "year": {
+        "days": 365,
+        "food": 0.4840948794002207,
+        "fiber": 0.9056674101745995,
+        "jointDays": 89,
+        "minStructure": 0.14000209726246804
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.4021656563714231,
+        "fiber": 1.0000000000000009,
+        "jointDays": 8,
+        "minStructure": 0.14000209726246804
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.550059417706476,
+        "fiber": 0.7681533606553781,
+        "jointDays": 75,
+        "minStructure": 0.2441180901682185
+      },
+      "recoveryDays": 84,
+      "peakError": 5.684341886080801e-13,
+      "waterError": 4.2234660213580355e-9,
+      "disturbanceEvap": 329.97418651420026,
+      "disturbanceOutflow": 0
+    }
+  ]
+}
