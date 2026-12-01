@@ -1,10 +1,10 @@
 // Conservative, dimensionless soil/surface-water network. No extra rain for any guild.
-export function createHydrology(plots,{routing=true,facilitation=true,sedgeRetention=true,spacing=1.55}={}){
+export function createHydrology(plots,{routing=true,facilitation=true,sedgeRetention=true,understoryRetention=true,spacing=1.55}={}){
  const n=plots.length, neighbors=plots.map((p,i)=>plots.map((q,j)=>({j,d:Math.hypot(p.x-q.x,p.z-q.z)})).filter(q=>q.j!==i&&q.d<=spacing).map(q=>q.j));
  const surface=new Float64Array(n),delta=new Float64Array(n);
  const sum=()=>plots.reduce((a,p,i)=>a+p.water+surface[i],0);
  const initial=sum();let rain=0,evap=0,outflow=0,transfer=0,peakError=0;
- const retention=p=>facilitation&&p.guild>=3&&(p.guild!==3||sedgeRetention)?Math.min(1,p.biomass):0;
+ const retention=p=>Math.min(1,(facilitation&&p.guild>=3&&(p.guild!==3||sedgeRetention)?p.biomass:0)+(understoryRetention?(p.understory??0):0));
  function step(climates){
   delta.fill(0);
   for(let i=0;i<n;i++){
@@ -12,7 +12,7 @@ export function createHydrology(plots,{routing=true,facilitation=true,sedgeReten
    rain+=c.rain;surface[i]+=c.rain;
    const infiltrate=Math.min(surface[i],1-p.water,.035+.035*r);
    surface[i]-=infiltrate;p.water+=infiltrate;
-   const demand=.009*Math.max(.2,(c.temp+10)/25)*(1-.45*r);
+   const demand=.009*Math.max(.2,(c.temp+10)/25)*(1-.45*r)+(p.understory??0)*.004;
    const e=Math.min(p.water,demand);p.water-=e;evap+=e;
    const se=Math.min(surface[i],.004*(1-.5*r));surface[i]-=se;evap+=se;
    const overflow=Math.max(0,surface[i]-(.025+.45*r));
