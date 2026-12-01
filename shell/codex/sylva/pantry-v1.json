@@ -1,1 +1,3085 @@
-{}
+{
+  "schema": "sylva-pantry/v1",
+  "sites": 187,
+  "days": 1460,
+  "replacementSites": [
+    1,
+    2,
+    7,
+    9,
+    13,
+    15,
+    19,
+    20,
+    25,
+    26,
+    32,
+    33,
+    38,
+    39,
+    44,
+    46,
+    50,
+    52,
+    56,
+    58,
+    62,
+    64,
+    68,
+    70,
+    74,
+    76,
+    80,
+    82,
+    86,
+    88,
+    92,
+    94,
+    98,
+    100,
+    104,
+    106
+  ],
+  "results": [
+    {
+      "layout": "current",
+      "timing": "reference",
+      "mode": "normal",
+      "year": {
+        "days": 365,
+        "food": 0.47368225850112006,
+        "fiber": 0.9064741634261086,
+        "foodDays": 157,
+        "jointDays": 144,
+        "minStructure": 0.2643555799067703
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.8143930088553438,
+        "fiber": 1.0000000000000009,
+        "foodDays": 132,
+        "jointDays": 132,
+        "minStructure": 0.2643555799067703
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.11835157088303772,
+        "fiber": 0.7939898074960268,
+        "foodDays": 20,
+        "jointDays": 7,
+        "minStructure": 0.27491452171974545
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.40217391304347844,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.2748703904138227
+        },
+        {
+          "days": 91,
+          "food": 0.7858611976259029,
+          "fiber": 0.9999999999999984,
+          "foodDays": 71,
+          "jointDays": 71,
+          "minStructure": 0.26477511392057745
+        },
+        {
+          "days": 91,
+          "food": 0.7069189980853541,
+          "fiber": 0.9999999999999984,
+          "foodDays": 49,
+          "jointDays": 49,
+          "minStructure": 0.2643555799067703
+        },
+        {
+          "days": 91,
+          "food": 0.0005607312437814268,
+          "fiber": 0.9999999999999984,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.30966310842157174
+        }
+      ],
+      "recoveryDays": 173,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 4.921275831293315e-9,
+      "counts": [
+        56,
+        51,
+        54,
+        0,
+        26,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "layout": "current",
+      "timing": "reference",
+      "mode": "drought",
+      "year": {
+        "days": 365,
+        "food": 0.2782424476986289,
+        "fiber": 0.580013906271588,
+        "foodDays": 80,
+        "jointDays": 67,
+        "minStructure": 0.06861453382539076
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.42532459763328356,
+        "fiber": 0.9148799048639875,
+        "foodDays": 55,
+        "jointDays": 55,
+        "minStructure": 0.10554024617005325
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.03043998843437894,
+        "fiber": 0.0879613253575291,
+        "foodDays": 5,
+        "jointDays": 5,
+        "minStructure": 0.06861453382539076
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.40217391304347844,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.2748703904138227
+        },
+        {
+          "days": 91,
+          "food": 0.6768053995109319,
+          "fiber": 0.9999999999999984,
+          "foodDays": 43,
+          "jointDays": 43,
+          "minStructure": 0.23735025697786444
+        },
+        {
+          "days": 91,
+          "food": 0.03262801148212692,
+          "fiber": 0.6777884962148399,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.09065638115994079
+        },
+        {
+          "days": 91,
+          "food": 5.825234222799461e-7,
+          "fiber": 0.012782999813747647,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.06861453382539076
+        }
+      ],
+      "recoveryDays": 175,
+      "peakError": 5.115907697472721e-13,
+      "waterError": 3.3215883377124555e-9,
+      "counts": [
+        56,
+        51,
+        54,
+        0,
+        26,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "layout": "current",
+      "timing": "reference",
+      "mode": "cold",
+      "year": {
+        "days": 365,
+        "food": 0.592955437275949,
+        "fiber": 0.9034968264550975,
+        "foodDays": 216,
+        "jointDays": 195,
+        "minStructure": 0.2748703904138227
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 1.0000000000000018,
+        "fiber": 0.9939626222532282,
+        "foodDays": 180,
+        "jointDays": 172,
+        "minStructure": 0.2996295649564074
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.17460408114289755,
+        "fiber": 0.7731533663153808,
+        "foodDays": 31,
+        "jointDays": 18,
+        "minStructure": 0.2876646309698873
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.40217391304347844,
+          "fiber": 0.6179645941831199,
+          "foodDays": 37,
+          "jointDays": 18,
+          "minStructure": 0.2748703904138227
+        },
+        {
+          "days": 91,
+          "food": 0.9999999999999991,
+          "fiber": 0.9991604284753992,
+          "foodDays": 91,
+          "jointDays": 89,
+          "minStructure": 0.2998669909459368
+        },
+        {
+          "days": 91,
+          "food": 0.9709458782188694,
+          "fiber": 0.9999999999999984,
+          "foodDays": 88,
+          "jointDays": 88,
+          "minStructure": 0.32670793092987854
+        },
+        {
+          "days": 91,
+          "food": 0.0007984581077400835,
+          "fiber": 0.9999999999999984,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.328905487228699
+        }
+      ],
+      "recoveryDays": 173,
+      "peakError": 7.389644451905042e-13,
+      "waterError": 5.320089258020744e-9,
+      "counts": [
+        56,
+        51,
+        54,
+        0,
+        26,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "layout": "current",
+      "timing": "reference",
+      "mode": "heat",
+      "year": {
+        "days": 365,
+        "food": 0.2963909205578117,
+        "fiber": 0.7148959496945057,
+        "foodDays": 41,
+        "jointDays": 28,
+        "minStructure": 0.0731186774077763
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.44127530186430836,
+        "fiber": 0.9168121191855749,
+        "foodDays": 14,
+        "jointDays": 14,
+        "minStructure": 0.0731186774077763
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.1217567794004473,
+        "fiber": 0.44352379040581524,
+        "foodDays": 20,
+        "jointDays": 12,
+        "minStructure": 0.14621407680199186
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.40217391304347844,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.2748703904138227
+        },
+        {
+          "days": 91,
+          "food": 0.18308138371464983,
+          "fiber": 0.935913290107284,
+          "foodDays": 2,
+          "jointDays": 2,
+          "minStructure": 0.11952597503930278
+        },
+        {
+          "days": 91,
+          "food": 0.5723116644926453,
+          "fiber": 0.8995392533367068,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.0731186774077763
+        },
+        {
+          "days": 91,
+          "food": 0.026834270513596922,
+          "fiber": 0.39612934653365645,
+          "foodDays": 2,
+          "jointDays": 2,
+          "minStructure": 0.2459496142931608
+        }
+      ],
+      "recoveryDays": 170,
+      "peakError": 5.684341886080801e-13,
+      "waterError": 3.874447429552674e-9,
+      "counts": [
+        56,
+        51,
+        54,
+        0,
+        26,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "layout": "current",
+      "timing": "shifted",
+      "mode": "normal",
+      "year": {
+        "days": 365,
+        "food": 0.47368225850112006,
+        "fiber": 0.9064741634261086,
+        "foodDays": 157,
+        "jointDays": 144,
+        "minStructure": 0.2643555799067703
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.429892529827507,
+        "fiber": 1.0000000000000009,
+        "foodDays": 62,
+        "jointDays": 62,
+        "minStructure": 0.2643555799067703
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.5028520499108728,
+        "fiber": 0.7939898074960261,
+        "foodDays": 90,
+        "jointDays": 77,
+        "minStructure": 0.2731627855361122
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.40217391304347844,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.2748703904138227
+        },
+        {
+          "days": 91,
+          "food": 0.7858611976259029,
+          "fiber": 0.9999999999999984,
+          "foodDays": 71,
+          "jointDays": 71,
+          "minStructure": 0.26477511392057745
+        },
+        {
+          "days": 91,
+          "food": 0.7069189980853541,
+          "fiber": 0.9999999999999984,
+          "foodDays": 49,
+          "jointDays": 49,
+          "minStructure": 0.2643555799067703
+        },
+        {
+          "days": 91,
+          "food": 0.0005607312437814268,
+          "fiber": 0.9999999999999984,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.30966310842157174
+        }
+      ],
+      "recoveryDays": 83,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 4.921275831293315e-9,
+      "counts": [
+        56,
+        51,
+        54,
+        0,
+        26,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "layout": "current",
+      "timing": "shifted",
+      "mode": "drought",
+      "year": {
+        "days": 365,
+        "food": 0.46060810520396295,
+        "fiber": 0.8510693735626705,
+        "foodDays": 155,
+        "jointDays": 142,
+        "minStructure": 0.12890691319197142
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.4033810523082713,
+        "fiber": 0.970984731665808,
+        "foodDays": 60,
+        "jointDays": 60,
+        "minStructure": 0.147584175896166
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.4757278395641766,
+        "fiber": 0.6575831523615208,
+        "foodDays": 78,
+        "jointDays": 78,
+        "minStructure": 0.12246315422479975
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.40217391304347844,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.2748703904138227
+        },
+        {
+          "days": 91,
+          "food": 0.7858611976259029,
+          "fiber": 0.9999999999999984,
+          "foodDays": 71,
+          "jointDays": 71,
+          "minStructure": 0.26477511392057745
+        },
+        {
+          "days": 91,
+          "food": 0.6549167072052776,
+          "fiber": 0.9999999999999984,
+          "foodDays": 47,
+          "jointDays": 47,
+          "minStructure": 0.2643555799067703
+        },
+        {
+          "days": 91,
+          "food": 0.00012273692097419312,
+          "fiber": 0.7777719967015965,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.12890691319197142
+        }
+      ],
+      "recoveryDays": 83,
+      "peakError": 5.115907697472721e-13,
+      "waterError": 4.001776687800884e-9,
+      "counts": [
+        56,
+        51,
+        54,
+        0,
+        26,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "layout": "current",
+      "timing": "shifted",
+      "mode": "cold",
+      "year": {
+        "days": 365,
+        "food": 0.4773048524448714,
+        "fiber": 0.8678061420574069,
+        "foodDays": 173,
+        "jointDays": 160,
+        "minStructure": 0.23964382835743786
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.43723834532455763,
+        "fiber": 1.0000000000000009,
+        "foodDays": 78,
+        "jointDays": 78,
+        "minStructure": 0.2597529783435541
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.46951871657753946,
+        "fiber": 0.6627482891232871,
+        "foodDays": 84,
+        "jointDays": 75,
+        "minStructure": 0.22526293731309874
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.40217391304347844,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.2748703904138227
+        },
+        {
+          "days": 91,
+          "food": 0.7858611976259029,
+          "fiber": 0.9999999999999984,
+          "foodDays": 71,
+          "jointDays": 71,
+          "minStructure": 0.2703089928197089
+        },
+        {
+          "days": 91,
+          "food": 0.7220099138287959,
+          "fiber": 0.9999999999999984,
+          "foodDays": 65,
+          "jointDays": 65,
+          "minStructure": 0.29329104542626144
+        },
+        {
+          "days": 91,
+          "food": 0,
+          "fiber": 0.8449029912134498,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.23964382835743786
+        }
+      ],
+      "recoveryDays": 82,
+      "peakError": 6.252776074688882e-13,
+      "waterError": 5.632273314404301e-9,
+      "counts": [
+        56,
+        51,
+        54,
+        0,
+        26,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "layout": "current",
+      "timing": "shifted",
+      "mode": "heat",
+      "year": {
+        "days": 365,
+        "food": 0.45628601224263854,
+        "fiber": 0.9064741634261086,
+        "foodDays": 102,
+        "jointDays": 89,
+        "minStructure": 0.13993232884841952
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.39461680824780965,
+        "fiber": 1.0000000000000009,
+        "foodDays": 7,
+        "jointDays": 7,
+        "minStructure": 0.13993232884841952
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.5084076054664284,
+        "fiber": 0.7659431289079784,
+        "foodDays": 91,
+        "jointDays": 78,
+        "minStructure": 0.27043981365022474
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.40217391304347844,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.2748703904138227
+        },
+        {
+          "days": 91,
+          "food": 0.7223221526144816,
+          "fiber": 0.9999999999999984,
+          "foodDays": 59,
+          "jointDays": 59,
+          "minStructure": 0.23472205257767223
+        },
+        {
+          "days": 91,
+          "food": 0.6007366660908039,
+          "fiber": 0.9999999999999984,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.13993232884841952
+        },
+        {
+          "days": 91,
+          "food": 0.10050595567452729,
+          "fiber": 0.9999999999999984,
+          "foodDays": 6,
+          "jointDays": 6,
+          "minStructure": 0.22932322798934296
+        }
+      ],
+      "recoveryDays": 83,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 4.015646482002921e-9,
+      "counts": [
+        56,
+        51,
+        54,
+        0,
+        26,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "layout": "asparagus",
+      "timing": "reference",
+      "mode": "normal",
+      "year": {
+        "days": 365,
+        "food": 0.40577173199326527,
+        "fiber": 0.9064741634261086,
+        "foodDays": 105,
+        "jointDays": 92,
+        "minStructure": 0.2637080115937677
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.6792515194199862,
+        "fiber": 1.0000000000000009,
+        "foodDays": 80,
+        "jointDays": 80,
+        "minStructure": 0.2637080115937677
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.11578560378857976,
+        "fiber": 0.7939898074960268,
+        "foodDays": 20,
+        "jointDays": 7,
+        "minStructure": 0.27477320333235355
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.40217391304347844,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.274783758931438
+        },
+        {
+          "days": 91,
+          "food": 0.7367946308428209,
+          "fiber": 0.9999999999999984,
+          "foodDays": 47,
+          "jointDays": 47,
+          "minStructure": 0.2641777387064611
+        },
+        {
+          "days": 91,
+          "food": 0.4837965315864174,
+          "fiber": 0.9999999999999984,
+          "foodDays": 21,
+          "jointDays": 21,
+          "minStructure": 0.2637080115937677
+        },
+        {
+          "days": 91,
+          "food": 0.0003613889723198858,
+          "fiber": 0.9999999999999984,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.30945247545190563
+        }
+      ],
+      "recoveryDays": 173,
+      "peakError": 3.410605131648481e-13,
+      "waterError": 4.921275831293315e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        36,
+        0,
+        0
+      ]
+    },
+    {
+      "layout": "asparagus",
+      "timing": "reference",
+      "mode": "drought",
+      "year": {
+        "days": 365,
+        "food": 0.2723559137817952,
+        "fiber": 0.580013906271588,
+        "foodDays": 84,
+        "jointDays": 71,
+        "minStructure": 0.06851485619037845
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.4133881112469442,
+        "fiber": 0.9148799048639875,
+        "foodDays": 59,
+        "jointDays": 59,
+        "minStructure": 0.10537249717635953
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.07273132858956924,
+        "fiber": 0.0879613253575291,
+        "foodDays": 6,
+        "jointDays": 6,
+        "minStructure": 0.06851485619037845
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.40217391304347844,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.274783758931438
+        },
+        {
+          "days": 91,
+          "food": 0.6623935295756759,
+          "fiber": 0.9999999999999984,
+          "foodDays": 47,
+          "jointDays": 47,
+          "minStructure": 0.237000868395843
+        },
+        {
+          "days": 91,
+          "food": 0.023429239642027495,
+          "fiber": 0.6777884962148399,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.09051228901116447
+        },
+        {
+          "days": 91,
+          "food": 4.014455421902229e-7,
+          "fiber": 0.012782999813747647,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.06851485619037845
+        }
+      ],
+      "recoveryDays": 174,
+      "peakError": 3.410605131648481e-13,
+      "waterError": 3.3215883377124555e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        36,
+        0,
+        0
+      ]
+    },
+    {
+      "layout": "asparagus",
+      "timing": "reference",
+      "mode": "cold",
+      "year": {
+        "days": 365,
+        "food": 0.5324320638657721,
+        "fiber": 0.9034968264550975,
+        "foodDays": 193,
+        "jointDays": 172,
+        "minStructure": 0.274783758931438
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.9340238152697043,
+        "fiber": 0.9939626222532282,
+        "foodDays": 168,
+        "jointDays": 160,
+        "minStructure": 0.29949890980777244
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.11785231423589011,
+        "fiber": 0.7731533663153808,
+        "foodDays": 20,
+        "jointDays": 7,
+        "minStructure": 0.28972684365218526
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.40217391304347844,
+          "fiber": 0.6179645941831199,
+          "foodDays": 37,
+          "jointDays": 18,
+          "minStructure": 0.274783758931438
+        },
+        {
+          "days": 91,
+          "food": 0.9999999999999991,
+          "fiber": 0.9991604284753992,
+          "foodDays": 91,
+          "jointDays": 89,
+          "minStructure": 0.29970669262127314
+        },
+        {
+          "days": 91,
+          "food": 0.7284713840208515,
+          "fiber": 0.9999999999999984,
+          "foodDays": 65,
+          "jointDays": 65,
+          "minStructure": 0.323824097756177
+        },
+        {
+          "days": 91,
+          "food": 0.0005143666495502284,
+          "fiber": 0.9999999999999984,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.33206608541871935
+        }
+      ],
+      "recoveryDays": 173,
+      "peakError": 3.410605131648481e-13,
+      "waterError": 5.320089258020744e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        36,
+        0,
+        0
+      ]
+    },
+    {
+      "layout": "asparagus",
+      "timing": "reference",
+      "mode": "heat",
+      "year": {
+        "days": 365,
+        "food": 0.26947732401003915,
+        "fiber": 0.7148959496945057,
+        "foodDays": 44,
+        "jointDays": 31,
+        "minStructure": 0.07303545508617568
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.3926413845184186,
+        "fiber": 0.9168121191855749,
+        "foodDays": 18,
+        "jointDays": 18,
+        "minStructure": 0.07303545508617568
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.11905229757629913,
+        "fiber": 0.44352379040581524,
+        "foodDays": 19,
+        "jointDays": 11,
+        "minStructure": 0.14607950502579498
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.40217391304347844,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.274783758931438
+        },
+        {
+          "days": 91,
+          "food": 0.2841610894271649,
+          "fiber": 0.935913290107284,
+          "foodDays": 6,
+          "jointDays": 6,
+          "minStructure": 0.11938986333944357
+        },
+        {
+          "days": 91,
+          "food": 0.3699353154757993,
+          "fiber": 0.8995392533367068,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.07303545508617568
+        },
+        {
+          "days": 91,
+          "food": 0.02018077381862055,
+          "fiber": 0.39612934653365645,
+          "foodDays": 1,
+          "jointDays": 1,
+          "minStructure": 0.2458867000737649
+        }
+      ],
+      "recoveryDays": 170,
+      "peakError": 3.979039320256561e-13,
+      "waterError": 3.874447429552674e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        36,
+        0,
+        0
+      ]
+    },
+    {
+      "layout": "asparagus",
+      "timing": "shifted",
+      "mode": "normal",
+      "year": {
+        "days": 365,
+        "food": 0.40577173199326527,
+        "fiber": 0.9064741634261086,
+        "foodDays": 105,
+        "jointDays": 92,
+        "minStructure": 0.2637080115937677
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.29211733564097114,
+        "fiber": 1.0000000000000009,
+        "foodDays": 21,
+        "jointDays": 21,
+        "minStructure": 0.2637080115937677
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.5114860524261414,
+        "fiber": 0.7939898074960261,
+        "foodDays": 84,
+        "jointDays": 71,
+        "minStructure": 0.27285848100135923
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.40217391304347844,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.274783758931438
+        },
+        {
+          "days": 91,
+          "food": 0.7367946308428209,
+          "fiber": 0.9999999999999984,
+          "foodDays": 47,
+          "jointDays": 47,
+          "minStructure": 0.2641777387064611
+        },
+        {
+          "days": 91,
+          "food": 0.4837965315864174,
+          "fiber": 0.9999999999999984,
+          "foodDays": 21,
+          "jointDays": 21,
+          "minStructure": 0.2637080115937677
+        },
+        {
+          "days": 91,
+          "food": 0.0003613889723198858,
+          "fiber": 0.9999999999999984,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.30945247545190563
+        }
+      ],
+      "recoveryDays": 83,
+      "peakError": 3.410605131648481e-13,
+      "waterError": 4.921275831293315e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        36,
+        0,
+        0
+      ]
+    },
+    {
+      "layout": "asparagus",
+      "timing": "shifted",
+      "mode": "drought",
+      "year": {
+        "days": 365,
+        "food": 0.39743137430760167,
+        "fiber": 0.8510693735626705,
+        "foodDays": 105,
+        "jointDays": 92,
+        "minStructure": 0.12894047129805253
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.2752049436672645,
+        "fiber": 0.970984731665808,
+        "foodDays": 21,
+        "jointDays": 21,
+        "minStructure": 0.14762379847783572
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.4900963641035508,
+        "fiber": 0.6575831523615208,
+        "foodDays": 73,
+        "jointDays": 73,
+        "minStructure": 0.12249166848661015
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.40217391304347844,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.274783758931438
+        },
+        {
+          "days": 91,
+          "food": 0.7367946308428209,
+          "fiber": 0.9999999999999984,
+          "foodDays": 47,
+          "jointDays": 47,
+          "minStructure": 0.2641777387064611
+        },
+        {
+          "days": 91,
+          "food": 0.4506189522202499,
+          "fiber": 0.9999999999999984,
+          "foodDays": 21,
+          "jointDays": 21,
+          "minStructure": 0.2637080115937677
+        },
+        {
+          "days": 91,
+          "food": 0.00008588531357324689,
+          "fiber": 0.7777719967015965,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.12894047129805253
+        }
+      ],
+      "recoveryDays": 82,
+      "peakError": 3.410605131648481e-13,
+      "waterError": 4.001776687800884e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        36,
+        0,
+        0
+      ]
+    },
+    {
+      "layout": "asparagus",
+      "timing": "shifted",
+      "mode": "cold",
+      "year": {
+        "days": 365,
+        "food": 0.42866065428016037,
+        "fiber": 0.8678061420574069,
+        "foodDays": 144,
+        "jointDays": 131,
+        "minStructure": 0.24162517758365312
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.33853098361161765,
+        "fiber": 1.0000000000000009,
+        "foodDays": 60,
+        "jointDays": 60,
+        "minStructure": 0.26213182668672397
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.4989542620870519,
+        "fiber": 0.6627482891232871,
+        "foodDays": 81,
+        "jointDays": 71,
+        "minStructure": 0.22674408386684114
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.40217391304347844,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.274783758931438
+        },
+        {
+          "days": 91,
+          "food": 0.77897647367991,
+          "fiber": 0.9999999999999984,
+          "foodDays": 59,
+          "jointDays": 59,
+          "minStructure": 0.26990278970804626
+        },
+        {
+          "days": 91,
+          "food": 0.5337832934877624,
+          "fiber": 0.9999999999999984,
+          "foodDays": 48,
+          "jointDays": 48,
+          "minStructure": 0.2927281147846883
+        },
+        {
+          "days": 91,
+          "food": 0,
+          "fiber": 0.8449029912134498,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.24162517758365312
+        }
+      ],
+      "recoveryDays": 82,
+      "peakError": 3.979039320256561e-13,
+      "waterError": 5.632273314404301e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        36,
+        0,
+        0
+      ]
+    },
+    {
+      "layout": "asparagus",
+      "timing": "shifted",
+      "mode": "heat",
+      "year": {
+        "days": 365,
+        "food": 0.38788078697144474,
+        "fiber": 0.9064741634261086,
+        "foodDays": 88,
+        "jointDays": 75,
+        "minStructure": 0.1397111385712821
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.25583847490227946,
+        "fiber": 1.0000000000000009,
+        "foodDays": 4,
+        "jointDays": 4,
+        "minStructure": 0.1397111385712821
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.518047001999822,
+        "fiber": 0.7659431289079784,
+        "foodDays": 85,
+        "jointDays": 72,
+        "minStructure": 0.2703424371817087
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.40217391304347844,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.274783758931438
+        },
+        {
+          "days": 91,
+          "food": 0.6895574676587514,
+          "fiber": 0.9999999999999984,
+          "foodDays": 47,
+          "jointDays": 47,
+          "minStructure": 0.23436932724974904
+        },
+        {
+          "days": 91,
+          "food": 0.38828226222995194,
+          "fiber": 0.9999999999999984,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.1397111385712821
+        },
+        {
+          "days": 91,
+          "food": 0.07135243763412462,
+          "fiber": 0.9999999999999984,
+          "foodDays": 4,
+          "jointDays": 4,
+          "minStructure": 0.22889491580705798
+        }
+      ],
+      "recoveryDays": 83,
+      "peakError": 4.547473508864641e-13,
+      "waterError": 4.015646482002921e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        36,
+        0,
+        0
+      ]
+    },
+    {
+      "layout": "sunchoke",
+      "timing": "reference",
+      "mode": "normal",
+      "year": {
+        "days": 365,
+        "food": 0.5861098495691569,
+        "fiber": 0.9064741634261086,
+        "foodDays": 171,
+        "jointDays": 158,
+        "minStructure": 0.2663182060280141
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.6898301285652219,
+        "fiber": 1.0000000000000009,
+        "foodDays": 82,
+        "jointDays": 82,
+        "minStructure": 0.2663182060280141
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.4708926219500153,
+        "fiber": 0.7939898074960268,
+        "foodDays": 84,
+        "jointDays": 71,
+        "minStructure": 0.27509419911662014
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.40217391304347844,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.2750942862443343
+        },
+        {
+          "days": 91,
+          "food": 0.7168105900231742,
+          "fiber": 0.9999999999999984,
+          "foodDays": 46,
+          "jointDays": 46,
+          "minStructure": 0.26658195198852697
+        },
+        {
+          "days": 91,
+          "food": 0.6696665873585808,
+          "fiber": 0.9999999999999984,
+          "foodDays": 38,
+          "jointDays": 38,
+          "minStructure": 0.2663182060280141
+        },
+        {
+          "days": 91,
+          "food": 0.5578095818791525,
+          "fiber": 0.9999999999999984,
+          "foodDays": 50,
+          "jointDays": 50,
+          "minStructure": 0.3099309149284539
+        }
+      ],
+      "recoveryDays": 0,
+      "peakError": 7.958078640513122e-13,
+      "waterError": 4.921275831293315e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        0,
+        36,
+        0
+      ]
+    },
+    {
+      "layout": "sunchoke",
+      "timing": "reference",
+      "mode": "drought",
+      "year": {
+        "days": 365,
+        "food": 0.3122080622521733,
+        "fiber": 0.580013906271588,
+        "foodDays": 98,
+        "jointDays": 69,
+        "minStructure": 0.06915719624174312
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.45792102810072133,
+        "fiber": 0.9148799048639875,
+        "foodDays": 67,
+        "jointDays": 57,
+        "minStructure": 0.10652915800858798
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.06598299825439491,
+        "fiber": 0.0879613253575291,
+        "foodDays": 11,
+        "jointDays": 5,
+        "minStructure": 0.06915719624174312
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.40217391304347844,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.2750942862443343
+        },
+        {
+          "days": 91,
+          "food": 0.6405916243712527,
+          "fiber": 0.9999999999999984,
+          "foodDays": 45,
+          "jointDays": 45,
+          "minStructure": 0.23950498366588954
+        },
+        {
+          "days": 91,
+          "food": 0.20399920506995,
+          "fiber": 0.6777884962148399,
+          "foodDays": 16,
+          "jointDays": 0,
+          "minStructure": 0.09150582861460557
+        },
+        {
+          "days": 91,
+          "food": 0.0010788708010321894,
+          "fiber": 0.012782999813747647,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.06915719624174312
+        }
+      ],
+      "recoveryDays": 175,
+      "peakError": 6.252776074688882e-13,
+      "waterError": 3.3215883377124555e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        0,
+        36,
+        0
+      ]
+    },
+    {
+      "layout": "sunchoke",
+      "timing": "reference",
+      "mode": "cold",
+      "year": {
+        "days": 365,
+        "food": 0.7192714442068556,
+        "fiber": 0.9034968264550975,
+        "foodDays": 262,
+        "jointDays": 241,
+        "minStructure": 0.2750942862443343
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.973722545516107,
+        "fiber": 0.9939626222532282,
+        "foodDays": 175,
+        "jointDays": 167,
+        "minStructure": 0.3010919792091388
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.4570223274589109,
+        "fiber": 0.7731533663153808,
+        "foodDays": 82,
+        "jointDays": 69,
+        "minStructure": 0.275141573180824
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.40217391304347844,
+          "fiber": 0.6179645941831199,
+          "foodDays": 37,
+          "jointDays": 18,
+          "minStructure": 0.2750942862443343
+        },
+        {
+          "days": 91,
+          "food": 0.9999999999999991,
+          "fiber": 0.9991604284753992,
+          "foodDays": 91,
+          "jointDays": 89,
+          "minStructure": 0.301544442991608
+        },
+        {
+          "days": 91,
+          "food": 0.9480226175043824,
+          "fiber": 0.9999999999999984,
+          "foodDays": 86,
+          "jointDays": 86,
+          "minStructure": 0.333261279729516
+        },
+        {
+          "days": 91,
+          "food": 0.5303738345341108,
+          "fiber": 0.9999999999999984,
+          "foodDays": 48,
+          "jointDays": 48,
+          "minStructure": 0.32375555087560715
+        }
+      ],
+      "recoveryDays": 0,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 5.320089258020744e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        0,
+        36,
+        0
+      ]
+    },
+    {
+      "layout": "sunchoke",
+      "timing": "reference",
+      "mode": "heat",
+      "year": {
+        "days": 365,
+        "food": 0.42217406289214304,
+        "fiber": 0.7148959496945057,
+        "foodDays": 115,
+        "jointDays": 84,
+        "minStructure": 0.0732708909459524
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.3532730623245076,
+        "fiber": 0.9168121191855749,
+        "foodDays": 25,
+        "jointDays": 25,
+        "minStructure": 0.0732708909459524
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.4645964846707344,
+        "fiber": 0.44352379040581524,
+        "foodDays": 83,
+        "jointDays": 57,
+        "minStructure": 0.1465902755994105
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.40217391304347844,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.2750942862443343
+        },
+        {
+          "days": 91,
+          "food": 0.1370848798559605,
+          "fiber": 0.935913290107284,
+          "foodDays": 3,
+          "jointDays": 3,
+          "minStructure": 0.11977056763447867
+        },
+        {
+          "days": 91,
+          "food": 0.5836750236430661,
+          "fiber": 0.8995392533367068,
+          "foodDays": 24,
+          "jointDays": 24,
+          "minStructure": 0.0732708909459524
+        },
+        {
+          "days": 91,
+          "food": 0.5659822168925318,
+          "fiber": 0.39612934653365645,
+          "foodDays": 51,
+          "jointDays": 33,
+          "minStructure": 0.24619920674842471
+        }
+      ],
+      "recoveryDays": 0,
+      "peakError": 7.389644451905042e-13,
+      "waterError": 3.874447429552674e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        0,
+        36,
+        0
+      ]
+    },
+    {
+      "layout": "sunchoke",
+      "timing": "shifted",
+      "mode": "normal",
+      "year": {
+        "days": 365,
+        "food": 0.5861098495691569,
+        "fiber": 0.9064741634261086,
+        "foodDays": 171,
+        "jointDays": 158,
+        "minStructure": 0.2663182060280141
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.6679036116477697,
+        "fiber": 1.0000000000000009,
+        "foodDays": 88,
+        "jointDays": 88,
+        "minStructure": 0.2663182060280141
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.5015762797710231,
+        "fiber": 0.7939898074960261,
+        "foodDays": 83,
+        "jointDays": 70,
+        "minStructure": 0.2739964643630111
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.40217391304347844,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.2750942862443343
+        },
+        {
+          "days": 91,
+          "food": 0.7168105900231742,
+          "fiber": 0.9999999999999984,
+          "foodDays": 46,
+          "jointDays": 46,
+          "minStructure": 0.26658195198852697
+        },
+        {
+          "days": 91,
+          "food": 0.6696665873585808,
+          "fiber": 0.9999999999999984,
+          "foodDays": 38,
+          "jointDays": 38,
+          "minStructure": 0.2663182060280141
+        },
+        {
+          "days": 91,
+          "food": 0.5578095818791525,
+          "fiber": 0.9999999999999984,
+          "foodDays": 50,
+          "jointDays": 50,
+          "minStructure": 0.3099309149284539
+        }
+      ],
+      "recoveryDays": 83,
+      "peakError": 7.958078640513122e-13,
+      "waterError": 4.921275831293315e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        0,
+        36,
+        0
+      ]
+    },
+    {
+      "layout": "sunchoke",
+      "timing": "shifted",
+      "mode": "drought",
+      "year": {
+        "days": 365,
+        "food": 0.5510971525364029,
+        "fiber": 0.8510693735626705,
+        "foodDays": 160,
+        "jointDays": 147,
+        "minStructure": 0.1297592540345308
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.5969056426646838,
+        "fiber": 0.970984731665808,
+        "foodDays": 77,
+        "jointDays": 77,
+        "minStructure": 0.14859054808608657
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.4648191513173752,
+        "fiber": 0.6575831523615208,
+        "foodDays": 68,
+        "jointDays": 68,
+        "minStructure": 0.12318738528481211
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.40217391304347844,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.2750942862443343
+        },
+        {
+          "days": 91,
+          "food": 0.7168105900231742,
+          "fiber": 0.9999999999999984,
+          "foodDays": 46,
+          "jointDays": 46,
+          "minStructure": 0.26658195198852697
+        },
+        {
+          "days": 91,
+          "food": 0.6498742118873589,
+          "fiber": 0.9999999999999984,
+          "foodDays": 38,
+          "jointDays": 38,
+          "minStructure": 0.2663182060280141
+        },
+        {
+          "days": 91,
+          "food": 0.4371664143069089,
+          "fiber": 0.7777719967015965,
+          "foodDays": 39,
+          "jointDays": 39,
+          "minStructure": 0.1297592540345308
+        }
+      ],
+      "recoveryDays": 83,
+      "peakError": 5.684341886080801e-13,
+      "waterError": 4.001776687800884e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        0,
+        36,
+        0
+      ]
+    },
+    {
+      "layout": "sunchoke",
+      "timing": "shifted",
+      "mode": "cold",
+      "year": {
+        "days": 365,
+        "food": 0.5560360493008792,
+        "fiber": 0.8678061420574069,
+        "foodDays": 190,
+        "jointDays": 177,
+        "minStructure": 0.24233007406025953
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.6069206277704272,
+        "fiber": 1.0000000000000009,
+        "foodDays": 107,
+        "jointDays": 107,
+        "minStructure": 0.2629781397915995
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.4720380438466883,
+        "fiber": 0.6627482891232871,
+        "foodDays": 77,
+        "jointDays": 67,
+        "minStructure": 0.22727102529304538
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.40217391304347844,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.2750942862443343
+        },
+        {
+          "days": 91,
+          "food": 0.7604073189889297,
+          "fiber": 0.9999999999999984,
+          "foodDays": 58,
+          "jointDays": 58,
+          "minStructure": 0.2714664133170351
+        },
+        {
+          "days": 91,
+          "food": 0.7511118191928052,
+          "fiber": 0.9999999999999984,
+          "foodDays": 67,
+          "jointDays": 67,
+          "minStructure": 0.29350403111787626
+        },
+        {
+          "days": 91,
+          "food": 0.3121419386844292,
+          "fiber": 0.8449029912134498,
+          "foodDays": 28,
+          "jointDays": 28,
+          "minStructure": 0.24233007406025953
+        }
+      ],
+      "recoveryDays": 82,
+      "peakError": 7.389644451905042e-13,
+      "waterError": 5.632273314404301e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        0,
+        36,
+        0
+      ]
+    },
+    {
+      "layout": "sunchoke",
+      "timing": "shifted",
+      "mode": "heat",
+      "year": {
+        "days": 365,
+        "food": 0.5805196064198681,
+        "fiber": 0.9064741634261086,
+        "foodDays": 168,
+        "jointDays": 155,
+        "minStructure": 0.14057150126438495
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.6565678408172676,
+        "fiber": 1.0000000000000009,
+        "foodDays": 85,
+        "jointDays": 85,
+        "minStructure": 0.14057150126438495
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.5016913542212115,
+        "fiber": 0.7659431289079784,
+        "foodDays": 82,
+        "jointDays": 69,
+        "minStructure": 0.2708165640771505
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.40217391304347844,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.2750942862443343
+        },
+        {
+          "days": 91,
+          "food": 0.6695758295002182,
+          "fiber": 0.9999999999999984,
+          "foodDays": 46,
+          "jointDays": 46,
+          "minStructure": 0.23572709540659897
+        },
+        {
+          "days": 91,
+          "food": 0.5734201058371612,
+          "fiber": 0.9999999999999984,
+          "foodDays": 24,
+          "jointDays": 24,
+          "minStructure": 0.14057150126438495
+        },
+        {
+          "days": 91,
+          "food": 0.6788684200829749,
+          "fiber": 0.9999999999999984,
+          "foodDays": 61,
+          "jointDays": 61,
+          "minStructure": 0.2306732624318144
+        }
+      ],
+      "recoveryDays": 83,
+      "peakError": 8.526512829121202e-13,
+      "waterError": 4.015646482002921e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        0,
+        36,
+        0
+      ]
+    },
+    {
+      "layout": "kale",
+      "timing": "reference",
+      "mode": "normal",
+      "year": {
+        "days": 365,
+        "food": 0.521761942693364,
+        "fiber": 0.9064741634261086,
+        "foodDays": 117,
+        "jointDays": 104,
+        "minStructure": 0.2380020495322715
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.6457809617179759,
+        "fiber": 1.0000000000000009,
+        "foodDays": 74,
+        "jointDays": 74,
+        "minStructure": 0.2380020495322715
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.38104878560294797,
+        "fiber": 0.7939898074960268,
+        "foodDays": 38,
+        "jointDays": 25,
+        "minStructure": 0.2631896580955025
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.45344852879302855,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.2633177346739382
+        },
+        {
+          "days": 91,
+          "food": 0.67639089725289,
+          "fiber": 0.9999999999999984,
+          "foodDays": 42,
+          "jointDays": 42,
+          "minStructure": 0.25809727498224094
+        },
+        {
+          "days": 91,
+          "food": 0.6229560599914571,
+          "fiber": 0.9999999999999984,
+          "foodDays": 34,
+          "jointDays": 34,
+          "minStructure": 0.2380020495322715
+        },
+        {
+          "days": 91,
+          "food": 0.33500298159212666,
+          "fiber": 0.9999999999999984,
+          "foodDays": 4,
+          "jointDays": 4,
+          "minStructure": 0.27262020799319886
+        }
+      ],
+      "recoveryDays": 173,
+      "peakError": 5.684341886080801e-13,
+      "waterError": 4.921275831293315e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        0,
+        0,
+        36
+      ]
+    },
+    {
+      "layout": "kale",
+      "timing": "reference",
+      "mode": "drought",
+      "year": {
+        "days": 365,
+        "food": 0.27022037483464784,
+        "fiber": 0.580013906271588,
+        "foodDays": 79,
+        "jointDays": 66,
+        "minStructure": 0.06856336604313983
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.38285068699891645,
+        "fiber": 0.9148799048639875,
+        "foodDays": 54,
+        "jointDays": 54,
+        "minStructure": 0.10545412801611292
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.029854938033238673,
+        "fiber": 0.0879613253575291,
+        "foodDays": 5,
+        "jointDays": 5,
+        "minStructure": 0.06856336604313983
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.45344852879302855,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.2633177346739382
+        },
+        {
+          "days": 91,
+          "food": 0.6019898484958478,
+          "fiber": 0.9999999999999984,
+          "foodDays": 42,
+          "jointDays": 42,
+          "minStructure": 0.23716909289197902
+        },
+        {
+          "days": 91,
+          "food": 0.023429224407014535,
+          "fiber": 0.6777884962148399,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.09058240784101136
+        },
+        {
+          "days": 91,
+          "food": 4.0144535769418355e-7,
+          "fiber": 0.012782999813747647,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.06856336604313983
+        }
+      ],
+      "recoveryDays": 175,
+      "peakError": 3.979039320256561e-13,
+      "waterError": 3.3215883377124555e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        0,
+        0,
+        36
+      ]
+    },
+    {
+      "layout": "kale",
+      "timing": "reference",
+      "mode": "cold",
+      "year": {
+        "days": 365,
+        "food": 0.6287116111727723,
+        "fiber": 0.9034968264550975,
+        "foodDays": 196,
+        "jointDays": 175,
+        "minStructure": 0.2633177346739382
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.9306099518641765,
+        "fiber": 0.9939626222532282,
+        "foodDays": 167,
+        "jointDays": 159,
+        "minStructure": 0.2990251098808515
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.3861734525376458,
+        "fiber": 0.7731533663153808,
+        "foodDays": 24,
+        "jointDays": 11,
+        "minStructure": 0.28987378482105264
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.45344852879302855,
+          "fiber": 0.6179645941831199,
+          "foodDays": 37,
+          "jointDays": 18,
+          "minStructure": 0.2633177346739382
+        },
+        {
+          "days": 91,
+          "food": 0.9999999999999991,
+          "fiber": 0.9991604284753992,
+          "foodDays": 91,
+          "jointDays": 89,
+          "minStructure": 0.29918924945476905
+        },
+        {
+          "days": 91,
+          "food": 0.8248110483959359,
+          "fiber": 0.9999999999999984,
+          "foodDays": 68,
+          "jointDays": 68,
+          "minStructure": 0.3246222455253446
+        },
+        {
+          "days": 91,
+          "food": 0.23851283544036353,
+          "fiber": 0.9999999999999984,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.33229129109044686
+        }
+      ],
+      "recoveryDays": 173,
+      "peakError": 3.979039320256561e-13,
+      "waterError": 5.320089258020744e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        0,
+        0,
+        36
+      ]
+    },
+    {
+      "layout": "kale",
+      "timing": "reference",
+      "mode": "heat",
+      "year": {
+        "days": 365,
+        "food": 0.25449470963667825,
+        "fiber": 0.7148959496945057,
+        "foodDays": 44,
+        "jointDays": 31,
+        "minStructure": 0.07290663354126467
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.334955361725196,
+        "fiber": 0.9168121191855749,
+        "foodDays": 18,
+        "jointDays": 18,
+        "minStructure": 0.07290663354126467
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.12077124218183874,
+        "fiber": 0.44352379040581524,
+        "foodDays": 19,
+        "jointDays": 11,
+        "minStructure": 0.14118479354115804
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.45344852879302855,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.2633177346739382
+        },
+        {
+          "days": 91,
+          "food": 0.1700570759860932,
+          "fiber": 0.935913290107284,
+          "foodDays": 6,
+          "jointDays": 6,
+          "minStructure": 0.11917655752219834
+        },
+        {
+          "days": 91,
+          "food": 0.3699351033746353,
+          "fiber": 0.8995392533367068,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.07290663354126467
+        },
+        {
+          "days": 91,
+          "food": 0.022351824687941033,
+          "fiber": 0.39612934653365645,
+          "foodDays": 1,
+          "jointDays": 1,
+          "minStructure": 0.21093686690851712
+        }
+      ],
+      "recoveryDays": 170,
+      "peakError": 3.979039320256561e-13,
+      "waterError": 3.874447429552674e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        0,
+        0,
+        36
+      ]
+    },
+    {
+      "layout": "kale",
+      "timing": "shifted",
+      "mode": "normal",
+      "year": {
+        "days": 365,
+        "food": 0.521761942693364,
+        "fiber": 0.9064741634261086,
+        "foodDays": 117,
+        "jointDays": 104,
+        "minStructure": 0.2380020495322715
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.5277749533401046,
+        "fiber": 1.0000000000000009,
+        "foodDays": 38,
+        "jointDays": 38,
+        "minStructure": 0.2380020495322715
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.5078108934694067,
+        "fiber": 0.7939898074960261,
+        "foodDays": 79,
+        "jointDays": 66,
+        "minStructure": 0.2631896580955025
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.45344852879302855,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.2633177346739382
+        },
+        {
+          "days": 91,
+          "food": 0.67639089725289,
+          "fiber": 0.9999999999999984,
+          "foodDays": 42,
+          "jointDays": 42,
+          "minStructure": 0.25809727498224094
+        },
+        {
+          "days": 91,
+          "food": 0.6229560599914571,
+          "fiber": 0.9999999999999984,
+          "foodDays": 34,
+          "jointDays": 34,
+          "minStructure": 0.2380020495322715
+        },
+        {
+          "days": 91,
+          "food": 0.33500298159212666,
+          "fiber": 0.9999999999999984,
+          "foodDays": 4,
+          "jointDays": 4,
+          "minStructure": 0.27262020799319886
+        }
+      ],
+      "recoveryDays": 83,
+      "peakError": 5.684341886080801e-13,
+      "waterError": 4.921275831293315e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        0,
+        0,
+        36
+      ]
+    },
+    {
+      "layout": "kale",
+      "timing": "shifted",
+      "mode": "drought",
+      "year": {
+        "days": 365,
+        "food": 0.3970745497601737,
+        "fiber": 0.8510693735626705,
+        "foodDays": 99,
+        "jointDays": 86,
+        "minStructure": 0.1290446565603511
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.278811767344547,
+        "fiber": 0.970984731665808,
+        "foodDays": 20,
+        "jointDays": 20,
+        "minStructure": 0.1477468116497377
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.4583085175197157,
+        "fiber": 0.6575831523615208,
+        "foodDays": 67,
+        "jointDays": 67,
+        "minStructure": 0.12258019433587018
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.45344852879302855,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.2633177346739382
+        },
+        {
+          "days": 91,
+          "food": 0.67639089725289,
+          "fiber": 0.9999999999999984,
+          "foodDays": 42,
+          "jointDays": 42,
+          "minStructure": 0.25809727498224094
+        },
+        {
+          "days": 91,
+          "food": 0.4572582915792474,
+          "fiber": 0.9999999999999984,
+          "foodDays": 20,
+          "jointDays": 20,
+          "minStructure": 0.2380020495322715
+        },
+        {
+          "days": 91,
+          "food": 0.0005809871404425751,
+          "fiber": 0.7777719967015965,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.1290446565603511
+        }
+      ],
+      "recoveryDays": 83,
+      "peakError": 3.979039320256561e-13,
+      "waterError": 4.001776687800884e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        0,
+        0,
+        36
+      ]
+    },
+    {
+      "layout": "kale",
+      "timing": "shifted",
+      "mode": "cold",
+      "year": {
+        "days": 365,
+        "food": 0.4615493654733112,
+        "fiber": 0.8678061420574069,
+        "foodDays": 138,
+        "jointDays": 125,
+        "minStructure": 0.24171824441003756
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.3985861648275395,
+        "fiber": 1.0000000000000009,
+        "foodDays": 59,
+        "jointDays": 59,
+        "minStructure": 0.26224356461904774
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.5901447859955647,
+        "fiber": 0.6627482891232871,
+        "foodDays": 76,
+        "jointDays": 66,
+        "minStructure": 0.22681365545338592
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.45344852879302855,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.2633177346739382
+        },
+        {
+          "days": 91,
+          "food": 0.7192779791618656,
+          "fiber": 0.9999999999999984,
+          "foodDays": 54,
+          "jointDays": 54,
+          "minStructure": 0.2700974283105218
+        },
+        {
+          "days": 91,
+          "food": 0.5977040478766114,
+          "fiber": 0.9999999999999984,
+          "foodDays": 47,
+          "jointDays": 47,
+          "minStructure": 0.29197175912130646
+        },
+        {
+          "days": 91,
+          "food": 0.07585592624503695,
+          "fiber": 0.8449029912134498,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.24171824441003756
+        }
+      ],
+      "recoveryDays": 82,
+      "peakError": 5.684341886080801e-13,
+      "waterError": 5.632273314404301e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        0,
+        0,
+        36
+      ]
+    },
+    {
+      "layout": "kale",
+      "timing": "shifted",
+      "mode": "heat",
+      "year": {
+        "days": 365,
+        "food": 0.42042866454974137,
+        "fiber": 0.9064741634261086,
+        "foodDays": 83,
+        "jointDays": 70,
+        "minStructure": 0.1398172934027644
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.326168722334504,
+        "fiber": 1.0000000000000009,
+        "foodDays": 4,
+        "jointDays": 4,
+        "minStructure": 0.1398172934027644
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.5116858572761002,
+        "fiber": 0.7659431289079784,
+        "foodDays": 79,
+        "jointDays": 66,
+        "minStructure": 0.25950542291391127
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.45344852879302855,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.2633177346739382
+        },
+        {
+          "days": 91,
+          "food": 0.6291537668850591,
+          "fiber": 0.9999999999999984,
+          "foodDays": 42,
+          "jointDays": 42,
+          "minStructure": 0.23453834113200045
+        },
+        {
+          "days": 91,
+          "food": 0.3882820373279374,
+          "fiber": 0.9999999999999984,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.1398172934027644
+        },
+        {
+          "days": 91,
+          "food": 0.21046746954191675,
+          "fiber": 0.9999999999999984,
+          "foodDays": 4,
+          "jointDays": 4,
+          "minStructure": 0.20835961520073198
+        }
+      ],
+      "recoveryDays": 83,
+      "peakError": 5.115907697472721e-13,
+      "waterError": 4.015646482002921e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        0,
+        0,
+        36
+      ]
+    },
+    {
+      "layout": "mixed",
+      "timing": "reference",
+      "mode": "normal",
+      "year": {
+        "days": 365,
+        "food": 0.504729009088719,
+        "fiber": 0.9064741634261086,
+        "foodDays": 124,
+        "jointDays": 111,
+        "minStructure": 0.23906096086187992
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.6925204762793862,
+        "fiber": 1.0000000000000009,
+        "foodDays": 74,
+        "jointDays": 74,
+        "minStructure": 0.23906096086187992
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.30318094398109197,
+        "fiber": 0.7939898074960268,
+        "foodDays": 45,
+        "jointDays": 32,
+        "minStructure": 0.26359652494461844
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.41925819345083365,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.2636897458159897
+        },
+        {
+          "days": 91,
+          "food": 0.6933545072929712,
+          "fiber": 0.9999999999999984,
+          "foodDays": 43,
+          "jointDays": 43,
+          "minStructure": 0.2592863362373625
+        },
+        {
+          "days": 91,
+          "food": 0.6984442369959227,
+          "fiber": 0.9999999999999984,
+          "foodDays": 33,
+          "jointDays": 33,
+          "minStructure": 0.23906096086187992
+        },
+        {
+          "days": 91,
+          "food": 0.2087983383474322,
+          "fiber": 0.9999999999999984,
+          "foodDays": 11,
+          "jointDays": 11,
+          "minStructure": 0.2730958787178886
+        }
+      ],
+      "recoveryDays": 173,
+      "peakError": 4.547473508864641e-13,
+      "waterError": 4.921275831293315e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "layout": "mixed",
+      "timing": "reference",
+      "mode": "drought",
+      "year": {
+        "days": 365,
+        "food": 0.2810211289753968,
+        "fiber": 0.580013906271588,
+        "foodDays": 80,
+        "jointDays": 67,
+        "minStructure": 0.06861915020274242
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.4220453295565237,
+        "fiber": 0.9148799048639875,
+        "foodDays": 55,
+        "jointDays": 55,
+        "minStructure": 0.10554193871560931
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.04427856295019277,
+        "fiber": 0.0879613253575291,
+        "foodDays": 5,
+        "jointDays": 5,
+        "minStructure": 0.06861915020274242
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.41925819345083365,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.2636897458159897
+        },
+        {
+          "days": 91,
+          "food": 0.618954219916455,
+          "fiber": 0.9999999999999984,
+          "foodDays": 43,
+          "jointDays": 43,
+          "minStructure": 0.237340413350971
+        },
+        {
+          "days": 91,
+          "food": 0.08399279789325403,
+          "fiber": 0.6777884962148399,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.09065783524164409
+        },
+        {
+          "days": 91,
+          "food": 0.00036021602043807567,
+          "fiber": 0.012782999813747647,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.06861915020274242
+        }
+      ],
+      "recoveryDays": 175,
+      "peakError": 3.979039320256561e-13,
+      "waterError": 3.3215883377124555e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "layout": "mixed",
+      "timing": "reference",
+      "mode": "cold",
+      "year": {
+        "days": 365,
+        "food": 0.6293893813790897,
+        "fiber": 0.9034968264550975,
+        "foodDays": 206,
+        "jointDays": 185,
+        "minStructure": 0.2636897458159897
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.9714385911732143,
+        "fiber": 0.9939626222532282,
+        "foodDays": 167,
+        "jointDays": 159,
+        "minStructure": 0.2996872930876225
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.30019672744591125,
+        "fiber": 0.7731533663153808,
+        "foodDays": 34,
+        "jointDays": 21,
+        "minStructure": 0.27655776898909956
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.41925819345083365,
+          "fiber": 0.6179645941831199,
+          "foodDays": 37,
+          "jointDays": 18,
+          "minStructure": 0.2636897458159897
+        },
+        {
+          "days": 91,
+          "food": 0.9999999999999991,
+          "fiber": 0.9991604284753992,
+          "foodDays": 91,
+          "jointDays": 89,
+          "minStructure": 0.2999175674383676
+        },
+        {
+          "days": 91,
+          "food": 0.9435049056173429,
+          "fiber": 0.9999999999999984,
+          "foodDays": 78,
+          "jointDays": 78,
+          "minStructure": 0.3264040148977801
+        },
+        {
+          "days": 91,
+          "food": 0.15710356038146012,
+          "fiber": 0.9999999999999984,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.3255023814506471
+        }
+      ],
+      "recoveryDays": 173,
+      "peakError": 5.684341886080801e-13,
+      "waterError": 5.320089258020744e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "layout": "mixed",
+      "timing": "reference",
+      "mode": "heat",
+      "year": {
+        "days": 365,
+        "food": 0.31548329546814213,
+        "fiber": 0.7148959496945057,
+        "foodDays": 53,
+        "jointDays": 40,
+        "minStructure": 0.07311894441177898
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.3758971704227223,
+        "fiber": 0.9168121191855749,
+        "foodDays": 25,
+        "jointDays": 25,
+        "minStructure": 0.07311894441177898
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.2210059206541122,
+        "fiber": 0.44352379040581524,
+        "foodDays": 21,
+        "jointDays": 13,
+        "minStructure": 0.14140256645320023
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.41925819345083365,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.2636897458159897
+        },
+        {
+          "days": 91,
+          "food": 0.18182510596671617,
+          "fiber": 0.935913290107284,
+          "foodDays": 3,
+          "jointDays": 3,
+          "minStructure": 0.11952711207421404
+        },
+        {
+          "days": 91,
+          "food": 0.5581797985799484,
+          "fiber": 0.8995392533367068,
+          "foodDays": 10,
+          "jointDays": 10,
+          "minStructure": 0.07311894441177898
+        },
+        {
+          "days": 91,
+          "food": 0.10152970038075461,
+          "fiber": 0.39612934653365645,
+          "foodDays": 3,
+          "jointDays": 3,
+          "minStructure": 0.21115535481999567
+        }
+      ],
+      "recoveryDays": 170,
+      "peakError": 4.547473508864641e-13,
+      "waterError": 3.874447429552674e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "layout": "mixed",
+      "timing": "shifted",
+      "mode": "normal",
+      "year": {
+        "days": 365,
+        "food": 0.504729009088719,
+        "fiber": 0.9064741634261086,
+        "foodDays": 124,
+        "jointDays": 111,
+        "minStructure": 0.23906096086187992
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.5047188418137429,
+        "fiber": 1.0000000000000009,
+        "foodDays": 44,
+        "jointDays": 44,
+        "minStructure": 0.23906096086187992
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.49969285951092507,
+        "fiber": 0.7939898074960261,
+        "foodDays": 80,
+        "jointDays": 67,
+        "minStructure": 0.26359652494461844
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.41925819345083365,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.2636897458159897
+        },
+        {
+          "days": 91,
+          "food": 0.6933545072929712,
+          "fiber": 0.9999999999999984,
+          "foodDays": 43,
+          "jointDays": 43,
+          "minStructure": 0.2592863362373625
+        },
+        {
+          "days": 91,
+          "food": 0.6984442369959227,
+          "fiber": 0.9999999999999984,
+          "foodDays": 33,
+          "jointDays": 33,
+          "minStructure": 0.23906096086187992
+        },
+        {
+          "days": 91,
+          "food": 0.2087983383474322,
+          "fiber": 0.9999999999999984,
+          "foodDays": 11,
+          "jointDays": 11,
+          "minStructure": 0.2730958787178886
+        }
+      ],
+      "recoveryDays": 83,
+      "peakError": 4.547473508864641e-13,
+      "waterError": 4.921275831293315e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "layout": "mixed",
+      "timing": "shifted",
+      "mode": "drought",
+      "year": {
+        "days": 365,
+        "food": 0.4475866392512202,
+        "fiber": 0.8510693735626705,
+        "foodDays": 99,
+        "jointDays": 86,
+        "minStructure": 0.12918143110858216
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.39013759864228315,
+        "fiber": 0.970984731665808,
+        "foodDays": 19,
+        "jointDays": 19,
+        "minStructure": 0.1479083035022526
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.46787583763376733,
+        "fiber": 0.6575831523615208,
+        "foodDays": 69,
+        "jointDays": 69,
+        "minStructure": 0.1226964111862402
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.41925819345083365,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.2636897458159897
+        },
+        {
+          "days": 91,
+          "food": 0.6933545072929712,
+          "fiber": 0.9999999999999984,
+          "foodDays": 43,
+          "jointDays": 43,
+          "minStructure": 0.2592863362373625
+        },
+        {
+          "days": 91,
+          "food": 0.643172140463299,
+          "fiber": 0.9999999999999984,
+          "foodDays": 19,
+          "jointDays": 19,
+          "minStructure": 0.23906096086187992
+        },
+        {
+          "days": 91,
+          "food": 0.034873017399980964,
+          "fiber": 0.7777719967015965,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.12918143110858216
+        }
+      ],
+      "recoveryDays": 83,
+      "peakError": 3.410605131648481e-13,
+      "waterError": 4.001776687800884e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "layout": "mixed",
+      "timing": "shifted",
+      "mode": "cold",
+      "year": {
+        "days": 365,
+        "food": 0.4795717338531459,
+        "fiber": 0.8678061420574069,
+        "foodDays": 138,
+        "jointDays": 125,
+        "minStructure": 0.24205309150316576
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.451344390189272,
+        "fiber": 1.0000000000000009,
+        "foodDays": 58,
+        "jointDays": 58,
+        "minStructure": 0.2626455888771463
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.5149416764386484,
+        "fiber": 0.6627482891232871,
+        "foodDays": 75,
+        "jointDays": 65,
+        "minStructure": 0.22706396852866578
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.41925819345083365,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.2636897458159897
+        },
+        {
+          "days": 91,
+          "food": 0.7355373097455571,
+          "fiber": 0.9999999999999984,
+          "foodDays": 55,
+          "jointDays": 55,
+          "minStructure": 0.2702960716734669
+        },
+        {
+          "days": 91,
+          "food": 0.7389099063476945,
+          "fiber": 0.9999999999999984,
+          "foodDays": 46,
+          "jointDays": 46,
+          "minStructure": 0.2936410732641085
+        },
+        {
+          "days": 91,
+          "food": 0.025244312026763475,
+          "fiber": 0.8449029912134498,
+          "foodDays": 0,
+          "jointDays": 0,
+          "minStructure": 0.24205309150316576
+        }
+      ],
+      "recoveryDays": 82,
+      "peakError": 4.547473508864641e-13,
+      "waterError": 5.632273314404301e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "layout": "mixed",
+      "timing": "shifted",
+      "mode": "heat",
+      "year": {
+        "days": 365,
+        "food": 0.46601931648765166,
+        "fiber": 0.9064741634261086,
+        "foodDays": 104,
+        "jointDays": 91,
+        "minStructure": 0.139931046261418
+      },
+      "disturbance": {
+        "days": 180,
+        "food": 0.42751497192726734,
+        "fiber": 1.0000000000000009,
+        "foodDays": 24,
+        "jointDays": 24,
+        "minStructure": 0.139931046261418
+      },
+      "recovery": {
+        "days": 180,
+        "food": 0.5027051605139545,
+        "fiber": 0.7659431289079784,
+        "foodDays": 81,
+        "jointDays": 68,
+        "minStructure": 0.2594609129662261
+      },
+      "seasonal": [
+        {
+          "days": 92,
+          "food": 0.41925819345083365,
+          "fiber": 0.6289464092448649,
+          "foodDays": 37,
+          "jointDays": 24,
+          "minStructure": 0.2636897458159897
+        },
+        {
+          "days": 91,
+          "food": 0.6461178528789443,
+          "fiber": 0.9999999999999984,
+          "foodDays": 43,
+          "jointDays": 43,
+          "minStructure": 0.23471083253672592
+        },
+        {
+          "days": 91,
+          "food": 0.5727688621324448,
+          "fiber": 0.9999999999999984,
+          "foodDays": 20,
+          "jointDays": 20,
+          "minStructure": 0.139931046261418
+        },
+        {
+          "days": 91,
+          "food": 0.22644621598329295,
+          "fiber": 0.9999999999999984,
+          "foodDays": 4,
+          "jointDays": 4,
+          "minStructure": 0.20909871653886888
+        }
+      ],
+      "recoveryDays": 83,
+      "peakError": 5.684341886080801e-13,
+      "waterError": 4.015646482002921e-9,
+      "counts": [
+        56,
+        33,
+        36,
+        0,
+        26,
+        12,
+        12,
+        12
+      ]
+    }
+  ]
+}
