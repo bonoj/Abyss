@@ -1,10 +1,10 @@
 // Conservative, dimensionless soil/surface-water network. No extra rain for any guild.
-export function createHydrology(plots,{routing=true,facilitation=true,spacing=1.55}={}){
+export function createHydrology(plots,{routing=true,facilitation=true,sedgeRetention=true,spacing=1.55}={}){
  const n=plots.length, neighbors=plots.map((p,i)=>plots.map((q,j)=>({j,d:Math.hypot(p.x-q.x,p.z-q.z)})).filter(q=>q.j!==i&&q.d<=spacing).map(q=>q.j));
  const surface=new Float64Array(n),delta=new Float64Array(n);
  const sum=()=>plots.reduce((a,p,i)=>a+p.water+surface[i],0);
  const initial=sum();let rain=0,evap=0,outflow=0,transfer=0,peakError=0;
- const retention=p=>facilitation&&p.guild>=3?Math.min(1,p.biomass):0;
+ const retention=p=>facilitation&&p.guild>=3&&(p.guild!==3||sedgeRetention)?Math.min(1,p.biomass):0;
  function step(climates){
   delta.fill(0);
   for(let i=0;i<n;i++){
