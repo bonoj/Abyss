@@ -1,1 +1,1739 @@
-{}
+{
+  "schema": "sylva-tissue-trial/v1",
+  "sites": 60,
+  "days": 1460,
+  "demandPerSite": {
+    "food": 0.0005,
+    "fiber": 0.0003
+  },
+  "results": [
+    {
+      "mix": "five",
+      "mode": "normal",
+      "configuration": "local",
+      "annual": {
+        "food": {
+          "demand": 10.949999999999987,
+          "harvest": 4.903996881487922,
+          "gapDays": 244,
+          "service": 0.4478535964829158
+        },
+        "fiber": {
+          "demand": 6.570000000000004,
+          "harvest": 4.319491634797527,
+          "gapDays": 160,
+          "service": 0.6574568698321954
+        }
+      },
+      "seasonal": [
+        {
+          "food": {
+            "demand": 2.7599999999999967,
+            "harvest": 1.1100000000000008,
+            "gapDays": 55
+          },
+          "fiber": {
+            "demand": 1.656000000000001,
+            "harvest": 0.681629507648025,
+            "gapDays": 81
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 2.5538594231051683,
+            "gapDays": 16
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 1.2353059075638029,
+            "gapDays": 82
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.0048315508189494824,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 0.36186212714949995,
+            "gapDays": 79
+          }
+        }
+      ],
+      "minStructure": 0.2113880546975342,
+      "peakError": 1.4210854715202004e-13,
+      "waterError": 5.149445314600598e-10
+    },
+    {
+      "mix": "five",
+      "mode": "normal",
+      "configuration": "routing",
+      "annual": {
+        "food": {
+          "demand": 10.949999999999987,
+          "harvest": 4.903996881487922,
+          "gapDays": 244,
+          "service": 0.4478535964829158
+        },
+        "fiber": {
+          "demand": 6.570000000000004,
+          "harvest": 4.319491634797527,
+          "gapDays": 160,
+          "service": 0.6574568698321954
+        }
+      },
+      "seasonal": [
+        {
+          "food": {
+            "demand": 2.7599999999999967,
+            "harvest": 1.1100000000000008,
+            "gapDays": 55
+          },
+          "fiber": {
+            "demand": 1.656000000000001,
+            "harvest": 0.681629507648025,
+            "gapDays": 81
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 2.5538594231051683,
+            "gapDays": 16
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 1.2353059075638029,
+            "gapDays": 82
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.0048315508189494824,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 0.36186212714949995,
+            "gapDays": 79
+          }
+        }
+      ],
+      "minStructure": 0.2113880546975342,
+      "peakError": 1.4210854715202004e-13,
+      "waterError": 5.200035957386717e-10
+    },
+    {
+      "mix": "five",
+      "mode": "normal",
+      "configuration": "living",
+      "annual": {
+        "food": {
+          "demand": 10.949999999999987,
+          "harvest": 4.903996881487922,
+          "gapDays": 244,
+          "service": 0.4478535964829158
+        },
+        "fiber": {
+          "demand": 6.570000000000004,
+          "harvest": 4.319491634797527,
+          "gapDays": 160,
+          "service": 0.6574568698321954
+        }
+      },
+      "seasonal": [
+        {
+          "food": {
+            "demand": 2.7599999999999967,
+            "harvest": 1.1100000000000008,
+            "gapDays": 55
+          },
+          "fiber": {
+            "demand": 1.656000000000001,
+            "harvest": 0.681629507648025,
+            "gapDays": 81
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 2.5538594231051683,
+            "gapDays": 16
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 1.2353059075638029,
+            "gapDays": 82
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.0048315508189494824,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 0.36186212714949995,
+            "gapDays": 79
+          }
+        }
+      ],
+      "minStructure": 0.2113880546975342,
+      "peakError": 1.4210854715202004e-13,
+      "waterError": 3.617230959207518e-10
+    },
+    {
+      "mix": "five",
+      "mode": "drought",
+      "configuration": "local",
+      "annual": {
+        "food": {
+          "demand": 10.949999999999987,
+          "harvest": 3.255350819667427,
+          "gapDays": 279,
+          "service": 0.2972923122983955
+        },
+        "fiber": {
+          "demand": 6.570000000000004,
+          "harvest": 2.3672145365736874,
+          "gapDays": 264,
+          "service": 0.3603066265713373
+        }
+      },
+      "seasonal": [
+        {
+          "food": {
+            "demand": 2.7599999999999967,
+            "harvest": 1.1100000000000008,
+            "gapDays": 55
+          },
+          "fiber": {
+            "demand": 1.656000000000001,
+            "harvest": 0.681629507648025,
+            "gapDays": 81
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 2.1047171130678657,
+            "gapDays": 42
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.6322446488388327,
+            "gapDays": 1
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.040631733461140046,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 0.028645457162362848,
+            "gapDays": 91
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.000001973138420054328,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 0.02469492292446707,
+            "gapDays": 91
+          }
+        }
+      ],
+      "minStructure": 0.05745962849350086,
+      "peakError": 1.4210854715202004e-13,
+      "waterError": 3.326476871734485e-10
+    },
+    {
+      "mix": "five",
+      "mode": "drought",
+      "configuration": "routing",
+      "annual": {
+        "food": {
+          "demand": 10.949999999999987,
+          "harvest": 3.2818759475859625,
+          "gapDays": 279,
+          "service": 0.2997146984096773
+        },
+        "fiber": {
+          "demand": 6.570000000000004,
+          "harvest": 2.4029456776688902,
+          "gapDays": 262,
+          "service": 0.3657451564184001
+        }
+      },
+      "seasonal": [
+        {
+          "food": {
+            "demand": 2.7599999999999967,
+            "harvest": 1.1100000000000008,
+            "gapDays": 55
+          },
+          "fiber": {
+            "demand": 1.656000000000001,
+            "harvest": 0.681629507648025,
+            "gapDays": 81
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 2.123299394193212,
+            "gapDays": 42
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.04857441202184252,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 0.057797627943118136,
+            "gapDays": 90
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.0000021413709074769206,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 0.025518542077746353,
+            "gapDays": 91
+          }
+        }
+      ],
+      "minStructure": 0.058482256795208624,
+      "peakError": 1.4210854715202004e-13,
+      "waterError": 3.4373215385130607e-10
+    },
+    {
+      "mix": "five",
+      "mode": "drought",
+      "configuration": "living",
+      "annual": {
+        "food": {
+          "demand": 10.949999999999987,
+          "harvest": 3.591522371790064,
+          "gapDays": 270,
+          "service": 0.32799291066575964
+        },
+        "fiber": {
+          "demand": 6.570000000000004,
+          "harvest": 2.558641017202346,
+          "gapDays": 255,
+          "service": 0.389443077199748
+        }
+      },
+      "seasonal": [
+        {
+          "food": {
+            "demand": 2.7599999999999967,
+            "harvest": 1.1100000000000008,
+            "gapDays": 55
+          },
+          "fiber": {
+            "demand": 1.656000000000001,
+            "harvest": 0.681629507648025,
+            "gapDays": 81
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 2.3384190365316213,
+            "gapDays": 33
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.14310032478008908,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 0.21238796777231952,
+            "gapDays": 83
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.0000030104783527853648,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 0.02662354178200065,
+            "gapDays": 91
+          }
+        }
+      ],
+      "minStructure": 0.06370476489317034,
+      "peakError": 1.4210854715202004e-13,
+      "waterError": 2.374349605815951e-10
+    },
+    {
+      "mix": "five",
+      "mode": "cold",
+      "configuration": "local",
+      "annual": {
+        "food": {
+          "demand": 10.949999999999987,
+          "harvest": 5.882587946039647,
+          "gapDays": 171,
+          "service": 0.537222643473941
+        },
+        "fiber": {
+          "demand": 6.570000000000004,
+          "harvest": 4.296996799488681,
+          "gapDays": 175,
+          "service": 0.6540329984001032
+        }
+      },
+      "seasonal": [
+        {
+          "food": {
+            "demand": 2.7599999999999967,
+            "harvest": 1.1100000000000008,
+            "gapDays": 55
+          },
+          "fiber": {
+            "demand": 1.656000000000001,
+            "harvest": 0.5798010964678267,
+            "gapDays": 92
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 2.729999999999997,
+            "gapDays": 0
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.596831451628889,
+            "gapDays": 14
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 2.0359513024869673,
+            "gapDays": 25
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.006636643552681799,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 0.4823642513919637,
+            "gapDays": 69
+          }
+        }
+      ],
+      "minStructure": 0.2527616847517397,
+      "peakError": 1.4210854715202004e-13,
+      "waterError": 5.674678504874464e-10
+    },
+    {
+      "mix": "five",
+      "mode": "cold",
+      "configuration": "routing",
+      "annual": {
+        "food": {
+          "demand": 10.949999999999987,
+          "harvest": 5.882587946039647,
+          "gapDays": 171,
+          "service": 0.537222643473941
+        },
+        "fiber": {
+          "demand": 6.570000000000004,
+          "harvest": 4.296996799488681,
+          "gapDays": 175,
+          "service": 0.6540329984001032
+        }
+      },
+      "seasonal": [
+        {
+          "food": {
+            "demand": 2.7599999999999967,
+            "harvest": 1.1100000000000008,
+            "gapDays": 55
+          },
+          "fiber": {
+            "demand": 1.656000000000001,
+            "harvest": 0.5798010964678267,
+            "gapDays": 92
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 2.729999999999997,
+            "gapDays": 0
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.596831451628889,
+            "gapDays": 14
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 2.0359513024869673,
+            "gapDays": 25
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.006636643552681799,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 0.4823642513919637,
+            "gapDays": 69
+          }
+        }
+      ],
+      "minStructure": 0.2527616847517397,
+      "peakError": 1.7053025658242404e-13,
+      "waterError": 5.712195161322597e-10
+    },
+    {
+      "mix": "five",
+      "mode": "cold",
+      "configuration": "living",
+      "annual": {
+        "food": {
+          "demand": 10.949999999999987,
+          "harvest": 5.882587946039647,
+          "gapDays": 171,
+          "service": 0.537222643473941
+        },
+        "fiber": {
+          "demand": 6.570000000000004,
+          "harvest": 4.296996799488681,
+          "gapDays": 175,
+          "service": 0.6540329984001032
+        }
+      },
+      "seasonal": [
+        {
+          "food": {
+            "demand": 2.7599999999999967,
+            "harvest": 1.1100000000000008,
+            "gapDays": 55
+          },
+          "fiber": {
+            "demand": 1.656000000000001,
+            "harvest": 0.5798010964678267,
+            "gapDays": 92
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 2.729999999999997,
+            "gapDays": 0
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.596831451628889,
+            "gapDays": 14
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 2.0359513024869673,
+            "gapDays": 25
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.006636643552681799,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 0.4823642513919637,
+            "gapDays": 69
+          }
+        }
+      ],
+      "minStructure": 0.2527616847517397,
+      "peakError": 1.4210854715202004e-13,
+      "waterError": 3.900595402228646e-10
+    },
+    {
+      "mix": "five",
+      "mode": "heat",
+      "configuration": "local",
+      "annual": {
+        "food": {
+          "demand": 10.949999999999987,
+          "harvest": 2.756975542746128,
+          "gapDays": 322,
+          "service": 0.25177858837864214
+        },
+        "fiber": {
+          "demand": 6.570000000000004,
+          "harvest": 2.8147238082542305,
+          "gapDays": 351,
+          "service": 0.42842067096715813
+        }
+      },
+      "seasonal": [
+        {
+          "food": {
+            "demand": 2.7599999999999967,
+            "harvest": 1.1100000000000008,
+            "gapDays": 55
+          },
+          "fiber": {
+            "demand": 1.656000000000001,
+            "harvest": 0.6817538963742248,
+            "gapDays": 80
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.4939754174434679,
+            "gapDays": 85
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 0.7642625054622791,
+            "gapDays": 89
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 1.1330255998881682,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.0928362666674274,
+            "gapDays": 91
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.019974525414491563,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 0.27587113975029937,
+            "gapDays": 91
+          }
+        }
+      ],
+      "minStructure": 0.06434297403181127,
+      "peakError": 9.947598300641403e-14,
+      "waterError": 4.5150727601139806e-10
+    },
+    {
+      "mix": "five",
+      "mode": "heat",
+      "configuration": "routing",
+      "annual": {
+        "food": {
+          "demand": 10.949999999999987,
+          "harvest": 2.759005585105971,
+          "gapDays": 322,
+          "service": 0.2519639803749748
+        },
+        "fiber": {
+          "demand": 6.570000000000004,
+          "harvest": 2.8344120535300967,
+          "gapDays": 339,
+          "service": 0.4314173597458288
+        }
+      },
+      "seasonal": [
+        {
+          "food": {
+            "demand": 2.7599999999999967,
+            "harvest": 1.1100000000000008,
+            "gapDays": 55
+          },
+          "fiber": {
+            "demand": 1.656000000000001,
+            "harvest": 0.6817538963742248,
+            "gapDays": 80
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.4939754174434679,
+            "gapDays": 85
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 0.7642625054622791,
+            "gapDays": 89
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 1.134825235842363,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.1028985700623546,
+            "gapDays": 79
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.02020493182013951,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 0.2854970816312386,
+            "gapDays": 91
+          }
+        }
+      ],
+      "minStructure": 0.06434297403181127,
+      "peakError": 1.1368683772161603e-13,
+      "waterError": 4.567368705465924e-10
+    },
+    {
+      "mix": "five",
+      "mode": "heat",
+      "configuration": "living",
+      "annual": {
+        "food": {
+          "demand": 10.949999999999987,
+          "harvest": 2.761238512131069,
+          "gapDays": 322,
+          "service": 0.2521679006512395
+        },
+        "fiber": {
+          "demand": 6.570000000000004,
+          "harvest": 2.8505587470857643,
+          "gapDays": 337,
+          "service": 0.43387499955643266
+        }
+      },
+      "seasonal": [
+        {
+          "food": {
+            "demand": 2.7599999999999967,
+            "harvest": 1.1100000000000008,
+            "gapDays": 55
+          },
+          "fiber": {
+            "demand": 1.656000000000001,
+            "harvest": 0.6817538963742248,
+            "gapDays": 80
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.4939754174434679,
+            "gapDays": 85
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 0.7642625054622791,
+            "gapDays": 89
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 1.1366817091856114,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.1121438540258703,
+            "gapDays": 77
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.02058138550198913,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 0.29239849122339057,
+            "gapDays": 91
+          }
+        }
+      ],
+      "minStructure": 0.06434297403181127,
+      "peakError": 1.2789769243681803e-13,
+      "waterError": 3.1752733775647357e-10
+    },
+    {
+      "mix": "harvest",
+      "mode": "normal",
+      "configuration": "local",
+      "annual": {
+        "food": {
+          "demand": 10.949999999999987,
+          "harvest": 6.090247998434257,
+          "gapDays": 169,
+          "service": 0.5561870318204808
+        },
+        "fiber": {
+          "demand": 6.570000000000004,
+          "harvest": 6.506680287777906,
+          "gapDays": 15,
+          "service": 0.990362296465434
+        }
+      },
+      "seasonal": [
+        {
+          "food": {
+            "demand": 2.7599999999999967,
+            "harvest": 1.1100000000000008,
+            "gapDays": 55
+          },
+          "fiber": {
+            "demand": 1.656000000000001,
+            "harvest": 1.592680287777903,
+            "gapDays": 15
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 2.6399999999999975,
+            "gapDays": 8
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 2.3342383458180955,
+            "gapDays": 15
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.006009652616163841,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        }
+      ],
+      "minStructure": 0.18234293174362995,
+      "peakError": 1.7053025658242404e-13,
+      "waterError": 5.149445314600598e-10
+    },
+    {
+      "mix": "harvest",
+      "mode": "normal",
+      "configuration": "routing",
+      "annual": {
+        "food": {
+          "demand": 10.949999999999987,
+          "harvest": 6.090247998434257,
+          "gapDays": 169,
+          "service": 0.5561870318204808
+        },
+        "fiber": {
+          "demand": 6.570000000000004,
+          "harvest": 6.506680287777906,
+          "gapDays": 15,
+          "service": 0.990362296465434
+        }
+      },
+      "seasonal": [
+        {
+          "food": {
+            "demand": 2.7599999999999967,
+            "harvest": 1.1100000000000008,
+            "gapDays": 55
+          },
+          "fiber": {
+            "demand": 1.656000000000001,
+            "harvest": 1.592680287777903,
+            "gapDays": 15
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 2.6399999999999975,
+            "gapDays": 8
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 2.3342383458180955,
+            "gapDays": 15
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.006009652616163841,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        }
+      ],
+      "minStructure": 0.18234293174362995,
+      "peakError": 1.7053025658242404e-13,
+      "waterError": 5.200035957386717e-10
+    },
+    {
+      "mix": "harvest",
+      "mode": "normal",
+      "configuration": "living",
+      "annual": {
+        "food": {
+          "demand": 10.949999999999987,
+          "harvest": 6.090247998434257,
+          "gapDays": 169,
+          "service": 0.5561870318204808
+        },
+        "fiber": {
+          "demand": 6.570000000000004,
+          "harvest": 6.506680287777906,
+          "gapDays": 15,
+          "service": 0.990362296465434
+        }
+      },
+      "seasonal": [
+        {
+          "food": {
+            "demand": 2.7599999999999967,
+            "harvest": 1.1100000000000008,
+            "gapDays": 55
+          },
+          "fiber": {
+            "demand": 1.656000000000001,
+            "harvest": 1.592680287777903,
+            "gapDays": 15
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 2.6399999999999975,
+            "gapDays": 8
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 2.3342383458180955,
+            "gapDays": 15
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.006009652616163841,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        }
+      ],
+      "minStructure": 0.18234293174362995,
+      "peakError": 1.7053025658242404e-13,
+      "waterError": 5.200035957386717e-10
+    },
+    {
+      "mix": "harvest",
+      "mode": "drought",
+      "configuration": "local",
+      "annual": {
+        "food": {
+          "demand": 10.949999999999987,
+          "harvest": 3.668493571705548,
+          "gapDays": 257,
+          "service": 0.33502224399137465
+        },
+        "fiber": {
+          "demand": 6.570000000000004,
+          "harvest": 4.640791059346615,
+          "gapDays": 121,
+          "service": 0.7063608918335788
+        }
+      },
+      "seasonal": [
+        {
+          "food": {
+            "demand": 2.7599999999999967,
+            "harvest": 1.1100000000000008,
+            "gapDays": 55
+          },
+          "fiber": {
+            "demand": 1.656000000000001,
+            "harvest": 1.592680287777903,
+            "gapDays": 15
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 2.4677455330193414,
+            "gapDays": 20
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.09074567749404908,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.3814349451259869,
+            "gapDays": 15
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.0000023611921567158054,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 0.02867582644272348,
+            "gapDays": 91
+          }
+        }
+      ],
+      "minStructure": 0.05254934678775732,
+      "peakError": 1.4210854715202004e-13,
+      "waterError": 3.326476871734485e-10
+    },
+    {
+      "mix": "harvest",
+      "mode": "drought",
+      "configuration": "routing",
+      "annual": {
+        "food": {
+          "demand": 10.949999999999987,
+          "harvest": 3.6954617368934706,
+          "gapDays": 257,
+          "service": 0.33748509012725797
+        },
+        "fiber": {
+          "demand": 6.570000000000004,
+          "harvest": 4.6687798103753435,
+          "gapDays": 120,
+          "service": 0.7106209757040093
+        }
+      },
+      "seasonal": [
+        {
+          "food": {
+            "demand": 2.7599999999999967,
+            "harvest": 1.1100000000000008,
+            "gapDays": 55
+          },
+          "fiber": {
+            "demand": 1.656000000000001,
+            "harvest": 1.592680287777903,
+            "gapDays": 15
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 2.4880892838969935,
+            "gapDays": 20
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.09736978017276003,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.4078078930659186,
+            "gapDays": 14
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.000002672823716069949,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 0.03029162953152152,
+            "gapDays": 91
+          }
+        }
+      ],
+      "minStructure": 0.0534877884255881,
+      "peakError": 1.4210854715202004e-13,
+      "waterError": 3.4373215385130607e-10
+    },
+    {
+      "mix": "harvest",
+      "mode": "drought",
+      "configuration": "living",
+      "annual": {
+        "food": {
+          "demand": 10.949999999999987,
+          "harvest": 3.6954617368934706,
+          "gapDays": 257,
+          "service": 0.33748509012725797
+        },
+        "fiber": {
+          "demand": 6.570000000000004,
+          "harvest": 4.6687798103753435,
+          "gapDays": 120,
+          "service": 0.7106209757040093
+        }
+      },
+      "seasonal": [
+        {
+          "food": {
+            "demand": 2.7599999999999967,
+            "harvest": 1.1100000000000008,
+            "gapDays": 55
+          },
+          "fiber": {
+            "demand": 1.656000000000001,
+            "harvest": 1.592680287777903,
+            "gapDays": 15
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 2.4880892838969935,
+            "gapDays": 20
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.09736978017276003,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.4078078930659186,
+            "gapDays": 14
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.000002672823716069949,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 0.03029162953152152,
+            "gapDays": 91
+          }
+        }
+      ],
+      "minStructure": 0.0534877884255881,
+      "peakError": 1.4210854715202004e-13,
+      "waterError": 3.4373215385130607e-10
+    },
+    {
+      "mix": "harvest",
+      "mode": "cold",
+      "configuration": "local",
+      "annual": {
+        "food": {
+          "demand": 10.949999999999987,
+          "harvest": 6.746034346580696,
+          "gapDays": 141,
+          "service": 0.6160761960347675
+        },
+        "fiber": {
+          "demand": 6.570000000000004,
+          "harvest": 6.506680287777906,
+          "gapDays": 15,
+          "service": 0.990362296465434
+        }
+      },
+      "seasonal": [
+        {
+          "food": {
+            "demand": 2.7599999999999967,
+            "harvest": 1.1100000000000008,
+            "gapDays": 55
+          },
+          "fiber": {
+            "demand": 1.656000000000001,
+            "harvest": 1.592680287777903,
+            "gapDays": 15
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 2.729999999999997,
+            "gapDays": 0
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 2.729999999999997,
+            "gapDays": 0
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.176034346580701,
+            "gapDays": 86
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        }
+      ],
+      "minStructure": 0.23690274368907654,
+      "peakError": 1.7053025658242404e-13,
+      "waterError": 5.674678504874464e-10
+    },
+    {
+      "mix": "harvest",
+      "mode": "cold",
+      "configuration": "routing",
+      "annual": {
+        "food": {
+          "demand": 10.949999999999987,
+          "harvest": 6.746034346580696,
+          "gapDays": 141,
+          "service": 0.6160761960347675
+        },
+        "fiber": {
+          "demand": 6.570000000000004,
+          "harvest": 6.506680287777906,
+          "gapDays": 15,
+          "service": 0.990362296465434
+        }
+      },
+      "seasonal": [
+        {
+          "food": {
+            "demand": 2.7599999999999967,
+            "harvest": 1.1100000000000008,
+            "gapDays": 55
+          },
+          "fiber": {
+            "demand": 1.656000000000001,
+            "harvest": 1.592680287777903,
+            "gapDays": 15
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 2.729999999999997,
+            "gapDays": 0
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 2.729999999999997,
+            "gapDays": 0
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.176034346580701,
+            "gapDays": 86
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        }
+      ],
+      "minStructure": 0.23690274368907654,
+      "peakError": 1.5631940186722204e-13,
+      "waterError": 5.712195161322597e-10
+    },
+    {
+      "mix": "harvest",
+      "mode": "cold",
+      "configuration": "living",
+      "annual": {
+        "food": {
+          "demand": 10.949999999999987,
+          "harvest": 6.746034346580696,
+          "gapDays": 141,
+          "service": 0.6160761960347675
+        },
+        "fiber": {
+          "demand": 6.570000000000004,
+          "harvest": 6.506680287777906,
+          "gapDays": 15,
+          "service": 0.990362296465434
+        }
+      },
+      "seasonal": [
+        {
+          "food": {
+            "demand": 2.7599999999999967,
+            "harvest": 1.1100000000000008,
+            "gapDays": 55
+          },
+          "fiber": {
+            "demand": 1.656000000000001,
+            "harvest": 1.592680287777903,
+            "gapDays": 15
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 2.729999999999997,
+            "gapDays": 0
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 2.729999999999997,
+            "gapDays": 0
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.176034346580701,
+            "gapDays": 86
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        }
+      ],
+      "minStructure": 0.23690274368907654,
+      "peakError": 1.5631940186722204e-13,
+      "waterError": 5.712195161322597e-10
+    },
+    {
+      "mix": "harvest",
+      "mode": "heat",
+      "configuration": "local",
+      "annual": {
+        "food": {
+          "demand": 10.949999999999987,
+          "harvest": 3.88570468395978,
+          "gapDays": 321,
+          "service": 0.3548588752474689
+        },
+        "fiber": {
+          "demand": 6.570000000000004,
+          "harvest": 5.689563350737832,
+          "gapDays": 68,
+          "service": 0.8659913775856665
+        }
+      },
+      "seasonal": [
+        {
+          "food": {
+            "demand": 2.7599999999999967,
+            "harvest": 1.1100000000000008,
+            "gapDays": 55
+          },
+          "fiber": {
+            "demand": 1.656000000000001,
+            "harvest": 1.592680287777903,
+            "gapDays": 15
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.7797094232593943,
+            "gapDays": 84
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 1.9320446869434613,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.631989312029583,
+            "gapDays": 6
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.06395057375692388,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 0.8268937509303443,
+            "gapDays": 47
+          }
+        }
+      ],
+      "minStructure": 0.06151972068674502,
+      "peakError": 1.5631940186722204e-13,
+      "waterError": 4.5150727601139806e-10
+    },
+    {
+      "mix": "harvest",
+      "mode": "heat",
+      "configuration": "routing",
+      "annual": {
+        "food": {
+          "demand": 10.949999999999987,
+          "harvest": 3.8890347374257197,
+          "gapDays": 321,
+          "service": 0.35516298971924426
+        },
+        "fiber": {
+          "demand": 6.570000000000004,
+          "harvest": 5.700404126696254,
+          "gapDays": 68,
+          "service": 0.8676414195884704
+        }
+      },
+      "seasonal": [
+        {
+          "food": {
+            "demand": 2.7599999999999967,
+            "harvest": 1.1100000000000008,
+            "gapDays": 55
+          },
+          "fiber": {
+            "demand": 1.656000000000001,
+            "harvest": 1.592680287777903,
+            "gapDays": 15
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.7797094232593943,
+            "gapDays": 84
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 1.9345729238514309,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.631989312029583,
+            "gapDays": 6
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.06475239031489409,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 0.8377345268887664,
+            "gapDays": 47
+          }
+        }
+      ],
+      "minStructure": 0.06151972068674502,
+      "peakError": 1.4210854715202004e-13,
+      "waterError": 4.567368705465924e-10
+    },
+    {
+      "mix": "harvest",
+      "mode": "heat",
+      "configuration": "living",
+      "annual": {
+        "food": {
+          "demand": 10.949999999999987,
+          "harvest": 3.8890347374257197,
+          "gapDays": 321,
+          "service": 0.35516298971924426
+        },
+        "fiber": {
+          "demand": 6.570000000000004,
+          "harvest": 5.700404126696254,
+          "gapDays": 68,
+          "service": 0.8676414195884704
+        }
+      },
+      "seasonal": [
+        {
+          "food": {
+            "demand": 2.7599999999999967,
+            "harvest": 1.1100000000000008,
+            "gapDays": 55
+          },
+          "fiber": {
+            "demand": 1.656000000000001,
+            "harvest": 1.592680287777903,
+            "gapDays": 15
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.7797094232593943,
+            "gapDays": 84
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.638000000000001,
+            "gapDays": 0
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 1.9345729238514309,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 1.631989312029583,
+            "gapDays": 6
+          }
+        },
+        {
+          "food": {
+            "demand": 2.729999999999997,
+            "harvest": 0.06475239031489409,
+            "gapDays": 91
+          },
+          "fiber": {
+            "demand": 1.638000000000001,
+            "harvest": 0.8377345268887664,
+            "gapDays": 47
+          }
+        }
+      ],
+      "minStructure": 0.06151972068674502,
+      "peakError": 1.4210854715202004e-13,
+      "waterError": 4.567368705465924e-10
+    }
+  ]
+}
