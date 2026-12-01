@@ -17,6 +17,8 @@
 
 **Strand — current natural-world frontier:** [Strand README and cold-boot handoff](shell/codex/strand/README.md). Open with [`?world=strand`](https://bonoj.github.io/Abyss/shell/?world=strand). Begin there for weathered stone, moss, ferns, roots and mist; its invariants, source links, verification status and next steps live in that README. Entropy remains the default.
 
+**Sylva — seasonal ecology frontier:** [Sylva README and turn handoff](shell/codex/sylva/README.md). Open with [`?world=sylva`](https://bonoj.github.io/Abyss/shell/?world=sylva). Independent ecological state on shared Shell; Entropy remains default and Strand unchanged.
+
 ## What Shell contains
 
 ```text
