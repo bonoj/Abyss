@@ -2,7 +2,8 @@ import * as T from 'https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.modul
 import {createHermeticon} from '../../arcana/hermeticon.js';
 import {createTerrain} from '../../arcana/terrain.js';
 import {createTerrainSurfaceQuery} from '../../arcana/terrain-surface-query.js';
-import {createEcology,GUILDS,smoke} from './ecology.mjs';
+import {GUILDS,smoke} from './ecology.mjs';
+import {createTissueEcology} from './tissues.mjs';
 export function createSylva(){
  const test=smoke(),world=createHermeticon();world.group.name='Sylva';world.group.add(world.content);
  const terrain=createTerrain({topology:'atlas'});world.content.add(terrain.group);
@@ -14,7 +15,7 @@ export function createSylva(){
   const guild=y>1.2?4:y<-.4?3:((ix+iz*3)%3+3)%3;
   sites.push({x,y,z,elevation:y,guild});
  }
- const ecology=createEcology(sites,{hydrology:{routing:true,facilitation:true}});
+ const ecology=createTissueEcology(sites,{hydrology:{routing:true,facilitation:true}});
  const dummy=new T.Object3D(),batches=[];
  for(let g=0;g<GUILDS.length;g++){
   const plots=ecology.plots.filter(p=>p.guild===g);if(!plots.length)continue;
@@ -29,7 +30,7 @@ export function createSylva(){
  function renderState(){
   for(const {g,plots,canopy,trunks} of batches){
    plots.forEach((p,i)=>{
-    const b=Math.max(.04,p.biomass),size=Math.sqrt(b),height=g<2?.55+size*.65:g===4?.08:.16+size*.35;
+    const b=Math.max(.04,p.structure),size=Math.sqrt(b),height=g<2?.55+size*.65:g===4?.08:.16+size*.35;
     dummy.rotation.set(0,i*2.399,0);
     dummy.position.set(p.x,p.y+height,p.z);dummy.scale.set(size*(g===4?1.7:1.3),size*(g===4?.35:1.5),size*(g===4?1.7:1.3));dummy.updateMatrix();canopy.setMatrixAt(i,dummy.matrix);
     if(trunks){dummy.position.set(p.x,p.y+height/2,p.z);dummy.scale.set(size,height,size);dummy.updateMatrix();trunks.setMatrixAt(i,dummy.matrix)}
@@ -41,6 +42,6 @@ export function createSylva(){
  world.update=dt=>{if(document.hidden)return;accumulator+=Math.min(dt,.2)*12;let changed=false;while(accumulator>=1){ecology.step();accumulator--;changed=true}if(changed)renderState()};
  world.attachView=()=>{};world.observationTargets=()=>({terrain:terrain.group});
  world.setClimate=m=>ecology.setMode(m);
- const vessel=world.inspect.bind(world);world.inspect=()=>({name:'Sylva',shell:vessel(),terrain:terrain.inspect(),ecology:ecology.inspect(),smoke:test,limits:['Illustrative guild proxies; no calibrated yields or population survival','Water routing uses dimensionless local graph fluxes; no agents, spatial nutrient exchange or plant reproduction yet']});
+ const vessel=world.inspect.bind(world);world.inspect=()=>({name:'Sylva',shell:vessel(),terrain:terrain.inspect(),ecology:ecology.inspect(),smoke:test,limits:['Illustrative guild and tissue proxies; no calibrated yields or population survival; rendered size follows structural reserve','Water routing uses dimensionless local graph fluxes; no agents, spatial nutrient exchange or plant reproduction yet']});
  return world;
 }
