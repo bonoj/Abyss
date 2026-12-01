@@ -1,1 +1,936 @@
-{}
+{
+  "schema": "sylva-baseline/v1",
+  "sites": 60,
+  "days": 1460,
+  "disturbance": [
+    811,
+    990
+  ],
+  "demandPerDay": 0.048,
+  "results": [
+    {
+      "treatment": "mixed-five",
+      "mode": "normal",
+      "yearService": 0.675954,
+      "fullDays": 235,
+      "windowService": 0.993361,
+      "minLivingReserve": 0.333482,
+      "recoveryDays": 0,
+      "harvestGuilds": 3,
+      "peakError": 8.526512829121202e-14,
+      "seasons": [
+        {
+          "days": 92,
+          "gapDays": 86,
+          "service": 0.151696
+        },
+        {
+          "days": 91,
+          "gapDays": 0,
+          "service": 1
+        },
+        {
+          "days": 91,
+          "gapDays": 0,
+          "service": 1
+        },
+        {
+          "days": 91,
+          "gapDays": 44,
+          "service": 0.55788
+        }
+      ]
+    },
+    {
+      "treatment": "mixed-five",
+      "mode": "drought",
+      "yearService": 0.337229,
+      "fullDays": 111,
+      "windowService": 0.666319,
+      "minLivingReserve": 0.219386,
+      "recoveryDays": 212,
+      "harvestGuilds": 3,
+      "peakError": 7.105427357601002e-14,
+      "seasons": [
+        {
+          "days": 92,
+          "gapDays": 86,
+          "service": 0.151696
+        },
+        {
+          "days": 91,
+          "gapDays": 0,
+          "service": 1
+        },
+        {
+          "days": 91,
+          "gapDays": 77,
+          "service": 0.199257
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        }
+      ]
+    },
+    {
+      "treatment": "mixed-five",
+      "mode": "cold",
+      "yearService": 0.672136,
+      "fullDays": 225,
+      "windowService": 0.977941,
+      "minLivingReserve": 0.333482,
+      "recoveryDays": 0,
+      "harvestGuilds": 3,
+      "peakError": 9.947598300641403e-14,
+      "seasons": [
+        {
+          "days": 92,
+          "gapDays": 92,
+          "service": 0.122441
+        },
+        {
+          "days": 91,
+          "gapDays": 2,
+          "service": 0.999075
+        },
+        {
+          "days": 91,
+          "gapDays": 0,
+          "service": 1
+        },
+        {
+          "days": 91,
+          "gapDays": 46,
+          "service": 0.573067
+        }
+      ]
+    },
+    {
+      "treatment": "mixed-five",
+      "mode": "heat",
+      "yearService": 0.393175,
+      "fullDays": 57,
+      "windowService": 0.720652,
+      "minLivingReserve": 0.316024,
+      "recoveryDays": 193,
+      "harvestGuilds": 3,
+      "peakError": 8.526512829121202e-14,
+      "seasons": [
+        {
+          "days": 92,
+          "gapDays": 92,
+          "service": 0.058607
+        },
+        {
+          "days": 91,
+          "gapDays": 75,
+          "service": 0.686546
+        },
+        {
+          "days": 91,
+          "gapDays": 50,
+          "service": 0.808934
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0.022291
+        }
+      ]
+    },
+    {
+      "treatment": "mixed-harvest",
+      "mode": "normal",
+      "yearService": 0.853247,
+      "fullDays": 302,
+      "windowService": 1,
+      "minLivingReserve": 0.359529,
+      "recoveryDays": 0,
+      "harvestGuilds": 3,
+      "peakError": 1.1368683772161603e-13,
+      "seasons": [
+        {
+          "days": 92,
+          "gapDays": 63,
+          "service": 0.417773
+        },
+        {
+          "days": 91,
+          "gapDays": 0,
+          "service": 1
+        },
+        {
+          "days": 91,
+          "gapDays": 0,
+          "service": 1
+        },
+        {
+          "days": 91,
+          "gapDays": 0,
+          "service": 1
+        }
+      ]
+    },
+    {
+      "treatment": "mixed-harvest",
+      "mode": "drought",
+      "yearService": 0.52476,
+      "fullDays": 180,
+      "windowService": 0.917235,
+      "minLivingReserve": 0.259201,
+      "recoveryDays": 202,
+      "harvestGuilds": 3,
+      "peakError": 7.105427357601002e-14,
+      "seasons": [
+        {
+          "days": 92,
+          "gapDays": 63,
+          "service": 0.417773
+        },
+        {
+          "days": 91,
+          "gapDays": 0,
+          "service": 1
+        },
+        {
+          "days": 91,
+          "gapDays": 31,
+          "service": 0.682442
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        }
+      ]
+    },
+    {
+      "treatment": "mixed-harvest",
+      "mode": "cold",
+      "yearService": 0.844336,
+      "fullDays": 290,
+      "windowService": 0.993549,
+      "minLivingReserve": 0.356315,
+      "recoveryDays": 0,
+      "harvestGuilds": 3,
+      "peakError": 1.4210854715202004e-13,
+      "seasons": [
+        {
+          "days": 92,
+          "gapDays": 69,
+          "service": 0.405151
+        },
+        {
+          "days": 91,
+          "gapDays": 0,
+          "service": 1
+        },
+        {
+          "days": 91,
+          "gapDays": 0,
+          "service": 1
+        },
+        {
+          "days": 91,
+          "gapDays": 6,
+          "service": 0.97702
+        }
+      ]
+    },
+    {
+      "treatment": "mixed-harvest",
+      "mode": "heat",
+      "yearService": 0.732497,
+      "fullDays": 254,
+      "windowService": 1,
+      "minLivingReserve": 0.336471,
+      "recoveryDays": 0,
+      "harvestGuilds": 3,
+      "peakError": 1.1368683772161603e-13,
+      "seasons": [
+        {
+          "days": 92,
+          "gapDays": 63,
+          "service": 0.417773
+        },
+        {
+          "days": 91,
+          "gapDays": 0,
+          "service": 1
+        },
+        {
+          "days": 91,
+          "gapDays": 0,
+          "service": 1
+        },
+        {
+          "days": 91,
+          "gapDays": 48,
+          "service": 0.515674
+        }
+      ]
+    },
+    {
+      "treatment": "willow",
+      "mode": "normal",
+      "yearService": 0.927849,
+      "fullDays": 329,
+      "windowService": 1,
+      "minLivingReserve": 0.393371,
+      "recoveryDays": 0,
+      "harvestGuilds": 1,
+      "peakError": 1.1084466677857563e-12,
+      "seasons": [
+        {
+          "days": 92,
+          "gapDays": 36,
+          "service": 0.713748
+        },
+        {
+          "days": 91,
+          "gapDays": 0,
+          "service": 1
+        },
+        {
+          "days": 91,
+          "gapDays": 0,
+          "service": 1
+        },
+        {
+          "days": 91,
+          "gapDays": 0,
+          "service": 1
+        }
+      ]
+    },
+    {
+      "treatment": "willow",
+      "mode": "drought",
+      "yearService": 0.628952,
+      "fullDays": 217,
+      "windowService": 0.977236,
+      "minLivingReserve": 0.291129,
+      "recoveryDays": 201,
+      "harvestGuilds": 1,
+      "peakError": 7.958078640513122e-13,
+      "seasons": [
+        {
+          "days": 92,
+          "gapDays": 36,
+          "service": 0.713748
+        },
+        {
+          "days": 91,
+          "gapDays": 0,
+          "service": 1
+        },
+        {
+          "days": 91,
+          "gapDays": 21,
+          "service": 0.801127
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        }
+      ]
+    },
+    {
+      "treatment": "willow",
+      "mode": "cold",
+      "yearService": 0.927849,
+      "fullDays": 329,
+      "windowService": 1,
+      "minLivingReserve": 0.393371,
+      "recoveryDays": 0,
+      "harvestGuilds": 1,
+      "peakError": 9.094947017729282e-13,
+      "seasons": [
+        {
+          "days": 92,
+          "gapDays": 36,
+          "service": 0.713748
+        },
+        {
+          "days": 91,
+          "gapDays": 0,
+          "service": 1
+        },
+        {
+          "days": 91,
+          "gapDays": 0,
+          "service": 1
+        },
+        {
+          "days": 91,
+          "gapDays": 0,
+          "service": 1
+        }
+      ]
+    },
+    {
+      "treatment": "willow",
+      "mode": "heat",
+      "yearService": 0.763147,
+      "fullDays": 248,
+      "windowService": 0.963248,
+      "minLivingReserve": 0.353329,
+      "recoveryDays": 0,
+      "harvestGuilds": 1,
+      "peakError": 9.663381206337363e-13,
+      "seasons": [
+        {
+          "days": 92,
+          "gapDays": 36,
+          "service": 0.713748
+        },
+        {
+          "days": 91,
+          "gapDays": 0,
+          "service": 1
+        },
+        {
+          "days": 91,
+          "gapDays": 27,
+          "service": 0.927303
+        },
+        {
+          "days": 91,
+          "gapDays": 54,
+          "service": 0.41208
+        }
+      ]
+    },
+    {
+      "treatment": "chestnut",
+      "mode": "normal",
+      "yearService": 0.816221,
+      "fullDays": 291,
+      "windowService": 0.91649,
+      "minLivingReserve": 0.367636,
+      "recoveryDays": 0,
+      "harvestGuilds": 1,
+      "peakError": 1.3500311979441904e-12,
+      "seasons": [
+        {
+          "days": 92,
+          "gapDays": 65,
+          "service": 0.308203
+        },
+        {
+          "days": 91,
+          "gapDays": 9,
+          "service": 0.962262
+        },
+        {
+          "days": 91,
+          "gapDays": 0,
+          "service": 1
+        },
+        {
+          "days": 91,
+          "gapDays": 0,
+          "service": 1
+        }
+      ]
+    },
+    {
+      "treatment": "chestnut",
+      "mode": "drought",
+      "yearService": 0.528978,
+      "fullDays": 186,
+      "windowService": 0.91649,
+      "minLivingReserve": 0.328752,
+      "recoveryDays": 225,
+      "harvestGuilds": 1,
+      "peakError": 1.1368683772161603e-12,
+      "seasons": [
+        {
+          "days": 92,
+          "gapDays": 65,
+          "service": 0.308203
+        },
+        {
+          "days": 91,
+          "gapDays": 9,
+          "service": 0.962262
+        },
+        {
+          "days": 91,
+          "gapDays": 14,
+          "service": 0.847872
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        }
+      ]
+    },
+    {
+      "treatment": "chestnut",
+      "mode": "cold",
+      "yearService": 0.511299,
+      "fullDays": 172,
+      "windowService": 0.73223,
+      "minLivingReserve": 0.333978,
+      "recoveryDays": 222,
+      "harvestGuilds": 1,
+      "peakError": 1.0231815394945443e-12,
+      "seasons": [
+        {
+          "days": 92,
+          "gapDays": 65,
+          "service": 0.303829
+        },
+        {
+          "days": 91,
+          "gapDays": 46,
+          "service": 0.602214
+        },
+        {
+          "days": 91,
+          "gapDays": 0,
+          "service": 1
+        },
+        {
+          "days": 91,
+          "gapDays": 82,
+          "service": 0.141431
+        }
+      ]
+    },
+    {
+      "treatment": "chestnut",
+      "mode": "heat",
+      "yearService": 0.842216,
+      "fullDays": 304,
+      "windowService": 0.969202,
+      "minLivingReserve": 0.367636,
+      "recoveryDays": 0,
+      "harvestGuilds": 1,
+      "peakError": 1.3926637620897964e-12,
+      "seasons": [
+        {
+          "days": 92,
+          "gapDays": 61,
+          "service": 0.374007
+        },
+        {
+          "days": 91,
+          "gapDays": 0,
+          "service": 1
+        },
+        {
+          "days": 91,
+          "gapDays": 0,
+          "service": 1
+        },
+        {
+          "days": 91,
+          "gapDays": 0,
+          "service": 1
+        }
+      ]
+    },
+    {
+      "treatment": "rye",
+      "mode": "normal",
+      "yearService": 0.52982,
+      "fullDays": 171,
+      "windowService": 0.718967,
+      "minLivingReserve": 0.268773,
+      "recoveryDays": 0,
+      "harvestGuilds": 1,
+      "peakError": 1.1368683772161603e-13,
+      "seasons": [
+        {
+          "days": 92,
+          "gapDays": 73,
+          "service": 0.232092
+        },
+        {
+          "days": 91,
+          "gapDays": 27,
+          "service": 0.759549
+        },
+        {
+          "days": 91,
+          "gapDays": 43,
+          "service": 0.684561
+        },
+        {
+          "days": 91,
+          "gapDays": 51,
+          "service": 0.446351
+        }
+      ]
+    },
+    {
+      "treatment": "rye",
+      "mode": "drought",
+      "yearService": 0.245023,
+      "fullDays": 83,
+      "windowService": 0.444893,
+      "minLivingReserve": 0.08,
+      "recoveryDays": 198,
+      "harvestGuilds": 1,
+      "peakError": 8.526512829121202e-14,
+      "seasons": [
+        {
+          "days": 92,
+          "gapDays": 73,
+          "service": 0.232092
+        },
+        {
+          "days": 91,
+          "gapDays": 27,
+          "service": 0.748141
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        }
+      ]
+    },
+    {
+      "treatment": "rye",
+      "mode": "cold",
+      "yearService": 0.730159,
+      "fullDays": 264,
+      "windowService": 1,
+      "minLivingReserve": 0.268773,
+      "recoveryDays": 0,
+      "harvestGuilds": 1,
+      "peakError": 8.526512829121202e-14,
+      "seasons": [
+        {
+          "days": 92,
+          "gapDays": 73,
+          "service": 0.232092
+        },
+        {
+          "days": 91,
+          "gapDays": 0,
+          "service": 1
+        },
+        {
+          "days": 91,
+          "gapDays": 0,
+          "service": 1
+        },
+        {
+          "days": 91,
+          "gapDays": 28,
+          "service": 0.694015
+        }
+      ]
+    },
+    {
+      "treatment": "rye",
+      "mode": "heat",
+      "yearService": 0.031103,
+      "fullDays": 9,
+      "windowService": 0.011111,
+      "minLivingReserve": 0.09873,
+      "recoveryDays": 183,
+      "harvestGuilds": 1,
+      "peakError": 8.526512829121202e-14,
+      "seasons": [
+        {
+          "days": 92,
+          "gapDays": 83,
+          "service": 0.123397
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        }
+      ]
+    },
+    {
+      "treatment": "sedge",
+      "mode": "normal",
+      "yearService": 0,
+      "fullDays": 0,
+      "windowService": 0,
+      "minLivingReserve": 0.354171,
+      "recoveryDays": null,
+      "harvestGuilds": 0,
+      "peakError": 5.684341886080802e-14,
+      "seasons": [
+        {
+          "days": 92,
+          "gapDays": 92,
+          "service": 0
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        }
+      ]
+    },
+    {
+      "treatment": "sedge",
+      "mode": "drought",
+      "yearService": 0,
+      "fullDays": 0,
+      "windowService": 0,
+      "minLivingReserve": 0.250951,
+      "recoveryDays": null,
+      "harvestGuilds": 0,
+      "peakError": 5.684341886080802e-14,
+      "seasons": [
+        {
+          "days": 92,
+          "gapDays": 92,
+          "service": 0
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        }
+      ]
+    },
+    {
+      "treatment": "sedge",
+      "mode": "cold",
+      "yearService": 0,
+      "fullDays": 0,
+      "windowService": 0,
+      "minLivingReserve": 0.354171,
+      "recoveryDays": null,
+      "harvestGuilds": 0,
+      "peakError": 5.684341886080802e-14,
+      "seasons": [
+        {
+          "days": 92,
+          "gapDays": 92,
+          "service": 0
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        }
+      ]
+    },
+    {
+      "treatment": "sedge",
+      "mode": "heat",
+      "yearService": 0,
+      "fullDays": 0,
+      "windowService": 0,
+      "minLivingReserve": 0.354171,
+      "recoveryDays": null,
+      "harvestGuilds": 0,
+      "peakError": 7.105427357601002e-14,
+      "seasons": [
+        {
+          "days": 92,
+          "gapDays": 92,
+          "service": 0
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        }
+      ]
+    },
+    {
+      "treatment": "moss",
+      "mode": "normal",
+      "yearService": 0,
+      "fullDays": 0,
+      "windowService": 0,
+      "minLivingReserve": 0.339564,
+      "recoveryDays": null,
+      "harvestGuilds": 0,
+      "peakError": 1.4210854715202004e-13,
+      "seasons": [
+        {
+          "days": 92,
+          "gapDays": 92,
+          "service": 0
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        }
+      ]
+    },
+    {
+      "treatment": "moss",
+      "mode": "drought",
+      "yearService": 0,
+      "fullDays": 0,
+      "windowService": 0,
+      "minLivingReserve": 0.205715,
+      "recoveryDays": null,
+      "harvestGuilds": 0,
+      "peakError": 1.2789769243681803e-13,
+      "seasons": [
+        {
+          "days": 92,
+          "gapDays": 92,
+          "service": 0
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        }
+      ]
+    },
+    {
+      "treatment": "moss",
+      "mode": "cold",
+      "yearService": 0,
+      "fullDays": 0,
+      "windowService": 0,
+      "minLivingReserve": 0.351098,
+      "recoveryDays": null,
+      "harvestGuilds": 0,
+      "peakError": 1.2789769243681803e-13,
+      "seasons": [
+        {
+          "days": 92,
+          "gapDays": 92,
+          "service": 0
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        }
+      ]
+    },
+    {
+      "treatment": "moss",
+      "mode": "heat",
+      "yearService": 0,
+      "fullDays": 0,
+      "windowService": 0,
+      "minLivingReserve": 0.226367,
+      "recoveryDays": null,
+      "harvestGuilds": 0,
+      "peakError": 1.8474111129762605e-13,
+      "seasons": [
+        {
+          "days": 92,
+          "gapDays": 92,
+          "service": 0
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        },
+        {
+          "days": 91,
+          "gapDays": 91,
+          "service": 0
+        }
+      ]
+    }
+  ]
+}
