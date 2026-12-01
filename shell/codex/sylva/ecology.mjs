@@ -1,3 +1,4 @@
+import {createHydrology} from './hydrology.mjs';
 // Sylva 01: dimensionless, deterministic seasonal cohort experiment.
 export const GUILDS=Object.freeze([
  {id:'willow',species:'Salix viminalis',opt:15,span:18,rate:.011,turnover:.0015,color:0x749b43},
@@ -7,16 +8,18 @@ export const GUILDS=Object.freeze([
  {id:'moss',species:'Polytrichum commune',opt:7,span:16,rate:.008,turnover:.002,color:0x72904c}
 ]);
 const clamp=(x,a,b)=>Math.min(b,Math.max(a,x));
-export function createEcology(sites){
+export function createEcology(sites,{hydrology=null}={}){
  const plots=sites.map((s,i)=>({...s,id:i,biomass:.35,nutrient:1,detritus:.15,water:.55}));
+ const water=hydrology?createHydrology(plots,hydrology):null;
  let day=0,harvest=0,shortfall=0,mode='normal';
  const initial=plots.reduce((a,p)=>a+p.biomass+p.nutrient+p.detritus,0);
  const climate=p=>{const angle=2*Math.PI*(day-80)/365;return {temp:12+13*Math.sin(angle)-p.elevation*2.2+(mode==='cold'?-8:mode==='heat'?8:0),rain:(.012+.006*Math.cos(angle))*(mode==='drought'?.12:1),light:.62+.38*Math.sin(angle)}};
  function step(){
   day++;let available=0;const demand=.0008*plots.length;
+  if(water)water.step(plots.map(climate));
   for(const p of plots){
    const g=GUILDS[p.guild],c=climate(p);
-   p.water=clamp(p.water+c.rain*(p.guild===3?1.5:1)-.009*Math.max(.2,(c.temp+10)/25),0,1);
+   if(!water)p.water=clamp(p.water+c.rain*(p.guild===3?1.5:1)-.009*Math.max(.2,(c.temp+10)/25),0,1);
    const suitability=Math.max(0,1-Math.abs(c.temp-g.opt)/g.span)*clamp(c.light,0,1)*Math.min(1,p.water*2);
    const decay=Math.min(p.detritus,.012*p.detritus*Math.max(.1,clamp((c.temp+8)/28,0,1))*p.water);
    p.detritus-=decay;p.nutrient+=decay;
@@ -30,7 +33,7 @@ export function createEcology(sites){
  }
  function inspect(){
   const pools=plots.reduce((a,p)=>{a.biomass+=p.biomass;a.nutrient+=p.nutrient;a.detritus+=p.detritus;return a},{biomass:0,nutrient:0,detritus:0});
-  return {schema:'sylva-ecology/v1',day,mode,plots:plots.length,pools,conservationError:pools.biomass+pools.nutrient+pools.detritus-initial,harvest,shortfall,guilds:GUILDS.map((g,i)=>({id:g.id,species:g.species,count:plots.filter(p=>p.guild===i).length,biomass:plots.filter(p=>p.guild===i).reduce((a,p)=>a+p.biomass,0)})),units:'dimensionless nutrient-equivalent proxies; harvest returned immediately to detritus'};
+  return {schema:'sylva-ecology/v1',day,mode,plots:plots.length,pools,conservationError:pools.biomass+pools.nutrient+pools.detritus-initial,harvest,shortfall, ...(water?{hydrology:water.inspect()}:{}),guilds:GUILDS.map((g,i)=>({id:g.id,species:g.species,count:plots.filter(p=>p.guild===i).length,biomass:plots.filter(p=>p.guild===i).reduce((a,p)=>a+p.biomass,0)})),units:'dimensionless nutrient-equivalent proxies; harvest returned immediately to detritus'};
  }
  return {plots,step,inspect,climate,setMode(m){if(!['normal','cold','heat','drought'].includes(m))throw Error('unknown climate');mode=m}};
 }
