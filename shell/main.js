@@ -4,11 +4,13 @@ import './athanor/athanor.js';
 import {createEntropy} from './codex/entropy/world.js';
 import {createEuropa} from './codex/europa/world.js';
 import {createStrand} from './codex/strand/world.js';
+import {createSylva} from './codex/sylva/world.js';
 const selection=new URLSearchParams(location.search).get('world');
 const europa=selection==='europa';
 const strand=selection==='strand';
-const world=strand?createStrand():europa?createEuropa():createEntropy();
-globalThis.Athanor.mount(strand?'strand':europa?'europa':'entropy',world);
+const sylva=selection==='sylva';
+const world=sylva?createSylva():strand?createStrand():europa?createEuropa():createEntropy();
+globalThis.Athanor.mount(sylva?'sylva':strand?'strand':europa?'europa':'entropy',world);
 world.attachView(globalThis.Athanor.view());
 
 
@@ -64,4 +66,10 @@ if(europa){
  };
  canvas.addEventListener('click',event=>{if(!mapMode)return;const rect=canvas.getBoundingClientRect(),u=Math.max(0,Math.min(1,(event.clientX-rect.left)/rect.width)),v=Math.max(0,Math.min(1,(event.clientY-rect.top)/rect.height));siteX=-8+16*u;siteZ=-8+16*v;render()});
  button.onclick=()=>{panel.hidden=!panel.hidden;if(!panel.hidden)render()};
+}
+
+if(sylva){
+ const climate=document.createElement('button');climate.type='button';climate.textContent='☀';climate.title='Cycle Sylva climate: normal / drought / cold / heat';
+ const modes=['normal','drought','cold','heat'];let i=0;
+ climate.onclick=()=>{i=(i+1)%modes.length;world.setClimate(modes[i]);climate.textContent=['☀','Drought','Cold','Heat'][i]};document.querySelector('#buttons')?.prepend(climate);
 }
