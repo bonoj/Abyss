@@ -14,7 +14,7 @@ export function createSylva(){
   const guild=y>1.2?4:y<-.4?3:((ix+iz*3)%3+3)%3;
   sites.push({x,y,z,elevation:y,guild});
  }
- const ecology=createEcology(sites);
+ const ecology=createEcology(sites,{hydrology:{routing:true,facilitation:true}});
  const dummy=new T.Object3D(),batches=[];
  for(let g=0;g<GUILDS.length;g++){
   const plots=ecology.plots.filter(p=>p.guild===g);if(!plots.length)continue;
@@ -41,6 +41,6 @@ export function createSylva(){
  world.update=dt=>{if(document.hidden)return;accumulator+=Math.min(dt,.2)*12;let changed=false;while(accumulator>=1){ecology.step();accumulator--;changed=true}if(changed)renderState()};
  world.attachView=()=>{};world.observationTargets=()=>({terrain:terrain.group});
  world.setClimate=m=>ecology.setMode(m);
- const vessel=world.inspect.bind(world);world.inspect=()=>({name:'Sylva',shell:vessel(),terrain:terrain.inspect(),ecology:ecology.inspect(),smoke:test,limits:['Illustrative guild proxies; no calibrated yields or population survival','No explicit water routing, agents, spatial nutrient exchange or plant reproduction yet']});
+ const vessel=world.inspect.bind(world);world.inspect=()=>({name:'Sylva',shell:vessel(),terrain:terrain.inspect(),ecology:ecology.inspect(),smoke:test,limits:['Illustrative guild proxies; no calibrated yields or population survival','Water routing uses dimensionless local graph fluxes; no agents, spatial nutrient exchange or plant reproduction yet']});
  return world;
 }
