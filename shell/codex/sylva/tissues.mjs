@@ -8,8 +8,9 @@ export const TISSUES=Object.freeze([
  {service:null,allocation:0,cap:0,decay:0,rate:0},
  {service:null,allocation:0,cap:0,decay:0,rate:0}
 ]);
-export function createTissueEcology(sites,{hydrology={routing:true,facilitation:true},demand={food:.0005,fiber:.0003}}={}){
+export function createTissueEcology(sites,{hydrology={routing:true,facilitation:true},demand={food:.0005,fiber:.0003},understory=false}={}){
  const plots=sites.map((s,i)=>({...s,id:i,structure:.35,tissue:0,nutrient:1,detritus:.15,water:.55,biomass:.35}));
+ if(understory)for(const p of plots){p.understory=p.guild<3?.05:0;p.structure-=p.understory;p.biomass=p.structure+p.understory;}
  const water=createHydrology(plots,hydrology);
  const initial=plots.length*1.5,services=['food','fiber'],ledger=Object.fromEntries(services.map(k=>[k,{demand:0,harvest:0,shortfall:0,gapDays:0,lastDemand:0,lastHarvest:0}]));
  let day=0,mode='normal',harvestViolation=0;
@@ -22,7 +23,17 @@ export function createTissueEcology(sites,{hydrology={routing:true,facilitation:
    const suitability=Math.max(0,1-Math.abs(c.temp-g.opt)/g.span)*bound(c.light,0,1)*Math.min(1,p.water*2);
    const decay=Math.min(p.detritus,.012*p.detritus*Math.max(.1,bound((c.temp+8)/28,0,1))*p.water);
    p.detritus-=decay;p.nutrient+=decay;
-   const growth=Math.min(p.nutrient,Math.max(0,1-p.structure-p.tissue)*g.rate*suitability);
+   let growth=Math.min(p.nutrient,Math.max(0,1-p.structure-p.tissue)*g.rate*suitability);
+   if(understory&&p.guild<3){
+    const u=p.understory,space=Math.max(0,1-p.structure-p.tissue-u);
+    const light=bound(c.light,0,1),shade=Math.min(.85,p.structure*.8);
+    const cover=Math.max(0,1-Math.abs(c.temp-7)/16)*light*(1-shade)*Math.min(1,p.water*2);
+    growth=space*g.rate*suitability*(1-.25*u);
+    let ug=Math.min(Math.max(0,.30-u),space*.008*cover);
+    const scale=Math.min(1,p.nutrient/Math.max(1e-30,growth+ug),space/Math.max(1e-30,growth+ug));
+    growth*=scale;ug*=scale;
+    const loss=u*.002*(1+.8*(1-cover));p.understory+=ug-loss;p.nutrient-=ug;p.detritus+=loss;
+   }
    const phenology=p.guild===1?(season>=155&&season<=285?1:0):p.guild===2?(season>=55&&season<=190?1:0):1;
    const allocation=p.structure>=.28?t.allocation*phenology:0;
    const tissue=Math.min(Math.max(0,t.cap-p.tissue),growth*allocation);
@@ -37,10 +48,11 @@ export function createTissueEcology(sites,{hydrology={routing:true,facilitation:
    if(total>0)for(const p of candidates){const before=p.structure,h=Math.min(p.tissue,taken*available(p)/total);p.tissue-=h;p.detritus+=h;if(p.structure!==before||p.structure<.28&&h>0)harvestViolation++;}
    l.demand+=need;l.harvest+=taken;l.shortfall+=need-taken;l.gapDays+=taken<need-1e-10?1:0;l.lastDemand=need;l.lastHarvest=taken;
   }
-  for(const p of plots)p.biomass=p.structure+p.tissue;
+  for(const p of plots)p.biomass=p.structure+p.tissue+(p.understory??0);
  }
  function inspect(){
   const pools=plots.reduce((a,p)=>{for(const k of ['structure','tissue','nutrient','detritus'])a[k]+=p[k];return a},{structure:0,tissue:0,nutrient:0,detritus:0});
+  if(understory)pools.understory=plots.reduce((a,p)=>a+p.understory,0);
   return {schema:'sylva-tissue/v1',day,mode,pools,services:JSON.parse(JSON.stringify(ledger)),harvestViolation,conservationError:Object.values(pools).reduce((a,b)=>a+b,0)-initial,hydrology:water.inspect(),guilds:GUILDS.map((g,i)=>({id:g.id,count:plots.filter(p=>p.guild===i).length,structure:plots.filter(p=>p.guild===i).reduce((a,p)=>a+p.structure,0),tissue:plots.filter(p=>p.guild===i).reduce((a,p)=>a+p.tissue,0)})),units:'dimensionless nutrient-equivalent proxies; food/fiber cannot substitute; harvested material immediately returned to detritus'};
  }
  return {plots,step,inspect,climate,setMode(m){if(!['normal','cold','heat','drought'].includes(m))throw Error('unknown climate');mode=m}};
