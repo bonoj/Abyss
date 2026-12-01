@@ -4,7 +4,7 @@ export function createHydrology(plots,{routing=true,facilitation=true,sedgeReten
  const surface=new Float64Array(n),delta=new Float64Array(n);
  const sum=()=>plots.reduce((a,p,i)=>a+p.water+surface[i],0);
  const initial=sum();let rain=0,evap=0,outflow=0,transfer=0,peakError=0;
- const retention=p=>Math.min(1,(facilitation&&p.guild>=3&&(p.guild!==3||sedgeRetention)?p.biomass:0)+(understoryRetention?(p.understory??0):0));
+ const retention=p=>Math.min(1,(facilitation&&(p.guild===3||p.guild===4)&&(p.guild!==3||sedgeRetention)?p.biomass:0)+(understoryRetention?(p.understory??0):0));
  function step(climates){
   delta.fill(0);
   for(let i=0;i<n;i++){
