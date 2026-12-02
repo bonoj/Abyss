@@ -5,10 +5,11 @@ import {createTerrainSurfaceQuery} from '../../arcana/terrain-surface-query.js';
 import {GUILDS,smoke} from './ecology.mjs';
 import {createTissueEcology} from './tissues.mjs';
 import {createRenewalSettlement} from './renewal.mjs';
+import {createCausalSettlement} from './causal-settlement.mjs';
 import {PANTRY} from './pantry.mjs';
 import {createTransferReplay} from './transfers.mjs';
-import {settlementProjection,settlementSite} from './preview.mjs';
-export function createSylva({settlement=false}={}){
+import {settlementProjection,settlementSite,causalProjection} from './preview.mjs';
+export function createSylva({settlement=false,causal=false}={}){
  const test=smoke(),world=createHermeticon();world.group.name='Sylva';world.group.add(world.content);
  const terrain=createTerrain({topology:'atlas'});world.content.add(terrain.group);
  const surface=createTerrainSurfaceQuery(terrain),sites=[];
@@ -20,15 +21,17 @@ export function createSylva({settlement=false}={}){
   sites.push({x,y,z,elevation:y,guild});
  }
  const site=settlement?settlementSite(sites,surface,world.visibleEntity):null;
- let replay=null;
- const renewal=settlement?createRenewalSettlement(sites,{layout:'tuber',population:1,lead:90,pattern:'reference',onTransfer:e=>replay?.observe(e)}):null;
+ let replay=null,causalView=null;
+ causal=!!(settlement&&causal);
+ if(causal&&!site)throw Error('No viable settlement destination');
+ const renewal=causal?createCausalSettlement(sites,{layout:'tuber',population:1,lead:90,pattern:'reference',carrierOptions:{destination:{x:site.x,z:site.z}}}):settlement?createRenewalSettlement(sites,{layout:'tuber',population:1,lead:90,pattern:'reference',onTransfer:e=>replay?.observe(e)}):null;
  const ecology=renewal?renewal.ecology:createTissueEcology(sites,{hydrology:{routing:true,facilitation:true}});
  const guilds=settlement?[...GUILDS,...PANTRY]:GUILDS;
- if(renewal&&site)replay=createTransferReplay(ecology.plots,site);
+ if(renewal&&site&&!causal)replay=createTransferReplay(ecology.plots,site);
  const modules=[],staging=[];
  let carrier=null,cargo=null;
- if(replay){carrier=new T.Group();carrier.name='Carrier — observational replay';const body=new T.Mesh(new T.SphereGeometry(.085,10,8),new T.MeshStandardMaterial({color:0xf2e2bd,roughness:.7}));body.position.y=.11;carrier.add(body);cargo=new T.Mesh(new T.BoxGeometry(.095,.08,.095),new T.MeshStandardMaterial({color:0xd5a548,roughness:.9}));cargo.position.set(0,.22,0);carrier.add(cargo);world.content.add(carrier);carrier.visible=false;}
- function renderCarrier(dt){if(!replay)return;replay.advance(dt,projection?.day??0);const r=replay.inspect(),p=r.position,y=surface(p.x,p.z);carrier.visible=!!r.current&&y!==null;carrier.position.set(p.x,(y??0)+.04,p.z);cargo.visible=r.current?.phase==='carry';}
+ if(replay||causal){carrier=new T.Group();carrier.name=causal?'Carrier — causal fiber transit':'Carrier — observational replay';const body=new T.Mesh(new T.SphereGeometry(.085,10,8),new T.MeshStandardMaterial({color:0xf2e2bd,roughness:.7}));body.position.y=.11;carrier.add(body);cargo=new T.Mesh(new T.BoxGeometry(.095,.08,.095),new T.MeshStandardMaterial({color:0xd5a548,roughness:.9}));cargo.position.set(0,.22,0);carrier.add(cargo);world.content.add(carrier);carrier.visible=false;}
+ function renderCarrier(dt){if(causal){const s=renewal.inspect();causalView=causalProjection(s,s.day+accumulator);const p=causalView.position??site,y=surface(p.x,p.z);carrier.visible=s.day>=730&&y!==null;carrier.position.set(p.x,(y??0)+.04,p.z);cargo.visible=causalView.cargo>0;return;}if(!replay)return;replay.advance(dt,projection?.day??0);const r=replay.inspect(),p=r.position,y=surface(p.x,p.z);carrier.visible=!!r.current&&y!==null;carrier.position.set(p.x,(y??0)+.04,p.z);cargo.visible=r.current?.phase==='carry';}
  if(site){
   const dwelling=new T.Group();dwelling.name='Experimental settlement: material-driven structures';dwelling.position.set(site.x,site.y,site.z);world.content.add(dwelling);
   const wood=new T.MeshStandardMaterial({color:0xa88050,roughness:.94}),roof=new T.MeshStandardMaterial({color:0x546b3a,roughness:1}),stored=new T.MeshStandardMaterial({color:0xe4bd72,roughness:.85});
@@ -45,7 +48,7 @@ export function createSylva({settlement=false}={}){
   projection=settlementProjection(renewal.inspect(),ecology.inspect());
   modules.forEach((g,i)=>{const f=Math.max(0,Math.min(1,projection.active*modules.length-i));g.visible=f>1e-8;g.scale.y=Math.max(.001,f)});
   staging.forEach((g,i)=>{const f=Math.max(0,Math.min(1,projection.staged*staging.length-i));g.visible=f>1e-8;g.scale.y=Math.max(.001,f)});
-  if(status){const p=projection;status.textContent='SYLVA · EXPERIMENTAL SETTLEMENT | Day '+p.day+' · '+p.phase+' · '+p.climate+'\nBuilt '+Math.round(p.active*100)+'% · staged '+Math.round(p.staged*100)+'% · food '+(p.food===null?'not requested':Math.round(p.food*100)+'%')+' · food gap days '+p.foodGaps+'\nMaintenance late '+p.maintenanceLate.toFixed(4)+' / '+p.maintenanceMatured.toFixed(4)+' · fiber backlog '+p.backlog.toFixed(4)+(replay?'\nCarrier: observational replay, not causal delivery':'');}
+  if(status){const p=projection;status.textContent='SYLVA · EXPERIMENTAL SETTLEMENT | Day '+p.day+' · '+p.phase+' · '+p.climate+'\nBuilt '+Math.round(p.active*100)+'% · staged '+Math.round(p.staged*100)+'% · food '+(p.food===null?'not requested':Math.round(p.food*100)+'%')+' · food gap days '+p.foodGaps+'\nMaintenance late '+p.maintenanceLate.toFixed(4)+' / '+p.maintenanceMatured.toFixed(4)+' · fiber backlog '+p.backlog.toFixed(4)+(causal?'\nCAUSAL FIBER · tagged cohort only; other delivery instant\nReserved '+renewal.inspect().transit.stock.toFixed(6)+' · delivered '+renewal.inspect().transit.delivered.toFixed(6)+' · fulfilled '+Object.values(renewal.inspect().totals).reduce((a,v)=>a+v.fulfilled,0).toFixed(6):replay?'\nCarrier: observational replay, not causal delivery':'');}
  }
  const dummy=new T.Object3D(),batches=[];
  for(let g=0;g<guilds.length;g++){
@@ -73,9 +76,9 @@ export function createSylva({settlement=false}={}){
   }
  }
  let accumulator=0;renderState();renderSettlement();renderCarrier(0);
- world.update=dt=>{if(document.hidden)return;accumulator+=Math.min(dt,.2)*(settlement?48:12);let changed=false;while(accumulator>=1){if(renewal&&projection.day>=4380){accumulator=0;break;}if(renewal){renewal.step();renderSettlement();}else ecology.step();accumulator--;changed=true}if(changed)renderState();renderCarrier(Math.min(dt,.2))};
+ world.update=dt=>{if(document.hidden)return;accumulator+=Math.min(dt,.2)*(causal&&projection?.day>=790&&projection?.day<930?6:settlement?48:12);let changed=false;while(accumulator>=1){if(renewal&&projection.day>=4380){accumulator=0;break;}if(renewal){renewal.step();renderSettlement();}else ecology.step();accumulator--;changed=true}if(changed)renderState();renderCarrier(Math.min(dt,.2))};
  world.attachView=()=>{if(!renewal)return;status=document.createElement('div');status.id='sylvaSettlementStatus';Object.assign(status.style,{position:'fixed',left:'12px',top:'calc(70px + env(safe-area-inset-top))',maxWidth:'calc(100% - 24px)',whiteSpace:'pre-line',font:'11px/1.5 ui-monospace,monospace',color:'#e6d8ae',background:'#07121ddd',padding:'7px 10px',border:'1px solid #66543a',borderRadius:'7px',pointerEvents:'none',zIndex:'22'});document.body.append(status);renderSettlement();};world.observationTargets=()=>({terrain:terrain.group});
  world.setClimate=m=>{if(!renewal)ecology.setMode(m);};
- const vessel=world.inspect.bind(world);world.inspect=()=>({name:'Sylva',shell:vessel(),terrain:terrain.inspect(),ecology:ecology.inspect(),smoke:test,...(renewal?{settlement:renewal.inspect(),projection,settlementSite:site,renderedModules:modules.filter(g=>g.visible).length,renderedStaged:staging.filter(g=>g.visible).length,...(replay?{transferReplay:replay.inspect()}: {})}:{}),limits:['Illustrative guild and tissue proxies; no calibrated yields or population survival; rendered size follows structural reserve',settlement?'Gold spheres represent living edible reserves schematically, not exposed tubers; structures are a scaled material proxy, not calibrated housing. Fixed reference climate sequence; carrier replays tagged harvest events, not causal transit.':'Water routing uses dimensionless local graph fluxes; no agents, spatial nutrient exchange or plant reproduction yet']});
+ const vessel=world.inspect.bind(world);world.inspect=()=>({name:'Sylva',shell:vessel(),terrain:terrain.inspect(),ecology:ecology.inspect(),smoke:test,...(renewal?{settlement:renewal.inspect(),projection,settlementSite:site,renderedModules:modules.filter(g=>g.visible).length,renderedStaged:staging.filter(g=>g.visible).length,...(replay?{transferReplay:replay.inspect()}: {}),...(causal?{causalCarrier:causalView}: {})}:{}),limits:['Illustrative guild and tissue proxies; no calibrated yields or population survival; rendered size follows structural reserve',settlement?'Gold spheres represent living edible reserves schematically, not exposed tubers; structures are a scaled material proxy, not calibrated housing. Fixed reference climate sequence; '+(causal?'tagged fiber causal transit, other transfers instantaneous; motion schematic.':'carrier replays tagged harvest events, not causal transit.'):'Water routing uses dimensionless local graph fluxes; no agents, spatial nutrient exchange or plant reproduction yet']});
  return world;
 }
