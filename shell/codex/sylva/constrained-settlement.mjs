@@ -78,7 +78,7 @@ export function createConstrainedSettlement(sites,{layout='tuber',population=1,p
  day++;
  }
  function inspect(){const matured=Object.values(totals).reduce((a,t)=>a+t.matured,0),missed=Object.values(totals).reduce((a,t)=>a+t.missed,0);return {day,layout,population,pattern,lead,transit:carrier.inspect(day),foodGaps,structureGapDays,structureDeficit,active,staged,maint,peakStaged,target,commissioned,firstCommissioned,backlog,matured,missed,totals:JSON.parse(JSON.stringify(totals)),minN:Number.isFinite(minN)?minN:null,peakError,waterError:last?.hydrology.peakError??0,feasible:day>=4380&&foodGaps===0&&structureGapDays===0&&missed<1e-10&&commissioned>=target-1e-10};}
- return {ecology,step,inspect};
+ return {ecology,step,inspect,transportSnapshot:carrier.snapshot};
 }
 export function constrainedTrial(){
  const sites=atlasSites(),results=[];
