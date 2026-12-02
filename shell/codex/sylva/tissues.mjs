@@ -1,3 +1,4 @@
+import {createMaterialCirculation} from './materials.mjs';
 import {createNutrientExchange} from './nutrients.mjs';
 import {GUILDS} from './ecology.mjs';
 import {createHydrology} from './hydrology.mjs';
@@ -9,7 +10,7 @@ export const TISSUES=Object.freeze([
  {service:null,allocation:0,cap:0,decay:0,rate:0},
  {service:null,allocation:0,cap:0,decay:0,rate:0}
 ]);
-export function createTissueEcology(sites,{hydrology={routing:true,facilitation:true},demand={food:.0005,fiber:.0003},understory=false,extraGuilds=[],harvestPolicy=null,nutrientExchange=null}={}){
+export function createTissueEcology(sites,{hydrology={routing:true,facilitation:true},demand={food:.0005,fiber:.0003},understory=false,extraGuilds=[],harvestPolicy=null,nutrientExchange=null,materialResidence=null}={}){
  const guilds=[...GUILDS,...extraGuilds],tissues=[...TISSUES,...extraGuilds.map(g=>({...g,rate:g.harvestRate}))];
  const inWindow=(d,a,b)=>a<=b?d>=a&&d<=b:d>=a||d<=b;
  let season=0;
@@ -17,13 +18,14 @@ export function createTissueEcology(sites,{hydrology={routing:true,facilitation:
  if(understory)for(const p of plots){p.understory=p.guild<3?.05:0;p.structure-=p.understory;p.biomass=p.structure+p.understory;}
  const protectedReserve=extraGuilds.some(g=>g.propaguleCap>0);
  if(protectedReserve)for(const p of plots){const g=guilds[p.guild];p.propagule=Math.min(p.structure,g.propaguleCap??0);p.structure-=p.propagule;}
+ const circulation=materialResidence?createMaterialCirculation(plots,materialResidence):null;
  const exchange=nutrientExchange?createNutrientExchange(plots,nutrientExchange):null;
  const water=createHydrology(plots,exchange?{...hydrology,onFlux:exchange.record}:hydrology);
  const initial=plots.length*1.5,services=['food','fiber'],ledger=Object.fromEntries(services.map(k=>[k,{demand:0,harvest:0,shortfall:0,gapDays:0,lastDemand:0,lastHarvest:0}]));
  let day=0,mode='normal',harvestViolation=0,foodShed=0;
  const climate=p=>{const a=2*Math.PI*(day-80)/365;return {temp:12+13*Math.sin(a)-p.elevation*2.2+(mode==='cold'?-8:mode==='heat'?8:0),rain:(.012+.006*Math.cos(a))*(mode==='drought'?.12:1),light:.62+.38*Math.sin(a)}};
  function step(){
-  day++;const climates=plots.map(climate);water.step(climates);if(exchange)exchange.step();
+  day++;if(circulation)circulation.step(day);const climates=plots.map(climate);water.step(climates);if(exchange)exchange.step();
   season=(day-1)%365;
   for(const p of plots){
    const g=guilds[p.guild],t=tissues[p.guild],c=climates[p.id];
@@ -63,10 +65,10 @@ export function createTissueEcology(sites,{hydrology={routing:true,facilitation:
    if(harvestPolicy&&k==='food'){
     const caps=candidates.map(p=>available(p)), amounts=harvestPolicy(candidates,caps,need,season,tissues);
     if(amounts.length!==caps.length||amounts.some((v,i)=>!Number.isFinite(v)||v<0||v>caps[i]+1e-12)||amounts.reduce((a,b)=>a+b,0)>need+1e-12)throw Error('invalid harvest policy');
-    candidates.forEach((p,i)=>{const h=Math.min(p.tissue,amounts[i]);p.tissue-=h;p.detritus+=h;taken+=h;});
+    candidates.forEach((p,i)=>{const h=Math.min(p.tissue,amounts[i]);p.tissue-=h;if(circulation)circulation.deposit(p,k,h,day);else p.detritus+=h;taken+=h;});
    }else{
     const total=candidates.reduce((a,p)=>a+available(p),0);taken=Math.min(total,need);
-    if(total>0)for(const p of candidates){const before=p.structure,h=Math.min(p.tissue,taken*available(p)/total);p.tissue-=h;p.detritus+=h;if(p.structure!==before||p.structure<.28&&h>0)harvestViolation++;}
+    if(total>0)for(const p of candidates){const before=p.structure,h=Math.min(p.tissue,taken*available(p)/total);p.tissue-=h;if(circulation)circulation.deposit(p,k,h,day);else p.detritus+=h;if(p.structure!==before||p.structure<.28&&h>0)harvestViolation++;}
    }
    l.demand+=need;l.harvest+=taken;l.shortfall+=need-taken;l.gapDays+=taken<need-1e-10?1:0;l.lastDemand=need;l.lastHarvest=taken;
   }
@@ -75,8 +77,9 @@ export function createTissueEcology(sites,{hydrology={routing:true,facilitation:
  function inspect(){
   const pools=plots.reduce((a,p)=>{for(const k of ['structure','tissue','nutrient','detritus'])a[k]+=p[k];return a},{structure:0,tissue:0,nutrient:0,detritus:0});
   if(protectedReserve)pools.propagule=plots.reduce((a,p)=>a+p.propagule,0);
+  if(circulation){const stock=circulation.inspect().stock;pools.foodInUse=stock.food;pools.fiberInUse=stock.fiber;}
   if(understory)pools.understory=plots.reduce((a,p)=>a+p.understory,0);
-  return {schema:'sylva-tissue/v1',day,mode,pools,services:JSON.parse(JSON.stringify(ledger)),harvestViolation,...(harvestPolicy?{foodShed}:{}),...(exchange?{nutrientExchange:exchange.inspect()}:{}),conservationError:Object.values(pools).reduce((a,b)=>a+b,0)+(exchange?exchange.exported:0)-initial,hydrology:water.inspect(),guilds:guilds.map((g,i)=>({id:g.id,count:plots.filter(p=>p.guild===i).length,structure:plots.filter(p=>p.guild===i).reduce((a,p)=>a+p.structure,0),tissue:plots.filter(p=>p.guild===i).reduce((a,p)=>a+p.tissue,0)})),units:'dimensionless nutrient-equivalent proxies; food/fiber cannot substitute; harvested material immediately returned to detritus'};
+  return {schema:'sylva-tissue/v1',day,mode,pools,services:JSON.parse(JSON.stringify(ledger)),harvestViolation,...(circulation?{materialCirculation:circulation.inspect()}:{}),...(harvestPolicy?{foodShed}:{}),...(exchange?{nutrientExchange:exchange.inspect()}:{}),conservationError:Object.values(pools).reduce((a,b)=>a+b,0)+(exchange?exchange.exported:0)-initial,hydrology:water.inspect(),guilds:guilds.map((g,i)=>({id:g.id,count:plots.filter(p=>p.guild===i).length,structure:plots.filter(p=>p.guild===i).reduce((a,p)=>a+p.structure,0),tissue:plots.filter(p=>p.guild===i).reduce((a,p)=>a+p.tissue,0)})),units:circulation?'dimensionless nutrient-equivalent proxies; harvested material held in finite residence pools before local return':'dimensionless nutrient-equivalent proxies; food/fiber cannot substitute; harvested material immediately returned to detritus'};
  }
  return {plots,step,inspect,climate,setMode(m){if(!['normal','cold','heat','drought'].includes(m))throw Error('unknown climate');mode=m}};
 }
