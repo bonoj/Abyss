@@ -21,5 +21,6 @@ export function createConstrainedCarrier({capacity=.004,queueLimit=4,speed=3,des
  function inspect(d=day){const waiting=pending.filter(e=>e.depart>d).reduce((a,e)=>a+e.quantity,0),travel=pending.filter(e=>e.depart<=d).reduce((a,e)=>a+e.quantity,0);peakWaiting=Math.max(peakWaiting,waiting);peakTravel=Math.max(peakTravel,travel);
  if(Math.abs(extracted-delivered-stock)>1e-8||Math.abs(waiting+travel-stock)>1e-8||pending.length>queueLimit||travel>capacity+1e-10)throw Error('transport conservation');
  return {capacity,queueLimit,speed,selection,stock,waiting,travel,peak,peakWaiting,peakTravel,extracted,delivered,trips,arrived,pending:pending.length,busyDays,saturatedDays,blockedDays,recent:recent.map(e=>({...e,parts:e.parts.map(p=>({...p}))})),active:pending.find(e=>e.depart<=d&&d<e.arrival)??null};}
- return {allocate,dispatch,arrivalFor,arrive,inspect};
+ function snapshot(){return pending.map(e=>({...e,sourcePosition:{...e.sourcePosition},destination:{...e.destination},parts:e.parts.map(p=>({...p}))}));}
+ return {allocate,dispatch,arrivalFor,arrive,inspect,snapshot};
 }
