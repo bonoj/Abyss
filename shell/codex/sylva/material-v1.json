@@ -1,1 +1,4904 @@
-{}
+{
+  "schema": "sylva-material/v1",
+  "sites": 187,
+  "days": 1640,
+  "requestEnd": 1460,
+  "results": [
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "residence": "immediate",
+      "timing": "reference",
+      "mode": "normal",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.3890081926502857,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.4642099999975882,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4642099999975882,
+          "fiber": 0.8154616717506882
+        },
+        "pendingDays": 0,
+        "error": -2.220446049250313e-16
+      },
+      "feasible": true,
+      "peakError": 8.526512829121202e-13,
+      "waterError": 6.493905857496429e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "residence": "immediate",
+      "timing": "reference",
+      "mode": "drought",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.3267157603097157,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.464209999998318,
+          "fiber": 0.8154616717507064
+        },
+        "returned": {
+          "food": 1.464209999998318,
+          "fiber": 0.8154616717507064
+        },
+        "pendingDays": 0,
+        "error": 0
+      },
+      "feasible": true,
+      "peakError": 9.663381206337363e-13,
+      "waterError": 5.2399400374270044e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "residence": "immediate",
+      "timing": "reference",
+      "mode": "cold",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.17874493517723472,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.4642099999972191,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4642099999972191,
+          "fiber": 0.8154616717506882
+        },
+        "pendingDays": 0,
+        "error": 2.220446049250313e-16
+      },
+      "feasible": true,
+      "peakError": 7.958078640513122e-13,
+      "waterError": 6.96036295266822e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "residence": "immediate",
+      "timing": "reference",
+      "mode": "heat",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.40210334477124704,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.4642099999980545,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4642099999980545,
+          "fiber": 0.8154616717506882
+        },
+        "pendingDays": 0,
+        "error": -2.220446049250313e-16
+      },
+      "feasible": true,
+      "peakError": 1.1368683772161603e-12,
+      "waterError": 5.4619704314973205e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "residence": "immediate",
+      "timing": "shifted",
+      "mode": "normal",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.3890081926502857,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.4642099999975882,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4642099999975882,
+          "fiber": 0.8154616717506882
+        },
+        "pendingDays": 0,
+        "error": -2.220446049250313e-16
+      },
+      "feasible": true,
+      "peakError": 8.526512829121202e-13,
+      "waterError": 6.493905857496429e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "residence": "immediate",
+      "timing": "shifted",
+      "mode": "drought",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.32540338293579246,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.464209999997876,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.464209999997876,
+          "fiber": 0.8154616717506882
+        },
+        "pendingDays": 0,
+        "error": -2.220446049250313e-16
+      },
+      "feasible": true,
+      "peakError": 1.0231815394945443e-12,
+      "waterError": 5.620563570118975e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "residence": "immediate",
+      "timing": "shifted",
+      "mode": "cold",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.2943493844347671,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.4642099999976728,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4642099999976728,
+          "fiber": 0.8154616717506882
+        },
+        "pendingDays": 0,
+        "error": 0
+      },
+      "feasible": true,
+      "peakError": 1.0231815394945443e-12,
+      "waterError": 7.221501618914772e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "residence": "immediate",
+      "timing": "shifted",
+      "mode": "heat",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.3908154809199039,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.464209999997802,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.464209999997802,
+          "fiber": 0.8154616717506882
+        },
+        "pendingDays": 0,
+        "error": 0
+      },
+      "feasible": true,
+      "peakError": 1.0800249583553523e-12,
+      "waterError": 5.589754437096417e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "residence": "food-delay",
+      "timing": "reference",
+      "mode": "normal",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.006545000000000005,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.388970073354042,
+      "peakInUse": 0.006545000000000137,
+      "finalStock": {
+        "food": 0.006545000000000129,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.006545000000000129,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.4642099999975882,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4576649999976246,
+          "fiber": 0.8154616717506882
+        },
+        "pendingDays": 7,
+        "error": -3.674317794466475e-14
+      },
+      "feasible": true,
+      "peakError": 8.526512829121202e-13,
+      "waterError": 6.493905857496429e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "residence": "food-delay",
+      "timing": "reference",
+      "mode": "drought",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.006544999999999997,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.32668345321986153,
+      "peakInUse": 0.006545000000000137,
+      "finalStock": {
+        "food": 0.006545000000000131,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.006545000000000131,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.464209999998318,
+          "fiber": 0.8154616717507064
+        },
+        "returned": {
+          "food": 1.4576649999983544,
+          "fiber": 0.8154616717507064
+        },
+        "pendingDays": 7,
+        "error": -3.6522868063215697e-14
+      },
+      "feasible": true,
+      "peakError": 9.663381206337363e-13,
+      "waterError": 5.2399400374270044e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "residence": "food-delay",
+      "timing": "reference",
+      "mode": "cold",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.006545000000000036,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.17869516905231794,
+      "peakInUse": 0.006545000000000137,
+      "finalStock": {
+        "food": 0.006545000000000128,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.006545000000000128,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.4642099999972191,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4576649999972555,
+          "fiber": 0.8154616717506882
+        },
+        "pendingDays": 7,
+        "error": -3.62982213730767e-14
+      },
+      "feasible": true,
+      "peakError": 8.526512829121202e-13,
+      "waterError": 6.96036295266822e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "residence": "food-delay",
+      "timing": "reference",
+      "mode": "heat",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.00654499999999996,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.40206663682570315,
+      "peakInUse": 0.006545000000000137,
+      "finalStock": {
+        "food": 0.006545000000000128,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.006545000000000128,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.4642099999980545,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4576649999980908,
+          "fiber": 0.8154616717506882
+        },
+        "pendingDays": 7,
+        "error": -3.674231058292676e-14
+      },
+      "feasible": true,
+      "peakError": 1.1368683772161603e-12,
+      "waterError": 5.4619704314973205e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "residence": "food-delay",
+      "timing": "shifted",
+      "mode": "normal",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.006545000000000005,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.388970073354042,
+      "peakInUse": 0.006545000000000137,
+      "finalStock": {
+        "food": 0.006545000000000129,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.006545000000000129,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.4642099999975882,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4576649999976246,
+          "fiber": 0.8154616717506882
+        },
+        "pendingDays": 7,
+        "error": -3.674317794466475e-14
+      },
+      "feasible": true,
+      "peakError": 8.526512829121202e-13,
+      "waterError": 6.493905857496429e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "residence": "food-delay",
+      "timing": "shifted",
+      "mode": "drought",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.006544999999999928,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.32537315758991237,
+      "peakInUse": 0.006545000000000137,
+      "finalStock": {
+        "food": 0.006545000000000128,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.006545000000000128,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.464209999997876,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4576649999979123,
+          "fiber": 0.8154616717506882
+        },
+        "pendingDays": 7,
+        "error": -3.674231058292676e-14
+      },
+      "feasible": true,
+      "peakError": 1.0231815394945443e-12,
+      "waterError": 5.620563570118975e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "residence": "food-delay",
+      "timing": "shifted",
+      "mode": "cold",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.006544999999999992,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.2943122861052824,
+      "peakInUse": 0.006545000000000137,
+      "finalStock": {
+        "food": 0.006545000000000127,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.006545000000000127,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.4642099999976728,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4576649999977092,
+          "fiber": 0.8154616717506882
+        },
+        "pendingDays": 7,
+        "error": -3.651939861626374e-14
+      },
+      "feasible": true,
+      "peakError": 1.0231815394945443e-12,
+      "waterError": 7.221501618914772e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "residence": "food-delay",
+      "timing": "shifted",
+      "mode": "heat",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.006545000000000066,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.39077725138827846,
+      "peakInUse": 0.006545000000000137,
+      "finalStock": {
+        "food": 0.006545000000000127,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.006545000000000127,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.464209999997802,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4576649999978384,
+          "fiber": 0.8154616717506882
+        },
+        "pendingDays": 7,
+        "error": -3.651939861626374e-14
+      },
+      "feasible": true,
+      "peakError": 1.0231815394945443e-12,
+      "waterError": 5.589754437096417e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "residence": "durable",
+      "timing": "reference",
+      "mode": "normal",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.006545000000000005,
+          "fiber": 0.3736260000000952
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.388970073354042,
+      "peakInUse": 0.41607499999999803,
+      "finalStock": {
+        "food": 0.006545000000000129,
+        "fiber": 0.3085500000002063
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.006545000000000129,
+          "fiber": 0.3085500000002063
+        },
+        "entered": {
+          "food": 1.4642099999975882,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4576649999976246,
+          "fiber": 0.5069116717511266
+        },
+        "pendingDays": 442,
+        "error": -6.815104036661523e-13
+      },
+      "feasible": true,
+      "peakError": 7.958078640513122e-13,
+      "waterError": 6.493905857496429e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "residence": "durable",
+      "timing": "reference",
+      "mode": "drought",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.006544999999999997,
+          "fiber": 0.3736260000001105
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.32668345321986153,
+      "peakInUse": 0.4160750000000133,
+      "finalStock": {
+        "food": 0.006545000000000131,
+        "fiber": 0.3085500000002216
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.006545000000000131,
+          "fiber": 0.3085500000002216
+        },
+        "entered": {
+          "food": 1.464209999998318,
+          "fiber": 0.8154616717507064
+        },
+        "returned": {
+          "food": 1.4576649999983544,
+          "fiber": 0.5069116717511266
+        },
+        "pendingDays": 434,
+        "error": -6.783462680459706e-13
+      },
+      "feasible": true,
+      "peakError": 7.958078640513122e-13,
+      "waterError": 5.2399400374270044e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "residence": "durable",
+      "timing": "reference",
+      "mode": "cold",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.006545000000000036,
+          "fiber": 0.3736260000000952
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.17869516905231794,
+      "peakInUse": 0.41607499999999803,
+      "finalStock": {
+        "food": 0.006545000000000128,
+        "fiber": 0.3085500000002063
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.006545000000000128,
+          "fiber": 0.3085500000002063
+        },
+        "entered": {
+          "food": 1.4642099999972191,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4576649999972555,
+          "fiber": 0.5069116717511266
+        },
+        "pendingDays": 442,
+        "error": -6.810663144563023e-13
+      },
+      "feasible": true,
+      "peakError": 8.526512829121202e-13,
+      "waterError": 6.96036295266822e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "residence": "durable",
+      "timing": "reference",
+      "mode": "heat",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.00654499999999996,
+          "fiber": 0.3736260000000983
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.40206663682570315,
+      "peakInUse": 0.41607500000000114,
+      "finalStock": {
+        "food": 0.006545000000000128,
+        "fiber": 0.30855000000020943
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.006545000000000128,
+          "fiber": 0.30855000000020943
+        },
+        "entered": {
+          "food": 1.4642099999980545,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4576649999980908,
+          "fiber": 0.5069116717511266
+        },
+        "pendingDays": 441,
+        "error": -6.846190281351028e-13
+      },
+      "feasible": true,
+      "peakError": 1.3073986337985843e-12,
+      "waterError": 5.4619704314973205e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "residence": "durable",
+      "timing": "shifted",
+      "mode": "normal",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.006545000000000005,
+          "fiber": 0.3736260000000952
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.388970073354042,
+      "peakInUse": 0.41607499999999803,
+      "finalStock": {
+        "food": 0.006545000000000129,
+        "fiber": 0.3085500000002063
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.006545000000000129,
+          "fiber": 0.3085500000002063
+        },
+        "entered": {
+          "food": 1.4642099999975882,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4576649999976246,
+          "fiber": 0.5069116717511266
+        },
+        "pendingDays": 442,
+        "error": -6.815104036661523e-13
+      },
+      "feasible": true,
+      "peakError": 7.958078640513122e-13,
+      "waterError": 6.493905857496429e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "residence": "durable",
+      "timing": "shifted",
+      "mode": "drought",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.006544999999999928,
+          "fiber": 0.3736260000000952
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.32537315758991237,
+      "peakInUse": 0.41607499999999803,
+      "finalStock": {
+        "food": 0.006545000000000128,
+        "fiber": 0.3085500000002063
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.006545000000000128,
+          "fiber": 0.3085500000002063
+        },
+        "entered": {
+          "food": 1.464209999997876,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4576649999979123,
+          "fiber": 0.5069116717511266
+        },
+        "pendingDays": 442,
+        "error": -6.815104036661523e-13
+      },
+      "feasible": true,
+      "peakError": 8.526512829121202e-13,
+      "waterError": 5.620563570118975e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "residence": "durable",
+      "timing": "shifted",
+      "mode": "cold",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.006544999999999992,
+          "fiber": 0.3736260000000952
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.2943122861052824,
+      "peakInUse": 0.41607499999999803,
+      "finalStock": {
+        "food": 0.006545000000000127,
+        "fiber": 0.3085500000002063
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.006545000000000127,
+          "fiber": 0.3085500000002063
+        },
+        "entered": {
+          "food": 1.4642099999976728,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4576649999977092,
+          "fiber": 0.5069116717511266
+        },
+        "pendingDays": 442,
+        "error": -6.812883590612273e-13
+      },
+      "feasible": true,
+      "peakError": 9.094947017729282e-13,
+      "waterError": 7.221501618914772e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "residence": "durable",
+      "timing": "shifted",
+      "mode": "heat",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.006545000000000066,
+          "fiber": 0.3736260000000952
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.39077725138827846,
+      "peakInUse": 0.41607499999999803,
+      "finalStock": {
+        "food": 0.006545000000000127,
+        "fiber": 0.3085500000002063
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.006545000000000127,
+          "fiber": 0.3085500000002063
+        },
+        "entered": {
+          "food": 1.464209999997802,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4576649999978384,
+          "fiber": 0.5069116717511266
+        },
+        "pendingDays": 442,
+        "error": -6.812883590612273e-13
+      },
+      "feasible": true,
+      "peakError": 1.0800249583553523e-12,
+      "waterError": 5.589754437096417e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "residence": "immediate",
+      "timing": "reference",
+      "mode": "normal",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 180,
+      "drainFoodGaps": 79,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.3878513879200946,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 28.795404105613475,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 28.795404105613475,
+          "fiber": 20.142309777034846
+        },
+        "pendingDays": 0,
+        "error": 3.552713678800501e-15
+      },
+      "feasible": false,
+      "peakError": 5.684341886080801e-13,
+      "waterError": 6.493905857496429e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "residence": "immediate",
+      "timing": "reference",
+      "mode": "drought",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.23825000000009,
+      "backlog": 3.469446951953614e-18,
+      "missed": 0,
+      "foodGaps": 317,
+      "drainFoodGaps": 78,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.897599999999999,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000078
+      },
+      "minN": 0.3262666423421484,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 25.67516110431447,
+          "fiber": 20.142309777036353
+        },
+        "returned": {
+          "food": 25.67516110431447,
+          "fiber": 20.142309777036353
+        },
+        "pendingDays": 0,
+        "error": 0
+      },
+      "feasible": false,
+      "peakError": 6.252776074688882e-13,
+      "waterError": 5.2399400374270044e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "residence": "immediate",
+      "timing": "reference",
+      "mode": "cold",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 138,
+      "drainFoodGaps": 79,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.17087250293303305,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 29.68218425760815,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 29.68218425760815,
+          "fiber": 20.142309777034846
+        },
+        "pendingDays": 0,
+        "error": 0
+      },
+      "feasible": false,
+      "peakError": 7.389644451905042e-13,
+      "waterError": 6.96036295266822e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "residence": "immediate",
+      "timing": "reference",
+      "mode": "heat",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 237,
+      "drainFoodGaps": 79,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.4009925477506173,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 27.399641022472743,
+          "fiber": 20.142309777035642
+        },
+        "returned": {
+          "food": 27.399641022472743,
+          "fiber": 20.142309777035642
+        },
+        "pendingDays": 0,
+        "error": 0
+      },
+      "feasible": false,
+      "peakError": 5.684341886080801e-13,
+      "waterError": 5.4619704314973205e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "residence": "immediate",
+      "timing": "shifted",
+      "mode": "normal",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 180,
+      "drainFoodGaps": 79,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.3878513879200946,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 28.795404105613475,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 28.795404105613475,
+          "fiber": 20.142309777034846
+        },
+        "pendingDays": 0,
+        "error": 3.552713678800501e-15
+      },
+      "feasible": false,
+      "peakError": 5.684341886080801e-13,
+      "waterError": 6.493905857496429e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "residence": "immediate",
+      "timing": "shifted",
+      "mode": "drought",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 192,
+      "drainFoodGaps": 79,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.3253416212825528,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 28.4853732125956,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 28.4853732125956,
+          "fiber": 20.142309777034846
+        },
+        "pendingDays": 0,
+        "error": -3.552713678800501e-15
+      },
+      "feasible": false,
+      "peakError": 5.684341886080801e-13,
+      "waterError": 5.620563570118975e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "residence": "immediate",
+      "timing": "shifted",
+      "mode": "cold",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 198,
+      "drainFoodGaps": 79,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.2923512118021714,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 28.408113103838016,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 28.408113103838016,
+          "fiber": 20.142309777034846
+        },
+        "pendingDays": 0,
+        "error": -3.552713678800501e-15
+      },
+      "feasible": false,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 7.221501618914772e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "residence": "immediate",
+      "timing": "shifted",
+      "mode": "heat",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 169,
+      "drainFoodGaps": 79,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.38966348066577916,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 29.037420288797385,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 29.037420288797385,
+          "fiber": 20.142309777034846
+        },
+        "pendingDays": 0,
+        "error": 0
+      },
+      "feasible": false,
+      "peakError": 5.684341886080801e-13,
+      "waterError": 5.589754437096417e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "residence": "food-delay",
+      "timing": "reference",
+      "mode": "normal",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 180,
+      "drainFoodGaps": 79,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 4.449299959293309e-15,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.3866665619126347,
+      "peakInUse": 0.1636250000000086,
+      "finalStock": {
+        "food": 0.16362500000000582,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.16362500000000582,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 28.795404105613475,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 28.631779105613116,
+          "fiber": 20.142309777034846
+        },
+        "pendingDays": 7,
+        "error": 3.562428130265971e-13
+      },
+      "feasible": false,
+      "peakError": 5.115907697472721e-13,
+      "waterError": 6.493905857496429e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "residence": "food-delay",
+      "timing": "reference",
+      "mode": "drought",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.23825000000009,
+      "backlog": 3.469446951953614e-18,
+      "missed": 0,
+      "foodGaps": 317,
+      "drainFoodGaps": 78,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.897599999999999,
+        "stock": {
+          "food": 3.4496685208769895e-15,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000078
+      },
+      "minN": 0.32511933319201947,
+      "peakInUse": 0.1636250000000087,
+      "finalStock": {
+        "food": 0.1636250000000042,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.1636250000000042,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 25.67516110431447,
+          "fiber": 20.142309777036353
+        },
+        "returned": {
+          "food": 25.51153610431411,
+          "fiber": 20.142309777036353
+        },
+        "pendingDays": 7,
+        "error": 3.542999227335031e-13
+      },
+      "feasible": false,
+      "peakError": 6.252776074688882e-13,
+      "waterError": 5.2399400374270044e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "residence": "food-delay",
+      "timing": "reference",
+      "mode": "cold",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 138,
+      "drainFoodGaps": 79,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0.1392863086586083,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.1693174060820839,
+      "peakInUse": 0.16362500000000993,
+      "finalStock": {
+        "food": 0.16362500000000607,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.16362500000000607,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 29.68218425760815,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 29.51855925760779,
+          "fiber": 20.142309777034846
+        },
+        "pendingDays": 7,
+        "error": 3.5244029916725594e-13
+      },
+      "feasible": false,
+      "peakError": 7.389644451905042e-13,
+      "waterError": 6.96036295266822e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "residence": "food-delay",
+      "timing": "reference",
+      "mode": "heat",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 237,
+      "drainFoodGaps": 79,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 7.158815509688426e-16,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.3998379545276142,
+      "peakInUse": 0.16362500000000701,
+      "finalStock": {
+        "food": 0.16362500000000274,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.16362500000000274,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 27.399641022472743,
+          "fiber": 20.142309777035642
+        },
+        "returned": {
+          "food": 27.236016022472384,
+          "fiber": 20.142309777035642
+        },
+        "pendingDays": 7,
+        "error": 3.557709682411314e-13
+      },
+      "feasible": false,
+      "peakError": 5.684341886080801e-13,
+      "waterError": 5.4619704314973205e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "residence": "food-delay",
+      "timing": "shifted",
+      "mode": "normal",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 180,
+      "drainFoodGaps": 79,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 4.449299959293309e-15,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.3866665619126347,
+      "peakInUse": 0.1636250000000086,
+      "finalStock": {
+        "food": 0.16362500000000582,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.16362500000000582,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 28.795404105613475,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 28.631779105613116,
+          "fiber": 20.142309777034846
+        },
+        "pendingDays": 7,
+        "error": 3.562428130265971e-13
+      },
+      "feasible": false,
+      "peakError": 5.115907697472721e-13,
+      "waterError": 6.493905857496429e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "residence": "food-delay",
+      "timing": "shifted",
+      "mode": "drought",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 192,
+      "drainFoodGaps": 79,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 2.366695604956188e-15,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.32347842054048553,
+      "peakInUse": 0.1636250000000086,
+      "finalStock": {
+        "food": 0.16362500000000393,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.16362500000000393,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 28.4853732125956,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 28.321748212595242,
+          "fiber": 20.142309777034846
+        },
+        "pendingDays": 7,
+        "error": 3.5102476481085887e-13
+      },
+      "feasible": false,
+      "peakError": 5.115907697472721e-13,
+      "waterError": 5.620563570118975e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "residence": "food-delay",
+      "timing": "shifted",
+      "mode": "cold",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 198,
+      "drainFoodGaps": 79,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 2.5907103026374142e-15,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.29074046446569346,
+      "peakInUse": 0.1636250000000088,
+      "finalStock": {
+        "food": 0.16362500000000346,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.16362500000000346,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 28.408113103838016,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 28.244488103837657,
+          "fiber": 20.142309777034846
+        },
+        "pendingDays": 7,
+        "error": 3.5149660959632456e-13
+      },
+      "feasible": false,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 7.221501618914772e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "residence": "food-delay",
+      "timing": "shifted",
+      "mode": "heat",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 169,
+      "drainFoodGaps": 79,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 3.675989159877997e-15,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.38848120519683665,
+      "peakInUse": 0.16362500000000865,
+      "finalStock": {
+        "food": 0.16362500000000474,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.16362500000000474,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 29.037420288797385,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 28.873795288797027,
+          "fiber": 20.142309777034846
+        },
+        "pendingDays": 7,
+        "error": 3.5377256679680613e-13
+      },
+      "feasible": false,
+      "peakError": 5.115907697472721e-13,
+      "waterError": 5.589754437096417e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "residence": "durable",
+      "timing": "reference",
+      "mode": "normal",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 180,
+      "drainFoodGaps": 79,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 4.449299959293309e-15,
+          "fiber": 9.340649999999094
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.3866665619126347,
+      "peakInUse": 10.401875000005026,
+      "finalStock": {
+        "food": 0.16362500000000582,
+        "fiber": 7.713749999998107
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.16362500000000582,
+          "fiber": 7.713749999998107
+        },
+        "entered": {
+          "food": 28.795404105613475,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 28.631779105613116,
+          "fiber": 12.428559777045512
+        },
+        "pendingDays": 442,
+        "error": -8.417266883498087e-12
+      },
+      "feasible": false,
+      "peakError": 7.389644451905042e-12,
+      "waterError": 6.493905857496429e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "residence": "durable",
+      "timing": "reference",
+      "mode": "drought",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.23825000000009,
+      "backlog": 3.469446951953614e-18,
+      "missed": 0,
+      "foodGaps": 317,
+      "drainFoodGaps": 78,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.897599999999999,
+        "stock": {
+          "food": 3.4496685208769895e-15,
+          "fiber": 9.340649999998169
+        },
+        "fulfilled": 9.340650000000078
+      },
+      "minN": 0.32511933319201947,
+      "peakInUse": 10.40187500000502,
+      "finalStock": {
+        "food": 0.1636250000000042,
+        "fiber": 7.713749999997182
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.1636250000000042,
+          "fiber": 7.713749999997182
+        },
+        "entered": {
+          "food": 25.67516110431447,
+          "fiber": 20.142309777036353
+        },
+        "returned": {
+          "food": 25.51153610431411,
+          "fiber": 12.428559777045512
+        },
+        "pendingDays": 425,
+        "error": -5.987210727198544e-12
+      },
+      "feasible": false,
+      "peakError": 7.389644451905042e-12,
+      "waterError": 5.2399400374270044e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "residence": "durable",
+      "timing": "reference",
+      "mode": "cold",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 138,
+      "drainFoodGaps": 79,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0.1392863086586083,
+          "fiber": 9.340649999999094
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.1693174060820839,
+      "peakInUse": 10.401875000005026,
+      "finalStock": {
+        "food": 0.16362500000000607,
+        "fiber": 7.713749999998107
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.16362500000000607,
+          "fiber": 7.713749999998107
+        },
+        "entered": {
+          "food": 29.68218425760815,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 29.51855925760779,
+          "fiber": 12.428559777045512
+        },
+        "pendingDays": 442,
+        "error": -8.420819597176887e-12
+      },
+      "feasible": false,
+      "peakError": 7.389644451905042e-12,
+      "waterError": 6.96036295266822e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "residence": "durable",
+      "timing": "reference",
+      "mode": "heat",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 237,
+      "drainFoodGaps": 79,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 7.158815509688426e-16,
+          "fiber": 9.340649999998895
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.3998379545276142,
+      "peakInUse": 10.401875000005024,
+      "finalStock": {
+        "food": 0.16362500000000274,
+        "fiber": 7.7137499999979084
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.16362500000000274,
+          "fiber": 7.7137499999979084
+        },
+        "entered": {
+          "food": 27.399641022472743,
+          "fiber": 20.142309777035642
+        },
+        "returned": {
+          "food": 27.236016022472384,
+          "fiber": 12.428559777045512
+        },
+        "pendingDays": 436,
+        "error": -7.422507053433947e-12
+      },
+      "feasible": false,
+      "peakError": 7.389644451905042e-12,
+      "waterError": 5.4619704314973205e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "residence": "durable",
+      "timing": "shifted",
+      "mode": "normal",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 180,
+      "drainFoodGaps": 79,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 4.449299959293309e-15,
+          "fiber": 9.340649999999094
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.3866665619126347,
+      "peakInUse": 10.401875000005026,
+      "finalStock": {
+        "food": 0.16362500000000582,
+        "fiber": 7.713749999998107
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.16362500000000582,
+          "fiber": 7.713749999998107
+        },
+        "entered": {
+          "food": 28.795404105613475,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 28.631779105613116,
+          "fiber": 12.428559777045512
+        },
+        "pendingDays": 442,
+        "error": -8.417266883498087e-12
+      },
+      "feasible": false,
+      "peakError": 7.389644451905042e-12,
+      "waterError": 6.493905857496429e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "residence": "durable",
+      "timing": "shifted",
+      "mode": "drought",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 192,
+      "drainFoodGaps": 79,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 2.366695604956188e-15,
+          "fiber": 9.340649999999094
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.32347842054048553,
+      "peakInUse": 10.401875000005026,
+      "finalStock": {
+        "food": 0.16362500000000393,
+        "fiber": 7.713749999998107
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.16362500000000393,
+          "fiber": 7.713749999998107
+        },
+        "entered": {
+          "food": 28.4853732125956,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 28.321748212595242,
+          "fiber": 12.428559777045512
+        },
+        "pendingDays": 442,
+        "error": -8.422595954016288e-12
+      },
+      "feasible": false,
+      "peakError": 7.389644451905042e-12,
+      "waterError": 5.620563570118975e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "residence": "durable",
+      "timing": "shifted",
+      "mode": "cold",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 198,
+      "drainFoodGaps": 79,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 2.5907103026374142e-15,
+          "fiber": 9.340649999999094
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.29074046446569346,
+      "peakInUse": 10.401875000005026,
+      "finalStock": {
+        "food": 0.16362500000000346,
+        "fiber": 7.713749999998107
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.16362500000000346,
+          "fiber": 7.713749999998107
+        },
+        "entered": {
+          "food": 28.408113103838016,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 28.244488103837657,
+          "fiber": 12.428559777045512
+        },
+        "pendingDays": 442,
+        "error": -8.421707775596587e-12
+      },
+      "feasible": false,
+      "peakError": 7.389644451905042e-12,
+      "waterError": 7.221501618914772e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "residence": "durable",
+      "timing": "shifted",
+      "mode": "heat",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 169,
+      "drainFoodGaps": 79,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 3.675989159877997e-15,
+          "fiber": 9.340649999999094
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.38848120519683665,
+      "peakInUse": 10.401875000005026,
+      "finalStock": {
+        "food": 0.16362500000000474,
+        "fiber": 7.713749999998107
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.16362500000000474,
+          "fiber": 7.713749999998107
+        },
+        "entered": {
+          "food": 29.037420288797385,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 28.873795288797027,
+          "fiber": 12.428559777045512
+        },
+        "pendingDays": 442,
+        "error": -8.419931418757187e-12
+      },
+      "feasible": false,
+      "peakError": 7.389644451905042e-12,
+      "waterError": 5.589754437096417e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "residence": "immediate",
+      "timing": "reference",
+      "mode": "normal",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.38897410950849165,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.4642100000009157,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4642100000009157,
+          "fiber": 0.8154616717506882
+        },
+        "pendingDays": 0,
+        "error": 2.220446049250313e-16
+      },
+      "feasible": true,
+      "peakError": 2.1600499167107046e-12,
+      "waterError": 6.493905857496429e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "residence": "immediate",
+      "timing": "reference",
+      "mode": "drought",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.3267022432025065,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.4642100000003426,
+          "fiber": 0.8154616717507064
+        },
+        "returned": {
+          "food": 1.4642100000003426,
+          "fiber": 0.8154616717507064
+        },
+        "pendingDays": 0,
+        "error": 0
+      },
+      "feasible": true,
+      "peakError": 1.8189894035458565e-12,
+      "waterError": 5.2399400374270044e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "residence": "immediate",
+      "timing": "reference",
+      "mode": "cold",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.17860942269977287,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.464210000001289,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.464210000001289,
+          "fiber": 0.8154616717506882
+        },
+        "pendingDays": 0,
+        "error": 0
+      },
+      "feasible": true,
+      "peakError": 2.6716406864579767e-12,
+      "waterError": 6.96036295266822e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "residence": "immediate",
+      "timing": "reference",
+      "mode": "heat",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.4020703217164686,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.4642100000004092,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4642100000004092,
+          "fiber": 0.8154616717506882
+        },
+        "pendingDays": 0,
+        "error": 0
+      },
+      "feasible": true,
+      "peakError": 1.9326762412674725e-12,
+      "waterError": 5.4619704314973205e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "residence": "immediate",
+      "timing": "shifted",
+      "mode": "normal",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.38897410950849165,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.4642100000009157,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4642100000009157,
+          "fiber": 0.8154616717506882
+        },
+        "pendingDays": 0,
+        "error": 2.220446049250313e-16
+      },
+      "feasible": true,
+      "peakError": 2.1600499167107046e-12,
+      "waterError": 6.493905857496429e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "residence": "immediate",
+      "timing": "shifted",
+      "mode": "drought",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.32537137424556106,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.4642100000006462,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4642100000006462,
+          "fiber": 0.8154616717506882
+        },
+        "pendingDays": 0,
+        "error": -2.220446049250313e-16
+      },
+      "feasible": true,
+      "peakError": 2.1600499167107046e-12,
+      "waterError": 5.620563570118975e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "residence": "immediate",
+      "timing": "shifted",
+      "mode": "cold",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.29430626796829706,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.464210000000804,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.464210000000804,
+          "fiber": 0.8154616717506882
+        },
+        "pendingDays": 0,
+        "error": 0
+      },
+      "feasible": true,
+      "peakError": 2.3305801732931286e-12,
+      "waterError": 7.221501618914772e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "residence": "immediate",
+      "timing": "shifted",
+      "mode": "heat",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.39078138913451466,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.4642100000006675,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4642100000006675,
+          "fiber": 0.8154616717506882
+        },
+        "pendingDays": 0,
+        "error": -2.220446049250313e-16
+      },
+      "feasible": true,
+      "peakError": 2.0463630789890885e-12,
+      "waterError": 5.589754437096417e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "residence": "food-delay",
+      "timing": "reference",
+      "mode": "normal",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.0065449999999999805,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.38891628841815107,
+      "peakInUse": 0.006545000000000048,
+      "finalStock": {
+        "food": 0.006544999999999988,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.006544999999999988,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.4642100000009157,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4576650000009241,
+          "fiber": 0.8154616717506882
+        },
+        "pendingDays": 7,
+        "error": -8.180955912706622e-15
+      },
+      "feasible": true,
+      "peakError": 2.2168933355715126e-12,
+      "waterError": 6.493905857496429e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "residence": "food-delay",
+      "timing": "reference",
+      "mode": "drought",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.006545000000000015,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.3266513035256735,
+      "peakInUse": 0.006545000000000048,
+      "finalStock": {
+        "food": 0.006544999999999989,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.006544999999999989,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.4642100000003426,
+          "fiber": 0.8154616717507064
+        },
+        "returned": {
+          "food": 1.457665000000351,
+          "fiber": 0.8154616717507064
+        },
+        "pendingDays": 7,
+        "error": -8.403867879369642e-15
+      },
+      "feasible": true,
+      "peakError": 1.9326762412674725e-12,
+      "waterError": 5.2399400374270044e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "residence": "food-delay",
+      "timing": "reference",
+      "mode": "cold",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.006544999999999986,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.17853393901649528,
+      "peakInUse": 0.0065450000000000595,
+      "finalStock": {
+        "food": 0.006544999999999988,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.006544999999999988,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.464210000001289,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4576650000012974,
+          "fiber": 0.8154616717506882
+        },
+        "pendingDays": 7,
+        "error": -8.403000517631654e-15
+      },
+      "feasible": true,
+      "peakError": 2.7284841053187847e-12,
+      "waterError": 6.96036295266822e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "residence": "food-delay",
+      "timing": "reference",
+      "mode": "heat",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.006544999999999991,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.40201462930161724,
+      "peakInUse": 0.006545000000000048,
+      "finalStock": {
+        "food": 0.0065449999999999875,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.0065449999999999875,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.4642100000004092,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4576650000004177,
+          "fiber": 0.8154616717506882
+        },
+        "pendingDays": 7,
+        "error": -8.402133155893665e-15
+      },
+      "feasible": true,
+      "peakError": 1.9326762412674725e-12,
+      "waterError": 5.4619704314973205e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "residence": "food-delay",
+      "timing": "shifted",
+      "mode": "normal",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.0065449999999999805,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.38891628841815107,
+      "peakInUse": 0.006545000000000048,
+      "finalStock": {
+        "food": 0.006544999999999988,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.006544999999999988,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.4642100000009157,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4576650000009241,
+          "fiber": 0.8154616717506882
+        },
+        "pendingDays": 7,
+        "error": -8.180955912706622e-15
+      },
+      "feasible": true,
+      "peakError": 2.2168933355715126e-12,
+      "waterError": 6.493905857496429e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "residence": "food-delay",
+      "timing": "shifted",
+      "mode": "drought",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.006544999999999986,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.3253260500476916,
+      "peakInUse": 0.006545000000000048,
+      "finalStock": {
+        "food": 0.006544999999999988,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.006544999999999988,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.4642100000006462,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4576650000006546,
+          "fiber": 0.8154616717506882
+        },
+        "pendingDays": 7,
+        "error": -8.625045122556685e-15
+      },
+      "feasible": true,
+      "peakError": 2.2168933355715126e-12,
+      "waterError": 5.620563570118975e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "residence": "food-delay",
+      "timing": "shifted",
+      "mode": "cold",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.006544999999999955,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.29424947461785994,
+      "peakInUse": 0.006545000000000087,
+      "finalStock": {
+        "food": 0.00654499999999999,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.00654499999999999,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.464210000000804,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4576650000008124,
+          "fiber": 0.8154616717506882
+        },
+        "pendingDays": 7,
+        "error": -8.40473524110763e-15
+      },
+      "feasible": true,
+      "peakError": 2.4442670110147446e-12,
+      "waterError": 7.221501618914772e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "residence": "food-delay",
+      "timing": "shifted",
+      "mode": "heat",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.006545000000000001,
+          "fiber": 0
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.3907233972440187,
+      "peakInUse": 0.006545000000000048,
+      "finalStock": {
+        "food": 0.0065449999999999875,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.0065449999999999875,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 1.4642100000006675,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.457665000000676,
+          "fiber": 0.8154616717506882
+        },
+        "pendingDays": 7,
+        "error": -8.624177760818696e-15
+      },
+      "feasible": true,
+      "peakError": 2.1032064978498966e-12,
+      "waterError": 5.589754437096417e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "residence": "durable",
+      "timing": "reference",
+      "mode": "normal",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.0065449999999999805,
+          "fiber": 0.3736260000000952
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.38891628841815107,
+      "peakInUse": 0.41607499999999786,
+      "finalStock": {
+        "food": 0.006544999999999988,
+        "fiber": 0.3085500000002063
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.006544999999999988,
+          "fiber": 0.3085500000002063
+        },
+        "entered": {
+          "food": 1.4642100000009157,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4576650000009241,
+          "fiber": 0.5069116717511266
+        },
+        "pendingDays": 442,
+        "error": -6.529221607820546e-13
+      },
+      "feasible": true,
+      "peakError": 2.3305801732931286e-12,
+      "waterError": 6.493905857496429e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "residence": "durable",
+      "timing": "reference",
+      "mode": "drought",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.006545000000000015,
+          "fiber": 0.3736260000001105
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.3266513035256735,
+      "peakInUse": 0.4160750000000132,
+      "finalStock": {
+        "food": 0.006544999999999989,
+        "fiber": 0.3085500000002216
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.006544999999999989,
+          "fiber": 0.3085500000002216
+        },
+        "entered": {
+          "food": 1.4642100000003426,
+          "fiber": 0.8154616717507064
+        },
+        "returned": {
+          "food": 1.457665000000351,
+          "fiber": 0.5069116717511266
+        },
+        "pendingDays": 434,
+        "error": -6.502021143717229e-13
+      },
+      "feasible": true,
+      "peakError": 1.8189894035458565e-12,
+      "waterError": 5.2399400374270044e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "residence": "durable",
+      "timing": "reference",
+      "mode": "cold",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.006544999999999986,
+          "fiber": 0.3736260000000952
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.17853393901649528,
+      "peakInUse": 0.4160749999999979,
+      "finalStock": {
+        "food": 0.006544999999999988,
+        "fiber": 0.3085500000002063
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.006544999999999988,
+          "fiber": 0.3085500000002063
+        },
+        "entered": {
+          "food": 1.464210000001289,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4576650000012974,
+          "fiber": 0.5069116717511266
+        },
+        "pendingDays": 442,
+        "error": -6.531442053869796e-13
+      },
+      "feasible": true,
+      "peakError": 2.7853275241795927e-12,
+      "waterError": 6.96036295266822e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "residence": "durable",
+      "timing": "reference",
+      "mode": "heat",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.006544999999999991,
+          "fiber": 0.3736260000000983
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.40201462930161724,
+      "peakInUse": 0.416075000000001,
+      "finalStock": {
+        "food": 0.0065449999999999875,
+        "fiber": 0.30855000000020943
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.0065449999999999875,
+          "fiber": 0.30855000000020943
+        },
+        "entered": {
+          "food": 1.4642100000004092,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4576650000004177,
+          "fiber": 0.5069116717511266
+        },
+        "pendingDays": 441,
+        "error": -6.5625282985593e-13
+      },
+      "feasible": true,
+      "peakError": 2.1600499167107046e-12,
+      "waterError": 5.4619704314973205e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "residence": "durable",
+      "timing": "shifted",
+      "mode": "normal",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.0065449999999999805,
+          "fiber": 0.3736260000000952
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.38891628841815107,
+      "peakInUse": 0.41607499999999786,
+      "finalStock": {
+        "food": 0.006544999999999988,
+        "fiber": 0.3085500000002063
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.006544999999999988,
+          "fiber": 0.3085500000002063
+        },
+        "entered": {
+          "food": 1.4642100000009157,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4576650000009241,
+          "fiber": 0.5069116717511266
+        },
+        "pendingDays": 442,
+        "error": -6.529221607820546e-13
+      },
+      "feasible": true,
+      "peakError": 2.3305801732931286e-12,
+      "waterError": 6.493905857496429e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "residence": "durable",
+      "timing": "shifted",
+      "mode": "drought",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.006544999999999986,
+          "fiber": 0.3736260000000952
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.3253260500476916,
+      "peakInUse": 0.41607499999999786,
+      "finalStock": {
+        "food": 0.006544999999999988,
+        "fiber": 0.3085500000002063
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.006544999999999988,
+          "fiber": 0.3085500000002063
+        },
+        "entered": {
+          "food": 1.4642100000006462,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4576650000006546,
+          "fiber": 0.5069116717511266
+        },
+        "pendingDays": 442,
+        "error": -6.533662499919046e-13
+      },
+      "feasible": true,
+      "peakError": 2.1600499167107046e-12,
+      "waterError": 5.620563570118975e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "residence": "durable",
+      "timing": "shifted",
+      "mode": "cold",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.006544999999999955,
+          "fiber": 0.3736260000000952
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.29424947461785994,
+      "peakInUse": 0.416074999999998,
+      "finalStock": {
+        "food": 0.00654499999999999,
+        "fiber": 0.3085500000002063
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.00654499999999999,
+          "fiber": 0.3085500000002063
+        },
+        "entered": {
+          "food": 1.464210000000804,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.4576650000008124,
+          "fiber": 0.5069116717511266
+        },
+        "pendingDays": 442,
+        "error": -6.531442053869796e-13
+      },
+      "feasible": true,
+      "peakError": 2.4442670110147446e-12,
+      "waterError": 7.221501618914772e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "residence": "durable",
+      "timing": "shifted",
+      "mode": "heat",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 3.2742905609062234e-17,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.035904,
+        "stock": {
+          "food": 0.006545000000000001,
+          "fiber": 0.3736260000000952
+        },
+        "fulfilled": 0.37362599999999707
+      },
+      "minN": 0.3907233972440187,
+      "peakInUse": 0.41607499999999786,
+      "finalStock": {
+        "food": 0.0065449999999999875,
+        "fiber": 0.3085500000002063
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.0065449999999999875,
+          "fiber": 0.3085500000002063
+        },
+        "entered": {
+          "food": 1.4642100000006675,
+          "fiber": 0.8154616717506882
+        },
+        "returned": {
+          "food": 1.457665000000676,
+          "fiber": 0.5069116717511266
+        },
+        "pendingDays": 442,
+        "error": -6.533662499919046e-13
+      },
+      "feasible": true,
+      "peakError": 2.2737367544323206e-12,
+      "waterError": 5.589754437096417e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "residence": "immediate",
+      "timing": "reference",
+      "mode": "normal",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.3874431802362561,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 36.605874999986085,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 36.605874999986085,
+          "fiber": 20.142309777034846
+        },
+        "pendingDays": 0,
+        "error": 0
+      },
+      "feasible": true,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 6.493905857496429e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "residence": "immediate",
+      "timing": "reference",
+      "mode": "drought",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.23825000000009,
+      "backlog": 3.469446951953614e-18,
+      "missed": 0,
+      "foodGaps": 74,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.897599999999999,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000078
+      },
+      "minN": 0.3261253653455051,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 34.894124999987554,
+          "fiber": 20.142309777036353
+        },
+        "returned": {
+          "food": 34.894124999987554,
+          "fiber": 20.142309777036353
+        },
+        "pendingDays": 0,
+        "error": 0
+      },
+      "feasible": false,
+      "peakError": 7.958078640513122e-13,
+      "waterError": 5.2399400374270044e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "residence": "immediate",
+      "timing": "reference",
+      "mode": "cold",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 47,
+      "drainFoodGaps": 6,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.1667470614095759,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 35.366999999986625,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 35.366999999986625,
+          "fiber": 20.142309777034846
+        },
+        "pendingDays": 0,
+        "error": 0
+      },
+      "feasible": false,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 6.96036295266822e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "residence": "immediate",
+      "timing": "reference",
+      "mode": "heat",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 23,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.40059736269850826,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 36.06824999998364,
+          "fiber": 20.142309777035642
+        },
+        "returned": {
+          "food": 36.06824999998364,
+          "fiber": 20.142309777035642
+        },
+        "pendingDays": 0,
+        "error": 0
+      },
+      "feasible": false,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 5.4619704314973205e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "residence": "immediate",
+      "timing": "shifted",
+      "mode": "normal",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.3874431802362561,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 36.605874999986085,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 36.605874999986085,
+          "fiber": 20.142309777034846
+        },
+        "pendingDays": 0,
+        "error": 0
+      },
+      "feasible": true,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 6.493905857496429e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "residence": "immediate",
+      "timing": "shifted",
+      "mode": "drought",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.3256108001511607,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 36.60587499998464,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 36.60587499998464,
+          "fiber": 20.142309777034846
+        },
+        "pendingDays": 0,
+        "error": 0
+      },
+      "feasible": true,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 5.620563570118975e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "residence": "immediate",
+      "timing": "shifted",
+      "mode": "cold",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 19,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.29142763280948103,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 36.161749999986135,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 36.161749999986135,
+          "fiber": 20.142309777034846
+        },
+        "pendingDays": 0,
+        "error": 0
+      },
+      "feasible": false,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 7.221501618914772e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "residence": "immediate",
+      "timing": "shifted",
+      "mode": "heat",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.3892546339004348,
+      "peakInUse": 0,
+      "finalStock": {
+        "food": 0,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 0,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 36.60587499998193,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 36.60587499998193,
+          "fiber": 20.142309777034846
+        },
+        "pendingDays": 0,
+        "error": 0
+      },
+      "feasible": true,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 5.589754437096417e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "residence": "food-delay",
+      "timing": "reference",
+      "mode": "normal",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0.16362500000000302,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.38574044385157674,
+      "peakInUse": 0.16362500000000313,
+      "finalStock": {
+        "food": 0.16362500000000244,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.16362500000000244,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 36.605874999986085,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 36.44224999998558,
+          "fiber": 20.142309777034846
+        },
+        "pendingDays": 7,
+        "error": 5.052902540825244e-13
+      },
+      "feasible": true,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 6.493905857496429e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "residence": "food-delay",
+      "timing": "reference",
+      "mode": "drought",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.23825000000009,
+      "backlog": 3.469446951953614e-18,
+      "missed": 0,
+      "foodGaps": 74,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.897599999999999,
+        "stock": {
+          "food": 0.16362500000000202,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000078
+      },
+      "minN": 0.3244045605709808,
+      "peakInUse": 0.1636250000000034,
+      "finalStock": {
+        "food": 0.1636250000000014,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.1636250000000014,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 34.894124999987554,
+          "fiber": 20.142309777036353
+        },
+        "returned": {
+          "food": 34.730499999987046,
+          "fiber": 20.142309777036353
+        },
+        "pendingDays": 7,
+        "error": 5.063172103803026e-13
+      },
+      "feasible": false,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 5.2399400374270044e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "residence": "food-delay",
+      "timing": "reference",
+      "mode": "cold",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 47,
+      "drainFoodGaps": 6,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0.16362500000000368,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.16444367292429857,
+      "peakInUse": 0.1636250000000044,
+      "finalStock": {
+        "food": 0.16362500000000332,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.16362500000000332,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 35.366999999986625,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 35.20337499998612,
+          "fiber": 20.142309777034846
+        },
+        "pendingDays": 7,
+        "error": 5.044020756628242e-13
+      },
+      "feasible": false,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 6.96036295266822e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "residence": "food-delay",
+      "timing": "reference",
+      "mode": "heat",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 23,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0.1636250000000034,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.3989354024137026,
+      "peakInUse": 0.16362500000000377,
+      "finalStock": {
+        "food": 0.16362500000000282,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.16362500000000282,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 36.06824999998364,
+          "fiber": 20.142309777035642
+        },
+        "returned": {
+          "food": 35.904624999983135,
+          "fiber": 20.142309777035642
+        },
+        "pendingDays": 7,
+        "error": 5.049016760239056e-13
+      },
+      "feasible": false,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 5.4619704314973205e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "residence": "food-delay",
+      "timing": "shifted",
+      "mode": "normal",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0.16362500000000302,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.38574044385157674,
+      "peakInUse": 0.16362500000000313,
+      "finalStock": {
+        "food": 0.16362500000000244,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.16362500000000244,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 36.605874999986085,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 36.44224999998558,
+          "fiber": 20.142309777034846
+        },
+        "pendingDays": 7,
+        "error": 5.052902540825244e-13
+      },
+      "feasible": true,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 6.493905857496429e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "residence": "food-delay",
+      "timing": "shifted",
+      "mode": "drought",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0.163625000000003,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.3231452423815293,
+      "peakInUse": 0.16362500000000324,
+      "finalStock": {
+        "food": 0.16362500000000238,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.16362500000000238,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 36.60587499998464,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 36.442249999984135,
+          "fiber": 20.142309777034846
+        },
+        "pendingDays": 7,
+        "error": 5.053457652337556e-13
+      },
+      "feasible": true,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 5.620563570118975e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "residence": "food-delay",
+      "timing": "shifted",
+      "mode": "cold",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 19,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0.16362500000000343,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.2891514549491132,
+      "peakInUse": 0.16362500000000368,
+      "finalStock": {
+        "food": 0.16362500000000285,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.16362500000000285,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 36.161749999986135,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 35.99812499998563,
+          "fiber": 20.142309777034846
+        },
+        "pendingDays": 7,
+        "error": 5.048739204482899e-13
+      },
+      "feasible": false,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 7.221501618914772e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "residence": "food-delay",
+      "timing": "shifted",
+      "mode": "heat",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0.16362500000000305,
+          "fiber": 0
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.38755524200189384,
+      "peakInUse": 0.16362500000000316,
+      "finalStock": {
+        "food": 0.16362500000000246,
+        "fiber": 0
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 0
+        },
+        "stock": {
+          "food": 0.16362500000000246,
+          "fiber": 0
+        },
+        "entered": {
+          "food": 36.60587499998193,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 36.44224999998142,
+          "fiber": 20.142309777034846
+        },
+        "pendingDays": 7,
+        "error": 5.052624985069087e-13
+      },
+      "feasible": true,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 5.589754437096417e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "residence": "durable",
+      "timing": "reference",
+      "mode": "normal",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0.16362500000000302,
+          "fiber": 9.340649999999094
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.38574044385157674,
+      "peakInUse": 10.40187500000502,
+      "finalStock": {
+        "food": 0.16362500000000244,
+        "fiber": 7.713749999998107
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.16362500000000244,
+          "fiber": 7.713749999998107
+        },
+        "entered": {
+          "food": 36.605874999986085,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 36.44224999998558,
+          "fiber": 12.428559777045512
+        },
+        "pendingDays": 442,
+        "error": -8.268052908988466e-12
+      },
+      "feasible": true,
+      "peakError": 7.048583938740194e-12,
+      "waterError": 6.493905857496429e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "residence": "durable",
+      "timing": "reference",
+      "mode": "drought",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.23825000000009,
+      "backlog": 3.469446951953614e-18,
+      "missed": 0,
+      "foodGaps": 74,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.897599999999999,
+        "stock": {
+          "food": 0.16362500000000202,
+          "fiber": 9.340649999998169
+        },
+        "fulfilled": 9.340650000000078
+      },
+      "minN": 0.3244045605709808,
+      "peakInUse": 10.40187500000502,
+      "finalStock": {
+        "food": 0.1636250000000014,
+        "fiber": 7.713749999997182
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.1636250000000014,
+          "fiber": 7.713749999997182
+        },
+        "entered": {
+          "food": 34.894124999987554,
+          "fiber": 20.142309777036353
+        },
+        "returned": {
+          "food": 34.730499999987046,
+          "fiber": 12.428559777045512
+        },
+        "pendingDays": 425,
+        "error": -5.835332217429823e-12
+      },
+      "feasible": false,
+      "peakError": 7.048583938740194e-12,
+      "waterError": 5.2399400374270044e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "residence": "durable",
+      "timing": "reference",
+      "mode": "cold",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 47,
+      "drainFoodGaps": 6,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0.16362500000000368,
+          "fiber": 9.340649999999094
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.16444367292429857,
+      "peakInUse": 10.40187500000502,
+      "finalStock": {
+        "food": 0.16362500000000332,
+        "fiber": 7.713749999998107
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.16362500000000332,
+          "fiber": 7.713749999998107
+        },
+        "entered": {
+          "food": 35.366999999986625,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 35.20337499998612,
+          "fiber": 12.428559777045512
+        },
+        "pendingDays": 442,
+        "error": -8.268941087408166e-12
+      },
+      "feasible": false,
+      "peakError": 7.048583938740194e-12,
+      "waterError": 6.96036295266822e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "residence": "durable",
+      "timing": "reference",
+      "mode": "heat",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 23,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0.1636250000000034,
+          "fiber": 9.340649999998895
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.3989354024137026,
+      "peakInUse": 10.40187500000502,
+      "finalStock": {
+        "food": 0.16362500000000282,
+        "fiber": 7.7137499999979084
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.16362500000000282,
+          "fiber": 7.7137499999979084
+        },
+        "entered": {
+          "food": 36.06824999998364,
+          "fiber": 20.142309777035642
+        },
+        "returned": {
+          "food": 35.904624999983135,
+          "fiber": 12.428559777045512
+        },
+        "pendingDays": 436,
+        "error": -7.274181257344026e-12
+      },
+      "feasible": false,
+      "peakError": 7.048583938740194e-12,
+      "waterError": 5.4619704314973205e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "residence": "durable",
+      "timing": "shifted",
+      "mode": "normal",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0.16362500000000302,
+          "fiber": 9.340649999999094
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.38574044385157674,
+      "peakInUse": 10.40187500000502,
+      "finalStock": {
+        "food": 0.16362500000000244,
+        "fiber": 7.713749999998107
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.16362500000000244,
+          "fiber": 7.713749999998107
+        },
+        "entered": {
+          "food": 36.605874999986085,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 36.44224999998558,
+          "fiber": 12.428559777045512
+        },
+        "pendingDays": 442,
+        "error": -8.268052908988466e-12
+      },
+      "feasible": true,
+      "peakError": 7.048583938740194e-12,
+      "waterError": 6.493905857496429e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "residence": "durable",
+      "timing": "shifted",
+      "mode": "drought",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0.163625000000003,
+          "fiber": 9.340649999999094
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.3231452423815293,
+      "peakInUse": 10.40187500000502,
+      "finalStock": {
+        "food": 0.16362500000000238,
+        "fiber": 7.713749999998107
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.16362500000000238,
+          "fiber": 7.713749999998107
+        },
+        "entered": {
+          "food": 36.60587499998464,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 36.442249999984135,
+          "fiber": 12.428559777045512
+        },
+        "pendingDays": 442,
+        "error": -8.268052908988466e-12
+      },
+      "feasible": true,
+      "peakError": 7.048583938740194e-12,
+      "waterError": 5.620563570118975e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "residence": "durable",
+      "timing": "shifted",
+      "mode": "cold",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 19,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0.16362500000000343,
+          "fiber": 9.340649999999094
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.2891514549491132,
+      "peakInUse": 10.40187500000502,
+      "finalStock": {
+        "food": 0.16362500000000285,
+        "fiber": 7.713749999998107
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.16362500000000285,
+          "fiber": 7.713749999998107
+        },
+        "entered": {
+          "food": 36.161749999986135,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 35.99812499998563,
+          "fiber": 12.428559777045512
+        },
+        "pendingDays": 442,
+        "error": -8.268941087408166e-12
+      },
+      "feasible": false,
+      "peakError": 7.048583938740194e-12,
+      "waterError": 7.221501618914772e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "residence": "durable",
+      "timing": "shifted",
+      "mode": "heat",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 1.1449174941446927e-16,
+      "missed": 0,
+      "foodGaps": 0,
+      "drainFoodGaps": 0,
+      "closedDay": 1556,
+      "atHorizon": {
+        "backlog": 0.8975999999999991,
+        "stock": {
+          "food": 0.16362500000000305,
+          "fiber": 9.340649999999094
+        },
+        "fulfilled": 9.340650000000087
+      },
+      "minN": 0.38755524200189384,
+      "peakInUse": 10.40187500000502,
+      "finalStock": {
+        "food": 0.16362500000000246,
+        "fiber": 7.713749999998107
+      },
+      "materialLedger": {
+        "duration": {
+          "food": 7,
+          "fiber": 730
+        },
+        "stock": {
+          "food": 0.16362500000000246,
+          "fiber": 7.713749999998107
+        },
+        "entered": {
+          "food": 36.60587499998193,
+          "fiber": 20.142309777034846
+        },
+        "returned": {
+          "food": 36.44224999998142,
+          "fiber": 12.428559777045512
+        },
+        "pendingDays": 442,
+        "error": -8.268052908988466e-12
+      },
+      "feasible": true,
+      "peakError": 7.048583938740194e-12,
+      "waterError": 5.589754437096417e-9
+    }
+  ]
+}
