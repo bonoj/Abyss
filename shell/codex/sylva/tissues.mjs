@@ -10,7 +10,7 @@ export const TISSUES=Object.freeze([
  {service:null,allocation:0,cap:0,decay:0,rate:0},
  {service:null,allocation:0,cap:0,decay:0,rate:0}
 ]);
-export function createTissueEcology(sites,{hydrology={routing:true,facilitation:true},demand={food:.0005,fiber:.0003},understory=false,extraGuilds=[],harvestPolicy=null,nutrientExchange=null,materialResidence=null}={}){
+export function createTissueEcology(sites,{hydrology={routing:true,facilitation:true},demand={food:.0005,fiber:.0003},understory=false,extraGuilds=[],harvestPolicy=null,nutrientExchange=null,materialResidence=null,fiberPolicy=null}={}){
  const guilds=[...GUILDS,...extraGuilds],tissues=[...TISSUES,...extraGuilds.map(g=>({...g,rate:g.harvestRate}))];
  const inWindow=(d,a,b)=>a<=b?d>=a&&d<=b:d>=a||d<=b;
  let season=0;
@@ -62,8 +62,8 @@ export function createTissueEcology(sites,{hydrology={routing:true,facilitation:
    const available=p=>p.structure>=.28&&(p.guild<5||inWindow(season,tissues[p.guild].accessStart,tissues[p.guild].accessEnd))?Math.min(tissues[p.guild].rate,p.tissue):0;
    const need=demand[k]*plots.length,l=ledger[k];
    let taken=0;
-   if(harvestPolicy&&k==='food'){
-    const caps=candidates.map(p=>available(p)), amounts=harvestPolicy(candidates,caps,need,season,tissues);
+   if((harvestPolicy&&k==='food')||(fiberPolicy&&k==='fiber')){
+    const caps=candidates.map(p=>available(p)), amounts=(k==='fiber'?fiberPolicy:harvestPolicy)(candidates,caps,need,season,tissues);
     if(amounts.length!==caps.length||amounts.some((v,i)=>!Number.isFinite(v)||v<0||v>caps[i]+1e-12)||amounts.reduce((a,b)=>a+b,0)>need+1e-12)throw Error('invalid harvest policy');
     candidates.forEach((p,i)=>{const h=Math.min(p.tissue,amounts[i]);p.tissue-=h;if(circulation)circulation.deposit(p,k,h,day);else p.detritus+=h;taken+=h;});
    }else{
