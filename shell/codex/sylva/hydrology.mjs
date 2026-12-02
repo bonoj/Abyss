@@ -26,7 +26,7 @@ export function createHydrology(plots,{routing=true,facilitation=true,sedgeReten
    delta.fill(0);
    for(let i=0;i<n;i++)for(const j of neighbors[i])if(j>i){
     const a=plots[i],b=plots[j],f=.12*(a.water-b.water)/Math.max(neighbors[i].length,neighbors[j].length,1);
-    delta[i]-=f;delta[j]+=f;transfer+=Math.abs(f);if(onFlux&&f!==0)onFlux(f>0?i:j,f>0?j:i,Math.abs(f));if(onFlux&&f!==0)onFlux(f>0?i:j,f>0?j:i,Math.abs(f));
+    delta[i]-=f;delta[j]+=f;transfer+=Math.abs(f);if(onFlux&&f!==0)onFlux(f>0?i:j,f>0?j:i,Math.abs(f));
    }
    for(let i=0;i<n;i++)plots[i].water+=delta[i];
   }
