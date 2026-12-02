@@ -1,1 +1,4616 @@
-{}
+{
+  "schema": "sylva-schedule/v1",
+  "sites": 187,
+  "days": 1460,
+  "deadlineDays": 180,
+  "results": [
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "normal",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": true,
+      "peakError": 1.3073986337985843e-12,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "drought",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.3416489999999983,
+      "backlog": 0.06788099999999998,
+      "overdue": 0,
+      "peakBacklog": 0.06788099999999998,
+      "peakAge": 120,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.18569100000000122,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.019074000000000004
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.1559580000000009,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.06788099999999998
+        }
+      ],
+      "feasible": false,
+      "peakError": 1.1937117960769683e-12,
+      "waterError": 3.3215883377124555e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "cold",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": true,
+      "peakError": 1.3073986337985843e-12,
+      "waterError": 5.320089258020744e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "heat",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.36184499999999753,
+      "backlog": 0.04768499999999996,
+      "overdue": 0,
+      "peakBacklog": 0.04768499999999996,
+      "peakAge": 84,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.2025210000000014,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.002244
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.15932400000000094,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.04768499999999996
+        }
+      ],
+      "feasible": false,
+      "peakError": 1.5916157281026244e-12,
+      "waterError": 3.874447429552674e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "normal",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": true,
+      "peakError": 1.3073986337985843e-12,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "drought",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": true,
+      "peakError": 1.2505552149377763e-12,
+      "waterError": 4.001776687800884e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "cold",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": true,
+      "peakError": 1.2505552149377763e-12,
+      "waterError": 5.632273314404301e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "heat",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": true,
+      "peakError": 1.5916157281026244e-12,
+      "waterError": 4.015646482002921e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "normal",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.37362599999999707,
+      "backlog": 0.035904,
+      "overdue": 0,
+      "peakBacklog": 0.08078400000000013,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.16886100000000104,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035903999999999985
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035904
+        }
+      ],
+      "feasible": false,
+      "peakError": 8.526512829121202e-13,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "drought",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.37362599999999707,
+      "backlog": 0.035904,
+      "overdue": 0,
+      "peakBacklog": 0.08527200000000018,
+      "peakAge": 151,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.16886100000000104,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035903999999999985
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035904
+        }
+      ],
+      "feasible": false,
+      "peakError": 9.094947017729282e-13,
+      "waterError": 3.3215883377124555e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "cold",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.37362599999999707,
+      "backlog": 0.035904,
+      "overdue": 0,
+      "peakBacklog": 0.08078400000000013,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.16886100000000104,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035903999999999985
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035904
+        }
+      ],
+      "feasible": false,
+      "peakError": 7.958078640513122e-13,
+      "waterError": 5.320089258020744e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "heat",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.37362599999999707,
+      "backlog": 0.035904,
+      "overdue": 0,
+      "peakBacklog": 0.08134500000000014,
+      "peakAge": 144,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.16886100000000104,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035903999999999985
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035904
+        }
+      ],
+      "feasible": false,
+      "peakError": 1.1368683772161603e-12,
+      "waterError": 3.874447429552674e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "normal",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.37362599999999707,
+      "backlog": 0.035904,
+      "overdue": 0,
+      "peakBacklog": 0.08078400000000013,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.16886100000000104,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035903999999999985
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035904
+        }
+      ],
+      "feasible": false,
+      "peakError": 8.526512829121202e-13,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "drought",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.37362599999999707,
+      "backlog": 0.035904,
+      "overdue": 0,
+      "peakBacklog": 0.08078400000000013,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.16886100000000104,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035903999999999985
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035904
+        }
+      ],
+      "feasible": false,
+      "peakError": 1.0231815394945443e-12,
+      "waterError": 4.001776687800884e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "cold",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.37362599999999707,
+      "backlog": 0.035904,
+      "overdue": 0,
+      "peakBacklog": 0.08078400000000013,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.16886100000000104,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035903999999999985
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035904
+        }
+      ],
+      "feasible": false,
+      "peakError": 1.0231815394945443e-12,
+      "waterError": 5.632273314404301e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.01,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "heat",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.37362599999999707,
+      "backlog": 0.035904,
+      "overdue": 0,
+      "peakBacklog": 0.08078400000000013,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.16886100000000104,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035903999999999985
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035904
+        }
+      ],
+      "feasible": false,
+      "peakError": 1.0800249583553523e-12,
+      "waterError": 4.015646482002921e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.05,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "normal",
+      "requested": 2.047649999999971,
+      "fulfilled": 2.047649999999971,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": true,
+      "peakError": 1.9326762412674725e-12,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.05,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "drought",
+      "requested": 2.047649999999971,
+      "fulfilled": 1.6914149999999777,
+      "backlog": 0.3562350000000002,
+      "overdue": 0,
+      "peakBacklog": 0.3562350000000002,
+      "peakAge": 126,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 105,
+      "foodService": 0.8571306374491114,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 0.9116249999999925,
+          "foodGaps": 25,
+          "deadlineMissed": 0,
+          "endBacklog": 0.11220000000000004
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 0.779789999999995,
+          "foodGaps": 80,
+          "deadlineMissed": 0,
+          "endBacklog": 0.3562350000000002
+        }
+      ],
+      "feasible": false,
+      "peakError": 1.1368683772161603e-12,
+      "waterError": 3.3215883377124555e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.05,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "cold",
+      "requested": 2.047649999999971,
+      "fulfilled": 2.047649999999971,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 10,
+      "foodService": 0.9872678356474641,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 10,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": false,
+      "peakError": 1.4779288903810084e-12,
+      "waterError": 5.320089258020744e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.05,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "heat",
+      "requested": 2.047649999999971,
+      "fulfilled": 1.778369999999976,
+      "backlog": 0.26928000000000013,
+      "overdue": 0,
+      "peakBacklog": 0.26928000000000013,
+      "peakAge": 95,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 7,
+      "foodService": 0.9917987648828603,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 0.990164999999991,
+          "foodGaps": 6,
+          "deadlineMissed": 0,
+          "endBacklog": 0.03365999999999999
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 0.7882049999999948,
+          "foodGaps": 1,
+          "deadlineMissed": 0,
+          "endBacklog": 0.26928000000000013
+        }
+      ],
+      "feasible": false,
+      "peakError": 1.5347723092418164e-12,
+      "waterError": 3.874447429552674e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.05,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "normal",
+      "requested": 2.047649999999971,
+      "fulfilled": 2.047649999999971,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": true,
+      "peakError": 1.9326762412674725e-12,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.05,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "drought",
+      "requested": 2.047649999999971,
+      "fulfilled": 2.047649999999971,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 2,
+      "foodService": 0.9973421889757174,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 2,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": false,
+      "peakError": 1.3642420526593924e-12,
+      "waterError": 4.001776687800884e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.05,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "cold",
+      "requested": 2.047649999999971,
+      "fulfilled": 2.047649999999971,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 22,
+      "foodService": 0.9704222614167609,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 22,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": false,
+      "peakError": 1.4779288903810084e-12,
+      "waterError": 5.632273314404301e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.05,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "heat",
+      "requested": 2.047649999999971,
+      "fulfilled": 2.047649999999971,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": true,
+      "peakError": 1.5916157281026244e-12,
+      "waterError": 4.015646482002921e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.05,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "normal",
+      "requested": 2.047649999999971,
+      "fulfilled": 1.8681299999999743,
+      "backlog": 0.17952000000000007,
+      "overdue": 0,
+      "peakBacklog": 0.4039200000000002,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 0.8443049999999938,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        }
+      ],
+      "feasible": false,
+      "peakError": 1.4779288903810084e-12,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.05,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "drought",
+      "requested": 2.047649999999971,
+      "fulfilled": 1.8681299999999743,
+      "backlog": 0.17952000000000007,
+      "overdue": 0,
+      "peakBacklog": 0.42916500000000024,
+      "peakAge": 152,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 105,
+      "foodService": 0.8571306374491114,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 0.8443049999999938,
+          "foodGaps": 25,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 80,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        }
+      ],
+      "feasible": false,
+      "peakError": 9.663381206337363e-13,
+      "waterError": 3.3215883377124555e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.05,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "cold",
+      "requested": 2.047649999999971,
+      "fulfilled": 1.8681299999999743,
+      "backlog": 0.17952000000000007,
+      "overdue": 0,
+      "peakBacklog": 0.4039200000000002,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 10,
+      "foodService": 0.9872678356474641,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 0.8443049999999938,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 10,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        }
+      ],
+      "feasible": false,
+      "peakError": 1.1368683772161603e-12,
+      "waterError": 5.320089258020744e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.05,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "heat",
+      "requested": 2.047649999999971,
+      "fulfilled": 1.8681299999999743,
+      "backlog": 0.17952000000000007,
+      "overdue": 0,
+      "peakBacklog": 0.41514000000000023,
+      "peakAge": 147,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 7,
+      "foodService": 0.9917987648828603,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 0.8443049999999938,
+          "foodGaps": 6,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 1,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        }
+      ],
+      "feasible": false,
+      "peakError": 1.1937117960769683e-12,
+      "waterError": 3.874447429552674e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.05,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "normal",
+      "requested": 2.047649999999971,
+      "fulfilled": 1.8681299999999743,
+      "backlog": 0.17952000000000007,
+      "overdue": 0,
+      "peakBacklog": 0.4039200000000002,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 0.8443049999999938,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        }
+      ],
+      "feasible": false,
+      "peakError": 1.4779288903810084e-12,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.05,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "drought",
+      "requested": 2.047649999999971,
+      "fulfilled": 1.8681299999999743,
+      "backlog": 0.17952000000000007,
+      "overdue": 0,
+      "peakBacklog": 0.4039200000000002,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 2,
+      "foodService": 0.9973421889757174,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 0.8443049999999938,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 2,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        }
+      ],
+      "feasible": false,
+      "peakError": 1.1368683772161603e-12,
+      "waterError": 4.001776687800884e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.05,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "cold",
+      "requested": 2.047649999999971,
+      "fulfilled": 1.8681299999999743,
+      "backlog": 0.17952000000000007,
+      "overdue": 0,
+      "peakBacklog": 0.4039200000000002,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 22,
+      "foodService": 0.9704222614167609,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 0.8443049999999938,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 22,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        }
+      ],
+      "feasible": false,
+      "peakError": 1.1937117960769683e-12,
+      "waterError": 5.632273314404301e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.05,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "heat",
+      "requested": 2.047649999999971,
+      "fulfilled": 1.8681299999999743,
+      "backlog": 0.17952000000000007,
+      "overdue": 0,
+      "peakBacklog": 0.4039200000000002,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 0.8443049999999938,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        }
+      ],
+      "feasible": false,
+      "peakError": 1.1937117960769683e-12,
+      "waterError": 4.015646482002921e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.1,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "normal",
+      "requested": 4.095299999999942,
+      "fulfilled": 4.095299999999942,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 40,
+      "foodService": 0.953133375218561,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 20,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 20,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": false,
+      "peakError": 3.410605131648481e-13,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.1,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "drought",
+      "requested": 4.095299999999942,
+      "fulfilled": 3.3298999999999563,
+      "backlog": 0.7654000000000004,
+      "overdue": 0,
+      "peakBacklog": 0.7654000000000004,
+      "peakAge": 136,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 186,
+      "foodService": 0.7515049362928575,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 1.777539999999986,
+          "foodGaps": 104,
+          "deadlineMissed": 0,
+          "endBacklog": 0.27011000000000013
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 1.5523599999999902,
+          "foodGaps": 82,
+          "deadlineMissed": 0,
+          "endBacklog": 0.7654000000000004
+        }
+      ],
+      "feasible": false,
+      "peakError": 3.410605131648481e-13,
+      "waterError": 3.3215883377124555e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.1,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "cold",
+      "requested": 4.095299999999942,
+      "fulfilled": 4.095299999999942,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 22,
+      "foodService": 0.9715968219107947,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 22,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": false,
+      "peakError": 4.547473508864641e-13,
+      "waterError": 5.320089258020744e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.1,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "heat",
+      "requested": 4.095299999999942,
+      "fulfilled": 3.482199999999953,
+      "backlog": 0.6131000000000003,
+      "overdue": 0,
+      "peakBacklog": 0.6131000000000003,
+      "peakAge": 109,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 83,
+      "foodService": 0.8947221946618278,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 1.9170099999999832,
+          "foodGaps": 56,
+          "deadlineMissed": 0,
+          "endBacklog": 0.13064000000000003
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 1.5651899999999899,
+          "foodGaps": 27,
+          "deadlineMissed": 0,
+          "endBacklog": 0.6131000000000003
+        }
+      ],
+      "feasible": false,
+      "peakError": 3.410605131648481e-13,
+      "waterError": 3.874447429552674e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.1,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "normal",
+      "requested": 4.095299999999942,
+      "fulfilled": 4.095299999999942,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 40,
+      "foodService": 0.953133375218561,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 20,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 20,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": false,
+      "peakError": 3.410605131648481e-13,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.1,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "drought",
+      "requested": 4.095299999999942,
+      "fulfilled": 4.095299999999942,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 48,
+      "foodService": 0.9425382156443921,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 20,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 28,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": false,
+      "peakError": 3.410605131648481e-13,
+      "waterError": 4.001776687800884e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.1,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "cold",
+      "requested": 4.095299999999942,
+      "fulfilled": 4.095299999999942,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 89,
+      "foodService": 0.8846531186266906,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 20,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 69,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": false,
+      "peakError": 3.979039320256561e-13,
+      "waterError": 5.632273314404301e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.1,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "heat",
+      "requested": 4.095299999999942,
+      "fulfilled": 4.095299999999942,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 37,
+      "foodService": 0.9568933809997988,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 20,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 17,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": false,
+      "peakError": 3.979039320256561e-13,
+      "waterError": 4.015646482002921e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.1,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "normal",
+      "requested": 4.095299999999942,
+      "fulfilled": 3.7362599999999486,
+      "backlog": 0.35904000000000014,
+      "overdue": 0,
+      "peakBacklog": 0.8078400000000004,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 40,
+      "foodService": 0.953133375218561,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 1.6886099999999875,
+          "foodGaps": 20,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 20,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        }
+      ],
+      "feasible": false,
+      "peakError": 3.979039320256561e-13,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.1,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "drought",
+      "requested": 4.095299999999942,
+      "fulfilled": 3.7362599999999486,
+      "backlog": 0.35904000000000014,
+      "overdue": 0,
+      "peakBacklog": 0.8639400000000005,
+      "peakAge": 153,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 186,
+      "foodService": 0.7515049362928575,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 1.6886099999999875,
+          "foodGaps": 104,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 82,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        }
+      ],
+      "feasible": false,
+      "peakError": 3.410605131648481e-13,
+      "waterError": 3.3215883377124555e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.1,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "cold",
+      "requested": 4.095299999999942,
+      "fulfilled": 3.7362599999999486,
+      "backlog": 0.35904000000000014,
+      "overdue": 0,
+      "peakBacklog": 0.8078400000000004,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 22,
+      "foodService": 0.9715968219107947,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 1.6886099999999875,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 22,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        }
+      ],
+      "feasible": false,
+      "peakError": 3.410605131648481e-13,
+      "waterError": 5.320089258020744e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.1,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "heat",
+      "requested": 4.095299999999942,
+      "fulfilled": 3.7362599999999486,
+      "backlog": 0.35904000000000014,
+      "overdue": 0,
+      "peakBacklog": 0.8471100000000005,
+      "peakAge": 150,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 83,
+      "foodService": 0.8947221946618278,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 1.6886099999999875,
+          "foodGaps": 56,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 27,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        }
+      ],
+      "feasible": false,
+      "peakError": 3.979039320256561e-13,
+      "waterError": 3.874447429552674e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.1,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "normal",
+      "requested": 4.095299999999942,
+      "fulfilled": 3.7362599999999486,
+      "backlog": 0.35904000000000014,
+      "overdue": 0,
+      "peakBacklog": 0.8078400000000004,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 40,
+      "foodService": 0.953133375218561,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 1.6886099999999875,
+          "foodGaps": 20,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 20,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        }
+      ],
+      "feasible": false,
+      "peakError": 3.979039320256561e-13,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.1,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "drought",
+      "requested": 4.095299999999942,
+      "fulfilled": 3.7362599999999486,
+      "backlog": 0.35904000000000014,
+      "overdue": 0,
+      "peakBacklog": 0.8078400000000004,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 48,
+      "foodService": 0.9425382156443921,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 1.6886099999999875,
+          "foodGaps": 20,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 28,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        }
+      ],
+      "feasible": false,
+      "peakError": 3.410605131648481e-13,
+      "waterError": 4.001776687800884e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.1,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "cold",
+      "requested": 4.095299999999942,
+      "fulfilled": 3.7362599999999486,
+      "backlog": 0.35904000000000014,
+      "overdue": 0,
+      "peakBacklog": 0.8078400000000004,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 89,
+      "foodService": 0.8846531186266906,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 1.6886099999999875,
+          "foodGaps": 20,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 69,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        }
+      ],
+      "feasible": false,
+      "peakError": 3.410605131648481e-13,
+      "waterError": 5.632273314404301e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.1,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "heat",
+      "requested": 4.095299999999942,
+      "fulfilled": 3.7362599999999486,
+      "backlog": 0.35904000000000014,
+      "overdue": 0,
+      "peakBacklog": 0.8078400000000004,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 37,
+      "foodService": 0.9568933809997988,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 1.6886099999999875,
+          "foodGaps": 20,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 17,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        }
+      ],
+      "feasible": false,
+      "peakError": 3.410605131648481e-13,
+      "waterError": 4.015646482002921e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "normal",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 180,
+      "foodService": 0.7620217789199321,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 90,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 90,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": false,
+      "peakError": 7.389644451905042e-13,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "drought",
+      "requested": 10.238250000000098,
+      "fulfilled": 7.924025000000066,
+      "backlog": 2.3142249999999995,
+      "overdue": 0,
+      "peakBacklog": 2.3142249999999995,
+      "peakAge": 165,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 317,
+      "foodService": 0.5781455499963067,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 4.083200000000018,
+          "foodGaps": 221,
+          "deadlineMissed": 0,
+          "endBacklog": 1.0359249999999984
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 3.8408250000000184,
+          "foodGaps": 96,
+          "deadlineMissed": 0,
+          "endBacklog": 2.3142249999999995
+        }
+      ],
+      "feasible": false,
+      "peakError": 7.389644451905042e-13,
+      "waterError": 3.3215883377124555e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "cold",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 138,
+      "foodService": 0.8139904348128062,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 58,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 80,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": false,
+      "peakError": 1.1368683772161603e-12,
+      "waterError": 5.320089258020744e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "heat",
+      "requested": 10.238250000000098,
+      "fulfilled": 8.667450000000079,
+      "backlog": 1.5707999999999969,
+      "overdue": 0,
+      "peakBacklog": 1.5707999999999969,
+      "peakAge": 111,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 237,
+      "foodService": 0.6809280519759795,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 4.740450000000029,
+          "foodGaps": 142,
+          "deadlineMissed": 0,
+          "endBacklog": 0.37867500000000015
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 3.9270000000000196,
+          "foodGaps": 95,
+          "deadlineMissed": 0,
+          "endBacklog": 1.5707999999999969
+        }
+      ],
+      "feasible": false,
+      "peakError": 6.252776074688882e-13,
+      "waterError": 3.874447429552674e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "normal",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 180,
+      "foodService": 0.7620217789199321,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 90,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 90,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": false,
+      "peakError": 7.389644451905042e-13,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "drought",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 192,
+      "foodService": 0.7445560464157938,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 102,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 90,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": false,
+      "peakError": 7.958078640513122e-13,
+      "waterError": 4.001776687800884e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "cold",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 198,
+      "foodService": 0.7389734453603385,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 105,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 93,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": false,
+      "peakError": 1.1368683772161603e-12,
+      "waterError": 5.632273314404301e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "heat",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 169,
+      "foodService": 0.7769080836993719,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 79,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 90,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": false,
+      "peakError": 7.958078640513122e-13,
+      "waterError": 4.015646482002921e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "normal",
+      "requested": 10.238250000000098,
+      "fulfilled": 9.340650000000087,
+      "backlog": 0.8975999999999991,
+      "overdue": 0,
+      "peakBacklog": 2.0195999999999956,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 180,
+      "foodService": 0.7620217789199321,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 4.221525000000023,
+          "foodGaps": 90,
+          "deadlineMissed": 0,
+          "endBacklog": 0.8975999999999991
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 90,
+          "deadlineMissed": 0,
+          "endBacklog": 0.8975999999999991
+        }
+      ],
+      "feasible": false,
+      "peakError": 5.684341886080801e-13,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "drought",
+      "requested": 10.238250000000098,
+      "fulfilled": 9.340650000000078,
+      "backlog": 0.897599999999999,
+      "overdue": 0,
+      "peakBacklog": 2.3182249999999995,
+      "peakAge": 165,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 317,
+      "foodService": 0.5781455499963067,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 4.079200000000019,
+          "foodGaps": 221,
+          "deadlineMissed": 0,
+          "endBacklog": 1.0399249999999987
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.261450000000031,
+          "foodGaps": 96,
+          "deadlineMissed": 0,
+          "endBacklog": 0.897599999999999
+        }
+      ],
+      "feasible": false,
+      "peakError": 5.684341886080801e-13,
+      "waterError": 3.3215883377124555e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "cold",
+      "requested": 10.238250000000098,
+      "fulfilled": 9.340650000000087,
+      "backlog": 0.8975999999999991,
+      "overdue": 0,
+      "peakBacklog": 2.0195999999999956,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 138,
+      "foodService": 0.8139904348128062,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 4.221525000000023,
+          "foodGaps": 58,
+          "deadlineMissed": 0,
+          "endBacklog": 0.8975999999999991
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 80,
+          "deadlineMissed": 0,
+          "endBacklog": 0.8975999999999991
+        }
+      ],
+      "feasible": false,
+      "peakError": 7.389644451905042e-13,
+      "waterError": 5.320089258020744e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "heat",
+      "requested": 10.238250000000098,
+      "fulfilled": 9.340650000000087,
+      "backlog": 0.8975999999999991,
+      "overdue": 0,
+      "peakBacklog": 2.1037499999999967,
+      "peakAge": 149,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 237,
+      "foodService": 0.6809280519759795,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 4.221525000000023,
+          "foodGaps": 142,
+          "deadlineMissed": 0,
+          "endBacklog": 0.8975999999999991
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 95,
+          "deadlineMissed": 0,
+          "endBacklog": 0.8975999999999991
+        }
+      ],
+      "feasible": false,
+      "peakError": 5.115907697472721e-13,
+      "waterError": 3.874447429552674e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "normal",
+      "requested": 10.238250000000098,
+      "fulfilled": 9.340650000000087,
+      "backlog": 0.8975999999999991,
+      "overdue": 0,
+      "peakBacklog": 2.0195999999999956,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 180,
+      "foodService": 0.7620217789199321,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 4.221525000000023,
+          "foodGaps": 90,
+          "deadlineMissed": 0,
+          "endBacklog": 0.8975999999999991
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 90,
+          "deadlineMissed": 0,
+          "endBacklog": 0.8975999999999991
+        }
+      ],
+      "feasible": false,
+      "peakError": 5.684341886080801e-13,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "drought",
+      "requested": 10.238250000000098,
+      "fulfilled": 9.340650000000087,
+      "backlog": 0.8975999999999991,
+      "overdue": 0,
+      "peakBacklog": 2.0195999999999956,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 192,
+      "foodService": 0.7445560464157938,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 4.221525000000023,
+          "foodGaps": 102,
+          "deadlineMissed": 0,
+          "endBacklog": 0.8975999999999991
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 90,
+          "deadlineMissed": 0,
+          "endBacklog": 0.8975999999999991
+        }
+      ],
+      "feasible": false,
+      "peakError": 5.684341886080801e-13,
+      "waterError": 4.001776687800884e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "cold",
+      "requested": 10.238250000000098,
+      "fulfilled": 9.340650000000087,
+      "backlog": 0.8975999999999991,
+      "overdue": 0,
+      "peakBacklog": 2.0195999999999956,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 198,
+      "foodService": 0.7389734453603385,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 4.221525000000023,
+          "foodGaps": 105,
+          "deadlineMissed": 0,
+          "endBacklog": 0.8975999999999991
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 93,
+          "deadlineMissed": 0,
+          "endBacklog": 0.8975999999999991
+        }
+      ],
+      "feasible": false,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 5.632273314404301e-9
+    },
+    {
+      "layout": "current",
+      "scale": 0.25,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "heat",
+      "requested": 10.238250000000098,
+      "fulfilled": 9.340650000000087,
+      "backlog": 0.8975999999999991,
+      "overdue": 0,
+      "peakBacklog": 2.0195999999999956,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 169,
+      "foodService": 0.7769080836993719,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 4.221525000000023,
+          "foodGaps": 79,
+          "deadlineMissed": 0,
+          "endBacklog": 0.8975999999999991
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 90,
+          "deadlineMissed": 0,
+          "endBacklog": 0.8975999999999991
+        }
+      ],
+      "feasible": false,
+      "peakError": 5.684341886080801e-13,
+      "waterError": 4.015646482002921e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "normal",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999989,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": true,
+      "peakError": 2.5011104298755527e-12,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "drought",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.3416489999999983,
+      "backlog": 0.06788099999999998,
+      "overdue": 0,
+      "peakBacklog": 0.06788099999999998,
+      "peakAge": 120,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999989,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.18569100000000122,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.019074000000000004
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.1559580000000009,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.06788099999999998
+        }
+      ],
+      "feasible": false,
+      "peakError": 1.9895196601282805e-12,
+      "waterError": 3.3215883377124555e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "cold",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999986,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": true,
+      "peakError": 2.8421709430404007e-12,
+      "waterError": 5.320089258020744e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "heat",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.36184499999999753,
+      "backlog": 0.04768499999999996,
+      "overdue": 0,
+      "peakBacklog": 0.04768499999999996,
+      "peakAge": 84,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999996,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.2025210000000014,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.002244
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.15932400000000094,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.04768499999999996
+        }
+      ],
+      "feasible": false,
+      "peakError": 2.2737367544323206e-12,
+      "waterError": 3.874447429552674e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "normal",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999989,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": true,
+      "peakError": 2.5011104298755527e-12,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "drought",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999989,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": true,
+      "peakError": 2.3305801732931286e-12,
+      "waterError": 4.001776687800884e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "cold",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999989,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": true,
+      "peakError": 2.4442670110147446e-12,
+      "waterError": 5.632273314404301e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "heat",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.4095299999999957,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999989,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": true,
+      "peakError": 2.3874235921539366e-12,
+      "waterError": 4.015646482002921e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "normal",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.37362599999999707,
+      "backlog": 0.035904,
+      "overdue": 0,
+      "peakBacklog": 0.08078400000000013,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999989,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.16886100000000104,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035903999999999985
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035904
+        }
+      ],
+      "feasible": false,
+      "peakError": 1.9895196601282805e-12,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "drought",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.37362599999999707,
+      "backlog": 0.035904,
+      "overdue": 0,
+      "peakBacklog": 0.08527200000000018,
+      "peakAge": 151,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999989,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.16886100000000104,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035903999999999985
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035904
+        }
+      ],
+      "feasible": false,
+      "peakError": 1.6484591469634324e-12,
+      "waterError": 3.3215883377124555e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "cold",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.37362599999999707,
+      "backlog": 0.035904,
+      "overdue": 0,
+      "peakBacklog": 0.08078400000000013,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999986,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.16886100000000104,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035903999999999985
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035904
+        }
+      ],
+      "feasible": false,
+      "peakError": 2.3305801732931286e-12,
+      "waterError": 5.320089258020744e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "heat",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.37362599999999707,
+      "backlog": 0.035904,
+      "overdue": 0,
+      "peakBacklog": 0.08134500000000014,
+      "peakAge": 144,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999996,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.16886100000000104,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035903999999999985
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035904
+        }
+      ],
+      "feasible": false,
+      "peakError": 1.7621459846850485e-12,
+      "waterError": 3.874447429552674e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "normal",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.37362599999999707,
+      "backlog": 0.035904,
+      "overdue": 0,
+      "peakBacklog": 0.08078400000000013,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999989,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.16886100000000104,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035903999999999985
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035904
+        }
+      ],
+      "feasible": false,
+      "peakError": 1.9895196601282805e-12,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "drought",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.37362599999999707,
+      "backlog": 0.035904,
+      "overdue": 0,
+      "peakBacklog": 0.08078400000000013,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999989,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.16886100000000104,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035903999999999985
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035904
+        }
+      ],
+      "feasible": false,
+      "peakError": 1.9895196601282805e-12,
+      "waterError": 4.001776687800884e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "cold",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.37362599999999707,
+      "backlog": 0.035904,
+      "overdue": 0,
+      "peakBacklog": 0.08078400000000013,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999989,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.16886100000000104,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035903999999999985
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035904
+        }
+      ],
+      "feasible": false,
+      "peakError": 2.1600499167107046e-12,
+      "waterError": 5.632273314404301e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.01,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "heat",
+      "requested": 0.4095299999999957,
+      "fulfilled": 0.37362599999999707,
+      "backlog": 0.035904,
+      "overdue": 0,
+      "peakBacklog": 0.08078400000000013,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999989,
+      "years": [
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.16886100000000104,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035903999999999985
+        },
+        {
+          "requested": 0.20476500000000142,
+          "fulfilled": 0.20476500000000142,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.035904
+        }
+      ],
+      "feasible": false,
+      "peakError": 1.8189894035458565e-12,
+      "waterError": 4.015646482002921e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.05,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "normal",
+      "requested": 2.047649999999971,
+      "fulfilled": 2.047649999999971,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999999,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": true,
+      "peakError": 2.5579538487363607e-12,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.05,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "drought",
+      "requested": 2.047649999999971,
+      "fulfilled": 1.6914149999999777,
+      "backlog": 0.3562350000000002,
+      "overdue": 0,
+      "peakBacklog": 0.3562350000000002,
+      "peakAge": 126,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 97,
+      "foodService": 0.8671232876712291,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 0.9116249999999925,
+          "foodGaps": 28,
+          "deadlineMissed": 0,
+          "endBacklog": 0.11220000000000004
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 0.779789999999995,
+          "foodGaps": 69,
+          "deadlineMissed": 0,
+          "endBacklog": 0.3562350000000002
+        }
+      ],
+      "feasible": false,
+      "peakError": 2.0463630789890885e-12,
+      "waterError": 3.3215883377124555e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.05,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "cold",
+      "requested": 2.047649999999971,
+      "fulfilled": 2.047649999999971,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999999,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": true,
+      "peakError": 2.6147972675971687e-12,
+      "waterError": 5.320089258020744e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.05,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "heat",
+      "requested": 2.047649999999971,
+      "fulfilled": 1.778369999999976,
+      "backlog": 0.26928000000000013,
+      "overdue": 0,
+      "peakBacklog": 0.26928000000000013,
+      "peakAge": 95,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999999,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 0.990164999999991,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.03365999999999999
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 0.7882049999999948,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.26928000000000013
+        }
+      ],
+      "feasible": false,
+      "peakError": 2.1600499167107046e-12,
+      "waterError": 3.874447429552674e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.05,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "normal",
+      "requested": 2.047649999999971,
+      "fulfilled": 2.047649999999971,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999999,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": true,
+      "peakError": 2.5579538487363607e-12,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.05,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "drought",
+      "requested": 2.047649999999971,
+      "fulfilled": 2.047649999999971,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999999,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": true,
+      "peakError": 2.2737367544323206e-12,
+      "waterError": 4.001776687800884e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.05,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "cold",
+      "requested": 2.047649999999971,
+      "fulfilled": 2.047649999999971,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 25,
+      "foodService": 0.9661167090583321,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 25,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": false,
+      "peakError": 2.6147972675971687e-12,
+      "waterError": 5.632273314404301e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.05,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "heat",
+      "requested": 2.047649999999971,
+      "fulfilled": 2.047649999999971,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999999,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": true,
+      "peakError": 2.5011104298755527e-12,
+      "waterError": 4.015646482002921e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.05,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "normal",
+      "requested": 2.047649999999971,
+      "fulfilled": 1.8681299999999743,
+      "backlog": 0.17952000000000007,
+      "overdue": 0,
+      "peakBacklog": 0.4039200000000002,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999999,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 0.8443049999999938,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        }
+      ],
+      "feasible": false,
+      "peakError": 2.1600499167107046e-12,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.05,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "drought",
+      "requested": 2.047649999999971,
+      "fulfilled": 1.8681299999999743,
+      "backlog": 0.17952000000000007,
+      "overdue": 0,
+      "peakBacklog": 0.42916500000000024,
+      "peakAge": 152,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 97,
+      "foodService": 0.8671232876712291,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 0.8443049999999938,
+          "foodGaps": 28,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 69,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        }
+      ],
+      "feasible": false,
+      "peakError": 1.7621459846850485e-12,
+      "waterError": 3.3215883377124555e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.05,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "cold",
+      "requested": 2.047649999999971,
+      "fulfilled": 1.8681299999999743,
+      "backlog": 0.17952000000000007,
+      "overdue": 0,
+      "peakBacklog": 0.4039200000000002,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999999,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 0.8443049999999938,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        }
+      ],
+      "feasible": false,
+      "peakError": 2.3305801732931286e-12,
+      "waterError": 5.320089258020744e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.05,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "heat",
+      "requested": 2.047649999999971,
+      "fulfilled": 1.8681299999999743,
+      "backlog": 0.17952000000000007,
+      "overdue": 0,
+      "peakBacklog": 0.41514000000000023,
+      "peakAge": 147,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999999,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 0.8443049999999938,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        }
+      ],
+      "feasible": false,
+      "peakError": 1.8758328224066645e-12,
+      "waterError": 3.874447429552674e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.05,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "normal",
+      "requested": 2.047649999999971,
+      "fulfilled": 1.8681299999999743,
+      "backlog": 0.17952000000000007,
+      "overdue": 0,
+      "peakBacklog": 0.4039200000000002,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999999,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 0.8443049999999938,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        }
+      ],
+      "feasible": false,
+      "peakError": 2.1600499167107046e-12,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.05,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "drought",
+      "requested": 2.047649999999971,
+      "fulfilled": 1.8681299999999743,
+      "backlog": 0.17952000000000007,
+      "overdue": 0,
+      "peakBacklog": 0.4039200000000002,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999999,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 0.8443049999999938,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        }
+      ],
+      "feasible": false,
+      "peakError": 2.0463630789890885e-12,
+      "waterError": 4.001776687800884e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.05,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "cold",
+      "requested": 2.047649999999971,
+      "fulfilled": 1.8681299999999743,
+      "backlog": 0.17952000000000007,
+      "overdue": 0,
+      "peakBacklog": 0.4039200000000002,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 25,
+      "foodService": 0.9661167090583321,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 0.8443049999999938,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 25,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        }
+      ],
+      "feasible": false,
+      "peakError": 2.2737367544323206e-12,
+      "waterError": 5.632273314404301e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.05,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "heat",
+      "requested": 2.047649999999971,
+      "fulfilled": 1.8681299999999743,
+      "backlog": 0.17952000000000007,
+      "overdue": 0,
+      "peakBacklog": 0.4039200000000002,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999999,
+      "years": [
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 0.8443049999999938,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        },
+        {
+          "requested": 1.0238249999999904,
+          "fulfilled": 1.0238249999999904,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.17952000000000007
+        }
+      ],
+      "feasible": false,
+      "peakError": 2.0463630789890885e-12,
+      "waterError": 4.015646482002921e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.1,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "normal",
+      "requested": 4.095299999999942,
+      "fulfilled": 4.095299999999942,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 3,
+      "foodService": 0.9958904109589038,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 3,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": false,
+      "peakError": 5.684341886080801e-13,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.1,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "drought",
+      "requested": 4.095299999999942,
+      "fulfilled": 3.3298999999999563,
+      "backlog": 0.7654000000000004,
+      "overdue": 0,
+      "peakBacklog": 0.7654000000000004,
+      "peakAge": 136,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 96,
+      "foodService": 0.8693722071643064,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 1.777539999999986,
+          "foodGaps": 27,
+          "deadlineMissed": 0,
+          "endBacklog": 0.27011000000000013
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 1.5523599999999902,
+          "foodGaps": 69,
+          "deadlineMissed": 0,
+          "endBacklog": 0.7654000000000004
+        }
+      ],
+      "feasible": false,
+      "peakError": 4.547473508864641e-13,
+      "waterError": 3.3215883377124555e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.1,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "cold",
+      "requested": 4.095299999999942,
+      "fulfilled": 4.095299999999942,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 19,
+      "foodService": 0.9742730245574797,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 19,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": false,
+      "peakError": 4.547473508864641e-13,
+      "waterError": 5.320089258020744e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.1,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "heat",
+      "requested": 4.095299999999942,
+      "fulfilled": 3.482199999999953,
+      "backlog": 0.6131000000000003,
+      "overdue": 0,
+      "peakBacklog": 0.6131000000000003,
+      "peakAge": 109,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 39,
+      "foodService": 0.9476480949197739,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 1.9170099999999832,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.13064000000000003
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 1.5651899999999899,
+          "foodGaps": 39,
+          "deadlineMissed": 0,
+          "endBacklog": 0.6131000000000003
+        }
+      ],
+      "feasible": false,
+      "peakError": 4.547473508864641e-13,
+      "waterError": 3.874447429552674e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.1,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "normal",
+      "requested": 4.095299999999942,
+      "fulfilled": 4.095299999999942,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 3,
+      "foodService": 0.9958904109589038,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 3,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": false,
+      "peakError": 5.684341886080801e-13,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.1,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "drought",
+      "requested": 4.095299999999942,
+      "fulfilled": 4.095299999999942,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 34,
+      "foodService": 0.95514204526483,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 34,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": false,
+      "peakError": 4.547473508864641e-13,
+      "waterError": 4.001776687800884e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.1,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "cold",
+      "requested": 4.095299999999942,
+      "fulfilled": 4.095299999999942,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 42,
+      "foodService": 0.9424657534246558,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 42,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": false,
+      "peakError": 4.547473508864641e-13,
+      "waterError": 5.632273314404301e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.1,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "heat",
+      "requested": 4.095299999999942,
+      "fulfilled": 4.095299999999942,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999999,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": true,
+      "peakError": 4.547473508864641e-13,
+      "waterError": 4.015646482002921e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.1,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "normal",
+      "requested": 4.095299999999942,
+      "fulfilled": 3.7362599999999486,
+      "backlog": 0.35904000000000014,
+      "overdue": 0,
+      "peakBacklog": 0.8078400000000004,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 3,
+      "foodService": 0.9958904109589038,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 1.6886099999999875,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 3,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        }
+      ],
+      "feasible": false,
+      "peakError": 4.547473508864641e-13,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.1,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "drought",
+      "requested": 4.095299999999942,
+      "fulfilled": 3.7362599999999486,
+      "backlog": 0.35904000000000014,
+      "overdue": 0,
+      "peakBacklog": 0.8639400000000005,
+      "peakAge": 153,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 96,
+      "foodService": 0.8693722071643064,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 1.6886099999999875,
+          "foodGaps": 27,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 69,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        }
+      ],
+      "feasible": false,
+      "peakError": 4.547473508864641e-13,
+      "waterError": 3.3215883377124555e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.1,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "cold",
+      "requested": 4.095299999999942,
+      "fulfilled": 3.7362599999999486,
+      "backlog": 0.35904000000000014,
+      "overdue": 0,
+      "peakBacklog": 0.8078400000000004,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 19,
+      "foodService": 0.9742730245574797,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 1.6886099999999875,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 19,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        }
+      ],
+      "feasible": false,
+      "peakError": 4.547473508864641e-13,
+      "waterError": 5.320089258020744e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.1,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "heat",
+      "requested": 4.095299999999942,
+      "fulfilled": 3.7362599999999486,
+      "backlog": 0.35904000000000014,
+      "overdue": 0,
+      "peakBacklog": 0.8471100000000005,
+      "peakAge": 150,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 39,
+      "foodService": 0.9476480949197739,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 1.6886099999999875,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 39,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        }
+      ],
+      "feasible": false,
+      "peakError": 4.547473508864641e-13,
+      "waterError": 3.874447429552674e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.1,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "normal",
+      "requested": 4.095299999999942,
+      "fulfilled": 3.7362599999999486,
+      "backlog": 0.35904000000000014,
+      "overdue": 0,
+      "peakBacklog": 0.8078400000000004,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 3,
+      "foodService": 0.9958904109589038,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 1.6886099999999875,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 3,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        }
+      ],
+      "feasible": false,
+      "peakError": 4.547473508864641e-13,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.1,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "drought",
+      "requested": 4.095299999999942,
+      "fulfilled": 3.7362599999999486,
+      "backlog": 0.35904000000000014,
+      "overdue": 0,
+      "peakBacklog": 0.8078400000000004,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 34,
+      "foodService": 0.95514204526483,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 1.6886099999999875,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 34,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        }
+      ],
+      "feasible": false,
+      "peakError": 4.547473508864641e-13,
+      "waterError": 4.001776687800884e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.1,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "cold",
+      "requested": 4.095299999999942,
+      "fulfilled": 3.7362599999999486,
+      "backlog": 0.35904000000000014,
+      "overdue": 0,
+      "peakBacklog": 0.8078400000000004,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 42,
+      "foodService": 0.9424657534246558,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 1.6886099999999875,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 42,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        }
+      ],
+      "feasible": false,
+      "peakError": 4.547473508864641e-13,
+      "waterError": 5.632273314404301e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.1,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "heat",
+      "requested": 4.095299999999942,
+      "fulfilled": 3.7362599999999486,
+      "backlog": 0.35904000000000014,
+      "overdue": 0,
+      "peakBacklog": 0.8078400000000004,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 0.9999999999999999,
+      "years": [
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 1.6886099999999875,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        },
+        {
+          "requested": 2.047649999999981,
+          "fulfilled": 2.047649999999981,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.35904000000000014
+        }
+      ],
+      "feasible": false,
+      "peakError": 4.547473508864641e-13,
+      "waterError": 4.015646482002921e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "normal",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": true,
+      "peakError": 9.094947017729282e-13,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "drought",
+      "requested": 10.238250000000098,
+      "fulfilled": 7.924025000000066,
+      "backlog": 2.3142249999999995,
+      "overdue": 0,
+      "peakBacklog": 2.3142249999999995,
+      "peakAge": 165,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 74,
+      "foodService": 0.8996850047615521,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 4.083200000000018,
+          "foodGaps": 5,
+          "deadlineMissed": 0,
+          "endBacklog": 1.0359249999999984
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 3.8408250000000184,
+          "foodGaps": 69,
+          "deadlineMissed": 0,
+          "endBacklog": 2.3142249999999995
+        }
+      ],
+      "feasible": false,
+      "peakError": 7.958078640513122e-13,
+      "waterError": 3.3215883377124555e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "cold",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 47,
+      "foodService": 0.9356164383561603,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 47,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": false,
+      "peakError": 8.526512829121202e-13,
+      "waterError": 5.320089258020744e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "policy": "daily",
+      "timing": "reference",
+      "mode": "heat",
+      "requested": 10.238250000000098,
+      "fulfilled": 8.667450000000079,
+      "backlog": 1.5707999999999969,
+      "overdue": 0,
+      "peakBacklog": 1.5707999999999969,
+      "peakAge": 111,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 23,
+      "foodService": 0.9684931506849294,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 4.740450000000029,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.37867500000000015
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 3.9270000000000196,
+          "foodGaps": 23,
+          "deadlineMissed": 0,
+          "endBacklog": 1.5707999999999969
+        }
+      ],
+      "feasible": false,
+      "peakError": 9.094947017729282e-13,
+      "waterError": 3.874447429552674e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "normal",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": true,
+      "peakError": 9.094947017729282e-13,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "drought",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": true,
+      "peakError": 7.958078640513122e-13,
+      "waterError": 4.001776687800884e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "cold",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 19,
+      "foodService": 0.9739726027397243,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 19,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": false,
+      "peakError": 8.526512829121202e-13,
+      "waterError": 5.632273314404301e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "policy": "daily",
+      "timing": "shifted",
+      "mode": "heat",
+      "requested": 10.238250000000098,
+      "fulfilled": 10.238250000000098,
+      "backlog": 0,
+      "overdue": 0,
+      "peakBacklog": 0,
+      "peakAge": 0,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0
+        }
+      ],
+      "feasible": true,
+      "peakError": 7.958078640513122e-13,
+      "waterError": 4.015646482002921e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "normal",
+      "requested": 10.238250000000098,
+      "fulfilled": 9.340650000000087,
+      "backlog": 0.8975999999999991,
+      "overdue": 0,
+      "peakBacklog": 2.0195999999999956,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 4.221525000000023,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.8975999999999991
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.8975999999999991
+        }
+      ],
+      "feasible": false,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "drought",
+      "requested": 10.238250000000098,
+      "fulfilled": 9.340650000000078,
+      "backlog": 0.897599999999999,
+      "overdue": 0,
+      "peakBacklog": 2.3182249999999995,
+      "peakAge": 165,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 74,
+      "foodService": 0.8996850047615521,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 4.079200000000019,
+          "foodGaps": 5,
+          "deadlineMissed": 0,
+          "endBacklog": 1.0399249999999987
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.261450000000031,
+          "foodGaps": 69,
+          "deadlineMissed": 0,
+          "endBacklog": 0.897599999999999
+        }
+      ],
+      "feasible": false,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 3.3215883377124555e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "cold",
+      "requested": 10.238250000000098,
+      "fulfilled": 9.340650000000087,
+      "backlog": 0.8975999999999991,
+      "overdue": 0,
+      "peakBacklog": 2.0195999999999956,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 47,
+      "foodService": 0.9356164383561603,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 4.221525000000023,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.8975999999999991
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 47,
+          "deadlineMissed": 0,
+          "endBacklog": 0.8975999999999991
+        }
+      ],
+      "feasible": false,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 5.320089258020744e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "policy": "seasonal",
+      "timing": "reference",
+      "mode": "heat",
+      "requested": 10.238250000000098,
+      "fulfilled": 9.340650000000087,
+      "backlog": 0.8975999999999991,
+      "overdue": 0,
+      "peakBacklog": 2.1037499999999967,
+      "peakAge": 149,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 23,
+      "foodService": 0.9684931506849294,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 4.221525000000023,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.8975999999999991
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 23,
+          "deadlineMissed": 0,
+          "endBacklog": 0.8975999999999991
+        }
+      ],
+      "feasible": false,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 3.874447429552674e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "normal",
+      "requested": 10.238250000000098,
+      "fulfilled": 9.340650000000087,
+      "backlog": 0.8975999999999991,
+      "overdue": 0,
+      "peakBacklog": 2.0195999999999956,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 4.221525000000023,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.8975999999999991
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.8975999999999991
+        }
+      ],
+      "feasible": false,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 4.921275831293315e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "drought",
+      "requested": 10.238250000000098,
+      "fulfilled": 9.340650000000087,
+      "backlog": 0.8975999999999991,
+      "overdue": 0,
+      "peakBacklog": 2.0195999999999956,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 4.221525000000023,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.8975999999999991
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.8975999999999991
+        }
+      ],
+      "feasible": false,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 4.001776687800884e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "cold",
+      "requested": 10.238250000000098,
+      "fulfilled": 9.340650000000087,
+      "backlog": 0.8975999999999991,
+      "overdue": 0,
+      "peakBacklog": 2.0195999999999956,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 19,
+      "foodService": 0.9739726027397243,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 4.221525000000023,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.8975999999999991
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 19,
+          "deadlineMissed": 0,
+          "endBacklog": 0.8975999999999991
+        }
+      ],
+      "feasible": false,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 5.632273314404301e-9
+    },
+    {
+      "layout": "tuber",
+      "scale": 0.25,
+      "policy": "seasonal",
+      "timing": "shifted",
+      "mode": "heat",
+      "requested": 10.238250000000098,
+      "fulfilled": 9.340650000000087,
+      "backlog": 0.8975999999999991,
+      "overdue": 0,
+      "peakBacklog": 2.0195999999999956,
+      "peakAge": 143,
+      "missed": 0,
+      "missedRequests": 0,
+      "foodGaps": 0,
+      "foodService": 1,
+      "years": [
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 4.221525000000023,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.8975999999999991
+        },
+        {
+          "requested": 5.119125000000034,
+          "fulfilled": 5.119125000000034,
+          "foodGaps": 0,
+          "deadlineMissed": 0,
+          "endBacklog": 0.8975999999999991
+        }
+      ],
+      "feasible": false,
+      "peakError": 6.821210263296962e-13,
+      "waterError": 4.015646482002921e-9
+    }
+  ]
+}
