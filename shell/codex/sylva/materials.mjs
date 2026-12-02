@@ -6,7 +6,7 @@ export function createMaterialCirculation(plots,{foodDays=0,fiberDays=0,fiberAct
  if(h<=0)return;
  entered[k]+=h;
  if(!duration[k]){p.detritus+=h;returned[k]+=h;return;}
- const parts=k==='fiber'&&fiberActivation?fiberActivation(h,day):[{amount:h,activation:day}];
+ const parts=k==='fiber'&&fiberActivation?fiberActivation(h,day,p):[{amount:h,activation:day}];
  if(Math.abs(parts.reduce((a,v)=>a+v.amount,0)-h)>1e-10||parts.some(v=>v.amount<0||v.activation<day))throw Error('invalid activation plan');
  for(const v of parts){const key=v.activation+duration[k];if(!slots.has(key))slots.set(key,[]);slots.get(key).push([p.id,k,v.amount]);if(onTransfer&&v.amount>0)onTransfer({source:p.id,service:k,quantity:v.amount,harvestDay:day,activationDay:v.activation,kind:v.kind??k});}
  stock[k]+=h;
