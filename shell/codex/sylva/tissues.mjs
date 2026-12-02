@@ -1,3 +1,4 @@
+import {createNutrientExchange} from './nutrients.mjs';
 import {GUILDS} from './ecology.mjs';
 import {createHydrology} from './hydrology.mjs';
 const bound=(x,a,b)=>Math.min(b,Math.max(a,x));
@@ -8,7 +9,7 @@ export const TISSUES=Object.freeze([
  {service:null,allocation:0,cap:0,decay:0,rate:0},
  {service:null,allocation:0,cap:0,decay:0,rate:0}
 ]);
-export function createTissueEcology(sites,{hydrology={routing:true,facilitation:true},demand={food:.0005,fiber:.0003},understory=false,extraGuilds=[],harvestPolicy=null}={}){
+export function createTissueEcology(sites,{hydrology={routing:true,facilitation:true},demand={food:.0005,fiber:.0003},understory=false,extraGuilds=[],harvestPolicy=null,nutrientExchange=null}={}){
  const guilds=[...GUILDS,...extraGuilds],tissues=[...TISSUES,...extraGuilds.map(g=>({...g,rate:g.harvestRate}))];
  const inWindow=(d,a,b)=>a<=b?d>=a&&d<=b:d>=a||d<=b;
  let season=0;
@@ -16,18 +17,19 @@ export function createTissueEcology(sites,{hydrology={routing:true,facilitation:
  if(understory)for(const p of plots){p.understory=p.guild<3?.05:0;p.structure-=p.understory;p.biomass=p.structure+p.understory;}
  const protectedReserve=extraGuilds.some(g=>g.propaguleCap>0);
  if(protectedReserve)for(const p of plots){const g=guilds[p.guild];p.propagule=Math.min(p.structure,g.propaguleCap??0);p.structure-=p.propagule;}
- const water=createHydrology(plots,hydrology);
+ const exchange=nutrientExchange?createNutrientExchange(plots,nutrientExchange):null;
+ const water=createHydrology(plots,exchange?{...hydrology,onFlux:exchange.record}:hydrology);
  const initial=plots.length*1.5,services=['food','fiber'],ledger=Object.fromEntries(services.map(k=>[k,{demand:0,harvest:0,shortfall:0,gapDays:0,lastDemand:0,lastHarvest:0}]));
  let day=0,mode='normal',harvestViolation=0,foodShed=0;
  const climate=p=>{const a=2*Math.PI*(day-80)/365;return {temp:12+13*Math.sin(a)-p.elevation*2.2+(mode==='cold'?-8:mode==='heat'?8:0),rain:(.012+.006*Math.cos(a))*(mode==='drought'?.12:1),light:.62+.38*Math.sin(a)}};
  function step(){
-  day++;const climates=plots.map(climate);water.step(climates);
+  day++;const climates=plots.map(climate);water.step(climates);if(exchange)exchange.step();
   season=(day-1)%365;
   for(const p of plots){
    const g=guilds[p.guild],t=tissues[p.guild],c=climates[p.id];
    const suitability=Math.max(0,1-Math.abs(c.temp-g.opt)/g.span)*bound(c.light,0,1)*Math.min(1,p.water*2);
    const decay=Math.min(p.detritus,.012*p.detritus*Math.max(.1,bound((c.temp+8)/28,0,1))*p.water);
-   p.detritus-=decay;p.nutrient+=decay;
+   p.detritus-=decay;p.nutrient+=decay;if(exchange)exchange.mineralize(decay);
    let growth=Math.min(p.nutrient,Math.max(0,1-p.structure-p.tissue-(p.propagule??0))*g.rate*suitability);
    if(understory&&p.guild<3){
     const u=p.understory,space=Math.max(0,1-p.structure-p.tissue-u);
@@ -74,7 +76,7 @@ export function createTissueEcology(sites,{hydrology={routing:true,facilitation:
   const pools=plots.reduce((a,p)=>{for(const k of ['structure','tissue','nutrient','detritus'])a[k]+=p[k];return a},{structure:0,tissue:0,nutrient:0,detritus:0});
   if(protectedReserve)pools.propagule=plots.reduce((a,p)=>a+p.propagule,0);
   if(understory)pools.understory=plots.reduce((a,p)=>a+p.understory,0);
-  return {schema:'sylva-tissue/v1',day,mode,pools,services:JSON.parse(JSON.stringify(ledger)),harvestViolation,...(harvestPolicy?{foodShed}:{}),conservationError:Object.values(pools).reduce((a,b)=>a+b,0)-initial,hydrology:water.inspect(),guilds:guilds.map((g,i)=>({id:g.id,count:plots.filter(p=>p.guild===i).length,structure:plots.filter(p=>p.guild===i).reduce((a,p)=>a+p.structure,0),tissue:plots.filter(p=>p.guild===i).reduce((a,p)=>a+p.tissue,0)})),units:'dimensionless nutrient-equivalent proxies; food/fiber cannot substitute; harvested material immediately returned to detritus'};
+  return {schema:'sylva-tissue/v1',day,mode,pools,services:JSON.parse(JSON.stringify(ledger)),harvestViolation,...(harvestPolicy?{foodShed}:{}),...(exchange?{nutrientExchange:exchange.inspect()}:{}),conservationError:Object.values(pools).reduce((a,b)=>a+b,0)+(exchange?exchange.exported:0)-initial,hydrology:water.inspect(),guilds:guilds.map((g,i)=>({id:g.id,count:plots.filter(p=>p.guild===i).length,structure:plots.filter(p=>p.guild===i).reduce((a,p)=>a+p.structure,0),tissue:plots.filter(p=>p.guild===i).reduce((a,p)=>a+p.tissue,0)})),units:'dimensionless nutrient-equivalent proxies; food/fiber cannot substitute; harvested material immediately returned to detritus'};
  }
  return {plots,step,inspect,climate,setMode(m){if(!['normal','cold','heat','drought'].includes(m))throw Error('unknown climate');mode=m}};
 }
