@@ -1,1 +1,936 @@
-{}
+{
+  "schema": "sylva-transfer-trial/v1",
+  "days": 4380,
+  "balances": {
+    "food": 0.009349999999999983,
+    "fiber": 0.022439999999999998
+  },
+  "before": {
+    "schema": "sylva-transfer-replay/v1",
+    "causal": false,
+    "cohort": {
+      "start": 811,
+      "end": 821,
+      "limit": 24,
+      "capacity": 0.01
+    },
+    "witnessed": 0.03178999999999961,
+    "selected": 0.0003252173913043478,
+    "excluded": 0.03146478260869525,
+    "completed": 0.00027101449275362315,
+    "pending": 0.00004065217391304346,
+    "inReplay": 0.000013550724637681153,
+    "byService": {
+      "food": 0.00934999999999986,
+      "fiber": 0.022439999999999922
+    },
+    "position": {
+      "x": 0.6992476136023982,
+      "z": -1.2060296218213313
+    },
+    "current": {
+      "id": 20,
+      "service": "food",
+      "kind": "food",
+      "quantity": 0.000013550724637681153,
+      "phase": "carry",
+      "source": 65
+    },
+    "queued": 3,
+    "dispatched": 21,
+    "events": [
+      {
+        "source": 4,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 0,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": 1.1608150136404871,
+          "z": -7.465512703957629
+        }
+      },
+      {
+        "source": 5,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 1,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": 2.1755865593129347,
+          "z": -7.458443064610981
+        }
+      },
+      {
+        "source": 10,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 2,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": -1.1662037353320223,
+          "z": -6.299468916241435
+        }
+      },
+      {
+        "source": 12,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 3,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": 1.131212634826477,
+          "z": -6.181055662576384
+        }
+      },
+      {
+        "source": 16,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 4,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": -5.357279599632067,
+          "z": -5.201030152582393
+        }
+      },
+      {
+        "source": 17,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 5,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": -4.178870925606169,
+          "z": -5.141106386225976
+        }
+      },
+      {
+        "source": 22,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 6,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": 1.086577274532266,
+          "z": -5.369995299167356
+        }
+      },
+      {
+        "source": 23,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 7,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": 2.2199706208030343,
+          "z": -5.33976690356268
+        }
+      },
+      {
+        "source": 29,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 8,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": -5.369942419029687,
+          "z": -4.263939962440008
+        }
+      },
+      {
+        "source": 30,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 9,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": -4.2304588035314445,
+          "z": -4.314919137638807
+        }
+      },
+      {
+        "source": 35,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 10,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": 1.0351712252705731,
+          "z": -4.0813554458176
+        }
+      },
+      {
+        "source": 36,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 11,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": 2.2099825857498763,
+          "z": -4.1223696813205635
+        }
+      },
+      {
+        "source": 41,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 12,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": -7.231782448743811,
+          "z": -3.230032567398272
+        }
+      },
+      {
+        "source": 43,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 13,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": -5.360403124583615,
+          "z": -3.0723696813205637
+        }
+      },
+      {
+        "source": 47,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 14,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": -1.0521242310126497,
+          "z": -3.1999376203856573
+        }
+      },
+      {
+        "source": 49,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 15,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": 0.9865100776655972,
+          "z": -3.2649191376388065
+        }
+      },
+      {
+        "source": 53,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 16,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": 5.131127117316615,
+          "z": -3.030018802962277
+        }
+      },
+      {
+        "source": 55,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 17,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": 7.4408162994369516,
+          "z": -3.135698383746142
+        }
+      },
+      {
+        "source": 59,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 18,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": -4.308214601717857,
+          "z": -2.2199952991673566
+        }
+      },
+      {
+        "source": 61,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 19,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": -1.9809865375868263,
+          "z": -2.1174600040570337
+        }
+      },
+      {
+        "source": 65,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 20,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": 2.134548397999808,
+          "z": -2.051030152582393
+        }
+      },
+      {
+        "source": 67,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 21,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": 4.2335298597838715,
+          "z": -2.201828432974153
+        }
+      },
+      {
+        "source": 71,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 22,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": -7.257809440641161,
+          "z": -1.1018613533861734
+        }
+      },
+      {
+        "source": 73,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 23,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": -5.285564229445126,
+          "z": -0.9498931967392188
+        }
+      }
+    ],
+    "clock": 91.2499999999967
+  },
+  "after": {
+    "schema": "sylva-transfer-replay/v1",
+    "causal": false,
+    "cohort": {
+      "start": 811,
+      "end": 821,
+      "limit": 24,
+      "capacity": 0.01
+    },
+    "witnessed": 0.03178999999999961,
+    "selected": 0.0003252173913043478,
+    "excluded": 0.03146478260869525,
+    "completed": 0.0003252173913043478,
+    "pending": 0,
+    "inReplay": 0,
+    "byService": {
+      "food": 0.00934999999999986,
+      "fiber": 0.022439999999999922
+    },
+    "position": {
+      "x": -0.5,
+      "z": -0.5
+    },
+    "current": null,
+    "queued": 0,
+    "dispatched": 24,
+    "events": [
+      {
+        "source": 4,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 0,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": 1.1608150136404871,
+          "z": -7.465512703957629
+        }
+      },
+      {
+        "source": 5,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 1,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": 2.1755865593129347,
+          "z": -7.458443064610981
+        }
+      },
+      {
+        "source": 10,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 2,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": -1.1662037353320223,
+          "z": -6.299468916241435
+        }
+      },
+      {
+        "source": 12,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 3,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": 1.131212634826477,
+          "z": -6.181055662576384
+        }
+      },
+      {
+        "source": 16,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 4,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": -5.357279599632067,
+          "z": -5.201030152582393
+        }
+      },
+      {
+        "source": 17,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 5,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": -4.178870925606169,
+          "z": -5.141106386225976
+        }
+      },
+      {
+        "source": 22,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 6,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": 1.086577274532266,
+          "z": -5.369995299167356
+        }
+      },
+      {
+        "source": 23,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 7,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": 2.2199706208030343,
+          "z": -5.33976690356268
+        }
+      },
+      {
+        "source": 29,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 8,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": -5.369942419029687,
+          "z": -4.263939962440008
+        }
+      },
+      {
+        "source": 30,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 9,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": -4.2304588035314445,
+          "z": -4.314919137638807
+        }
+      },
+      {
+        "source": 35,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 10,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": 1.0351712252705731,
+          "z": -4.0813554458176
+        }
+      },
+      {
+        "source": 36,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 11,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": 2.2099825857498763,
+          "z": -4.1223696813205635
+        }
+      },
+      {
+        "source": 41,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 12,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": -7.231782448743811,
+          "z": -3.230032567398272
+        }
+      },
+      {
+        "source": 43,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 13,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": -5.360403124583615,
+          "z": -3.0723696813205637
+        }
+      },
+      {
+        "source": 47,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 14,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": -1.0521242310126497,
+          "z": -3.1999376203856573
+        }
+      },
+      {
+        "source": 49,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 15,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": 0.9865100776655972,
+          "z": -3.2649191376388065
+        }
+      },
+      {
+        "source": 53,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 16,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": 5.131127117316615,
+          "z": -3.030018802962277
+        }
+      },
+      {
+        "source": 55,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 17,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": 7.4408162994369516,
+          "z": -3.135698383746142
+        }
+      },
+      {
+        "source": 59,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 18,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": -4.308214601717857,
+          "z": -2.2199952991673566
+        }
+      },
+      {
+        "source": 61,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 19,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": -1.9809865375868263,
+          "z": -2.1174600040570337
+        }
+      },
+      {
+        "source": 65,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 20,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": 2.134548397999808,
+          "z": -2.051030152582393
+        }
+      },
+      {
+        "source": 67,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 21,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": 4.2335298597838715,
+          "z": -2.201828432974153
+        }
+      },
+      {
+        "source": 71,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 22,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": -7.257809440641161,
+          "z": -1.1018613533861734
+        }
+      },
+      {
+        "source": 73,
+        "service": "food",
+        "quantity": 0.000013550724637681153,
+        "harvestDay": 811,
+        "activationDay": 811,
+        "kind": "food",
+        "id": 23,
+        "destination": {
+          "x": -0.5,
+          "z": -0.5
+        },
+        "sourcePosition": {
+          "x": -5.285564229445126,
+          "z": -0.9498931967392188
+        }
+      }
+    ],
+    "clock": 1091.2499999999968
+  },
+  "peakError": 1.8758328224066645e-12,
+  "settlement": {
+    "day": 4380,
+    "layout": "tuber",
+    "population": 1,
+    "pattern": "reference",
+    "lead": 90,
+    "foodGaps": 0,
+    "structureGapDays": 0,
+    "structureDeficit": 0,
+    "active": 0.20476500000000003,
+    "staged": 0,
+    "maint": 0.20476499999999984,
+    "peakStaged": 0.06732000000000003,
+    "target": 0.204765,
+    "commissioned": 0.20476500000000003,
+    "firstCommissioned": 902,
+    "backlog": 0.022440000000000182,
+    "matured": 2.022054375000007,
+    "missed": 0.0037166250000002263,
+    "totals": {
+      "construction": {
+        "requested": 0.204765,
+        "fulfilled": 0.20476500000000003,
+        "matured": 0.204765,
+        "missed": 0
+      },
+      "maintenance": {
+        "requested": 1.0238250000000002,
+        "fulfilled": 1.0238250000000062,
+        "matured": 0.9982293750000003,
+        "missed": 0.0037166250000002263
+      },
+      "replacement": {
+        "requested": 0.8415000000000069,
+        "fulfilled": 0.8190600000000067,
+        "matured": 0.8190600000000067,
+        "missed": 0
+      }
+    },
+    "minN": 0.17702864699244317,
+    "peakError": 1.8758328224066645e-12,
+    "waterError": 2.8235945137566887e-8,
+    "feasible": false
+  }
+}
