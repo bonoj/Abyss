@@ -1,1 +1,3608 @@
-{}
+{
+  "schema": "sylva-settlement-trial/v1",
+  "sites": 187,
+  "days": 4380,
+  "establishmentDays": 730,
+  "results": [
+    {
+      "schema": "sylva-settlement/v1",
+      "day": 4380,
+      "layout": "current",
+      "population": 1,
+      "scale": 0.01,
+      "pattern": "reference",
+      "events": [
+        {
+          "start": 810,
+          "mode": "drought"
+        },
+        {
+          "start": 1540,
+          "mode": "cold"
+        },
+        {
+          "start": 2270,
+          "mode": "heat"
+        },
+        {
+          "start": 3000,
+          "mode": "drought"
+        },
+        {
+          "start": 3730,
+          "mode": "heat"
+        }
+      ],
+      "foodGaps": 0,
+      "longestFoodGap": 0,
+      "foodService": 1,
+      "totals": {
+        "construction": {
+          "requested": 0.204765,
+          "fulfilled": 0.20476500000000003,
+          "missed": 0,
+          "matured": 0.204765,
+          "onTime": 0.204765
+        },
+        "maintenance": {
+          "requested": 1.0238250000000002,
+          "fulfilled": 1.0238250000000066,
+          "missed": 0.08050350000000026,
+          "matured": 1.0238250000000002,
+          "onTime": 0.9433214999999999
+        },
+        "replacement": {
+          "requested": 0.8190600000000064,
+          "fulfilled": 0.8190600000000063,
+          "missed": 4.336808689942018e-19,
+          "matured": 0.8190600000000064,
+          "onTime": 0.8190600000000064
+        }
+      },
+      "matured": 2.0476500000000066,
+      "missed": 0.08050350000000026,
+      "pending": 0,
+      "overdue": 0,
+      "backlog": 0,
+      "peakBacklog": 0.3071475,
+      "peakAge": 215,
+      "activeStructure": 0.20476500000000006,
+      "commissioned": 0.20476500000000003,
+      "retired": 0.8190600000000064,
+      "maintenanceStock": 0.20476499999999986,
+      "constructionTarget": 0.204765,
+      "peakStock": 0.4340270000000238,
+      "minN": 0.17718121879547286,
+      "peakError": 5.115907697472721e-13,
+      "waterError": 2.8235945137566887e-8,
+      "years": [
+        {
+          "year": 1,
+          "foodGaps": 0,
+          "foodHarvest": 0.341275000000001,
+          "foodDemand": 0.341275000000001,
+          "backlog": 0,
+          "matured": 0.3071475,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000003,
+          "materialStock": {
+            "food": 0.006544999999999913,
+            "fiber": 0.307147500000017
+          },
+          "soilN": 117.11153900373583
+        },
+        {
+          "year": 2,
+          "foodGaps": 0,
+          "foodHarvest": 0.682550000000008,
+          "foodDemand": 0.682550000000008,
+          "backlog": 0,
+          "matured": 0.40953,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000003,
+          "materialStock": {
+            "food": 0.0065449999999998825,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 123.62508993054776
+        },
+        {
+          "year": 3,
+          "foodGaps": 0,
+          "foodHarvest": 1.0238250000000122,
+          "foodDemand": 1.0238250000000122,
+          "backlog": 0,
+          "matured": 0.7166775000000001,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.006545000000000029,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 111.08794736282346
+        },
+        {
+          "year": 4,
+          "foodGaps": 0,
+          "foodHarvest": 1.3650999999999787,
+          "foodDemand": 1.3650999999999787,
+          "backlog": 0,
+          "matured": 0.8190600000000001,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.0065449999999999675,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 121.9139496546368
+        },
+        {
+          "year": 5,
+          "foodGaps": 0,
+          "foodHarvest": 1.7063749999999451,
+          "foodDemand": 1.7063749999999451,
+          "backlog": 0,
+          "matured": 1.0546800000000007,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.00654500000000007,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 146.92961292921692
+        },
+        {
+          "year": 6,
+          "foodGaps": 0,
+          "foodHarvest": 2.0476499999999227,
+          "foodDemand": 2.0476499999999227,
+          "backlog": 0,
+          "matured": 1.2285900000000018,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.00654499999999995,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 124.83795088083987
+        },
+        {
+          "year": 7,
+          "foodGaps": 0,
+          "foodHarvest": 2.38892499999997,
+          "foodDemand": 2.38892499999997,
+          "backlog": 0,
+          "matured": 1.4642100000000031,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.006544999999999914,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 117.36988784792652
+        },
+        {
+          "year": 8,
+          "foodGaps": 0,
+          "foodHarvest": 2.7302000000000177,
+          "foodDemand": 2.7302000000000177,
+          "backlog": 0,
+          "matured": 1.6381200000000042,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.006544999999999962,
+            "fiber": 0.4095300000000225
+          },
+          "soilN": 123.63481303433986
+        },
+        {
+          "year": 9,
+          "foodGaps": 0,
+          "foodHarvest": 3.0714750000000652,
+          "foodDemand": 3.0714750000000652,
+          "backlog": 0,
+          "matured": 1.8737400000000057,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.006545000000000071,
+            "fiber": 0.4095300000000225
+          },
+          "soilN": 147.26667977469626
+        },
+        {
+          "year": 10,
+          "foodGaps": 0,
+          "foodHarvest": 3.4127500000001127,
+          "foodDemand": 3.4127500000001127,
+          "backlog": 0,
+          "matured": 2.0476500000000066,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.006544999999999912,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 124.85081210571204
+        }
+      ],
+      "feasible": false
+    },
+    {
+      "schema": "sylva-settlement/v1",
+      "day": 4380,
+      "layout": "current",
+      "population": 1,
+      "scale": 0.01,
+      "pattern": "shifted",
+      "events": [
+        {
+          "start": 900,
+          "mode": "heat"
+        },
+        {
+          "start": 1630,
+          "mode": "drought"
+        },
+        {
+          "start": 2360,
+          "mode": "cold"
+        },
+        {
+          "start": 3090,
+          "mode": "heat"
+        },
+        {
+          "start": 3820,
+          "mode": "drought"
+        }
+      ],
+      "foodGaps": 0,
+      "longestFoodGap": 0,
+      "foodService": 1,
+      "totals": {
+        "construction": {
+          "requested": 0.204765,
+          "fulfilled": 0.20476500000000003,
+          "missed": 0,
+          "matured": 0.204765,
+          "onTime": 0.204765
+        },
+        "maintenance": {
+          "requested": 1.0238250000000002,
+          "fulfilled": 1.0238250000000066,
+          "missed": 0.08050350000000026,
+          "matured": 1.0238250000000002,
+          "onTime": 0.9433214999999999
+        },
+        "replacement": {
+          "requested": 0.8190600000000064,
+          "fulfilled": 0.8190600000000063,
+          "missed": 4.336808689942018e-19,
+          "matured": 0.8190600000000064,
+          "onTime": 0.8190600000000064
+        }
+      },
+      "matured": 2.0476500000000066,
+      "missed": 0.08050350000000026,
+      "pending": 0,
+      "overdue": 0,
+      "backlog": 0,
+      "peakBacklog": 0.3071475,
+      "peakAge": 215,
+      "activeStructure": 0.20476500000000006,
+      "commissioned": 0.20476500000000003,
+      "retired": 0.8190600000000064,
+      "maintenanceStock": 0.20476499999999986,
+      "constructionTarget": 0.204765,
+      "peakStock": 0.41607500000002245,
+      "minN": 0.2935309036666294,
+      "peakError": 4.547473508864641e-13,
+      "waterError": 2.8408749130903743e-8,
+      "years": [
+        {
+          "year": 1,
+          "foodGaps": 0,
+          "foodHarvest": 0.341275000000001,
+          "foodDemand": 0.341275000000001,
+          "backlog": 0,
+          "matured": 0.3071475,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000003,
+          "materialStock": {
+            "food": 0.006545000000000008,
+            "fiber": 0.307147500000017
+          },
+          "soilN": 133.2620297104552
+        },
+        {
+          "year": 2,
+          "foodGaps": 0,
+          "foodHarvest": 0.682550000000008,
+          "foodDemand": 0.682550000000008,
+          "backlog": 0,
+          "matured": 0.40953,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000003,
+          "materialStock": {
+            "food": 0.006544999999999989,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 122.6877243634522
+        },
+        {
+          "year": 3,
+          "foodGaps": 0,
+          "foodHarvest": 1.0238250000000122,
+          "foodDemand": 1.0238250000000122,
+          "backlog": 0,
+          "matured": 0.7166775000000001,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.006545000000000071,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 115.95637490762788
+        },
+        {
+          "year": 4,
+          "foodGaps": 0,
+          "foodHarvest": 1.3650999999999787,
+          "foodDemand": 1.3650999999999787,
+          "backlog": 0,
+          "matured": 0.8190600000000001,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.006544999999999922,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 121.29721678766533
+        },
+        {
+          "year": 5,
+          "foodGaps": 0,
+          "foodHarvest": 1.7063749999999451,
+          "foodDemand": 1.7063749999999451,
+          "backlog": 0,
+          "matured": 1.0546800000000007,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.006545000000000072,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 113.8560101095658
+        },
+        {
+          "year": 6,
+          "foodGaps": 0,
+          "foodHarvest": 2.0476499999999227,
+          "foodDemand": 2.0476499999999227,
+          "backlog": 0,
+          "matured": 1.2285900000000018,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.00654499999999994,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 121.75537335794448
+        },
+        {
+          "year": 7,
+          "foodGaps": 0,
+          "foodHarvest": 2.38892499999997,
+          "foodDemand": 2.38892499999997,
+          "backlog": 0,
+          "matured": 1.4642100000000031,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.00654499999999999,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 132.96485358127973
+        },
+        {
+          "year": 8,
+          "foodGaps": 0,
+          "foodHarvest": 2.7302000000000177,
+          "foodDemand": 2.7302000000000177,
+          "backlog": 0,
+          "matured": 1.6381200000000042,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.006544999999999951,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 122.65457142711759
+        },
+        {
+          "year": 9,
+          "foodGaps": 0,
+          "foodHarvest": 3.0714750000000652,
+          "foodDemand": 3.0714750000000652,
+          "backlog": 0,
+          "matured": 1.8737400000000057,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.006545000000000069,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 115.95058663751661
+        },
+        {
+          "year": 10,
+          "foodGaps": 0,
+          "foodHarvest": 3.4127500000001127,
+          "foodDemand": 3.4127500000001127,
+          "backlog": 0,
+          "matured": 2.0476500000000066,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.006544999999999906,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 121.29649834425447
+        }
+      ],
+      "feasible": false
+    },
+    {
+      "schema": "sylva-settlement/v1",
+      "day": 4380,
+      "layout": "current",
+      "population": 5,
+      "scale": 0.05,
+      "pattern": "reference",
+      "events": [
+        {
+          "start": 810,
+          "mode": "drought"
+        },
+        {
+          "start": 1540,
+          "mode": "cold"
+        },
+        {
+          "start": 2270,
+          "mode": "heat"
+        },
+        {
+          "start": 3000,
+          "mode": "drought"
+        },
+        {
+          "start": 3730,
+          "mode": "heat"
+        }
+      ],
+      "foodGaps": 221,
+      "longestFoodGap": 95,
+      "foodService": 0.93982415670903,
+      "totals": {
+        "construction": {
+          "requested": 1.023825,
+          "fulfilled": 1.023825,
+          "missed": 0,
+          "matured": 1.023825,
+          "onTime": 1.023825
+        },
+        "maintenance": {
+          "requested": 5.119125000000001,
+          "fulfilled": 5.119124999999941,
+          "missed": 0.4025174999999993,
+          "matured": 5.119125000000001,
+          "onTime": 4.716607500000001
+        },
+        "replacement": {
+          "requested": 4.09529999999996,
+          "fulfilled": 4.09529999999996,
+          "missed": 0,
+          "matured": 4.09529999999996,
+          "onTime": 4.09529999999996
+        }
+      },
+      "matured": 10.238249999999962,
+      "missed": 0.4025174999999993,
+      "pending": 0,
+      "overdue": 0,
+      "backlog": 2.220446049250313e-16,
+      "peakBacklog": 1.5357375,
+      "peakAge": 215,
+      "activeStructure": 1.0238250000000002,
+      "commissioned": 1.023825,
+      "retired": 4.09529999999996,
+      "maintenanceStock": 1.0238250000000002,
+      "constructionTarget": 1.023825,
+      "peakStock": 2.1925749999995046,
+      "minN": 0.17614386906388538,
+      "peakError": 1.3073986337985843e-12,
+      "waterError": 2.8235945137566887e-8,
+      "years": [
+        {
+          "year": 1,
+          "foodGaps": 22,
+          "foodHarvest": 1.6060642306521649,
+          "foodDemand": 1.7063749999999955,
+          "backlog": 0,
+          "matured": 1.5357375,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.023825,
+          "materialStock": {
+            "food": 3.8250664842563034e-16,
+            "fiber": 1.5357374999997868
+          },
+          "soilN": 116.87973952407899
+        },
+        {
+          "year": 2,
+          "foodGaps": 102,
+          "foodHarvest": 2.938439230652205,
+          "foodDemand": 3.4127500000000572,
+          "backlog": 0,
+          "matured": 2.04765,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.023825,
+          "materialStock": {
+            "food": 0.03272500000000075,
+            "fiber": 2.047649999999559
+          },
+          "soilN": 122.29010712621694
+        },
+        {
+          "year": 3,
+          "foodGaps": 102,
+          "foodHarvest": 4.644814230652219,
+          "foodDemand": 5.119125000000026,
+          "backlog": 2.5673907444456745e-16,
+          "matured": 3.5833875,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.03272500000000052,
+            "fiber": 2.047649999999559
+          },
+          "soilN": 109.63974707604845
+        },
+        {
+          "year": 4,
+          "foodGaps": 111,
+          "foodHarvest": 6.309291170940307,
+          "foodDemand": 6.8254999999999395,
+          "backlog": 2.220446049250313e-16,
+          "matured": 4.0953,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.03272500000000106,
+            "fiber": 2.04764999999955
+          },
+          "soilN": 120.40755089706859
+        },
+        {
+          "year": 5,
+          "foodGaps": 111,
+          "foodHarvest": 8.015666170940223,
+          "foodDemand": 8.531874999999953,
+          "backlog": 2.220446049250313e-16,
+          "matured": 5.2734000000000005,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.032725000000000996,
+            "fiber": 2.04764999999955
+          },
+          "soilN": 145.7601956201382
+        },
+        {
+          "year": 6,
+          "foodGaps": 111,
+          "foodHarvest": 9.72204117094046,
+          "foodDemand": 10.23825000000019,
+          "backlog": 2.220446049250313e-16,
+          "matured": 6.142949999999999,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.03272500000000185,
+            "fiber": 2.0476499999995625
+          },
+          "soilN": 123.3734550218826
+        },
+        {
+          "year": 7,
+          "foodGaps": 137,
+          "foodHarvest": 11.309186970218706,
+          "foodDemand": 11.944625000000428,
+          "backlog": 2.220446049250313e-16,
+          "matured": 7.321049999999987,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 1.946244543565151e-15,
+            "fiber": 2.0476499999995625
+          },
+          "soilN": 115.83783357636588
+        },
+        {
+          "year": 8,
+          "foodGaps": 217,
+          "foodHarvest": 12.641561970218891,
+          "foodDemand": 13.651000000000666,
+          "backlog": 2.220446049250313e-16,
+          "matured": 8.190599999999979,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.03272500000000241,
+            "fiber": 2.047649999999593
+          },
+          "soilN": 122.15971877202597
+        },
+        {
+          "year": 9,
+          "foodGaps": 221,
+          "foodHarvest": 14.330549454044178,
+          "foodDemand": 15.357375000000903,
+          "backlog": 2.220446049250313e-16,
+          "matured": 9.368699999999968,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.032725000000003314,
+            "fiber": 2.047649999999593
+          },
+          "soilN": 146.10851074036395
+        },
+        {
+          "year": 10,
+          "foodGaps": 221,
+          "foodHarvest": 16.036924454044403,
+          "foodDemand": 17.063750000000738,
+          "backlog": 2.220446049250313e-16,
+          "matured": 10.238249999999962,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.03272500000000367,
+            "fiber": 2.0476499999995834
+          },
+          "soilN": 123.3839399382833
+        }
+      ],
+      "feasible": false
+    },
+    {
+      "schema": "sylva-settlement/v1",
+      "day": 4380,
+      "layout": "current",
+      "population": 5,
+      "scale": 0.05,
+      "pattern": "shifted",
+      "events": [
+        {
+          "start": 900,
+          "mode": "heat"
+        },
+        {
+          "start": 1630,
+          "mode": "drought"
+        },
+        {
+          "start": 2360,
+          "mode": "cold"
+        },
+        {
+          "start": 3090,
+          "mode": "heat"
+        },
+        {
+          "start": 3820,
+          "mode": "drought"
+        }
+      ],
+      "foodGaps": 27,
+      "longestFoodGap": 15,
+      "foodService": 0.9928233987072732,
+      "totals": {
+        "construction": {
+          "requested": 1.023825,
+          "fulfilled": 1.023825,
+          "missed": 0,
+          "matured": 1.023825,
+          "onTime": 1.023825
+        },
+        "maintenance": {
+          "requested": 5.119125000000001,
+          "fulfilled": 5.119124999999941,
+          "missed": 0.4025174999999993,
+          "matured": 5.119125000000001,
+          "onTime": 4.716607500000001
+        },
+        "replacement": {
+          "requested": 4.09529999999996,
+          "fulfilled": 4.09529999999996,
+          "missed": 0,
+          "matured": 4.09529999999996,
+          "onTime": 4.09529999999996
+        }
+      },
+      "matured": 10.238249999999962,
+      "missed": 0.4025174999999993,
+      "pending": 0,
+      "overdue": 0,
+      "backlog": 2.220446049250313e-16,
+      "peakBacklog": 1.5357375,
+      "peakAge": 215,
+      "activeStructure": 1.0238250000000002,
+      "commissioned": 1.023825,
+      "retired": 4.09529999999996,
+      "maintenanceStock": 1.0238250000000002,
+      "constructionTarget": 1.023825,
+      "peakStock": 2.080374999999547,
+      "minN": 0.2929726537124128,
+      "peakError": 1.4210854715202004e-12,
+      "waterError": 2.8408749130903743e-8,
+      "years": [
+        {
+          "year": 1,
+          "foodGaps": 0,
+          "foodHarvest": 1.7063749999999955,
+          "foodDemand": 1.7063749999999955,
+          "backlog": 0,
+          "matured": 1.5357375,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.023825,
+          "materialStock": {
+            "food": 0.032725000000000164,
+            "fiber": 1.5357374999997868
+          },
+          "soilN": 132.64377398086225
+        },
+        {
+          "year": 2,
+          "foodGaps": 0,
+          "foodHarvest": 3.4127500000000572,
+          "foodDemand": 3.4127500000000572,
+          "backlog": 0,
+          "matured": 2.04765,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.023825,
+          "materialStock": {
+            "food": 0.032725000000000094,
+            "fiber": 2.0476499999995466
+          },
+          "soilN": 121.2742053099635
+        },
+        {
+          "year": 3,
+          "foodGaps": 0,
+          "foodHarvest": 5.119125000000026,
+          "foodDemand": 5.119125000000026,
+          "backlog": 2.5673907444456745e-16,
+          "matured": 3.5833875,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.032724999999999074,
+            "fiber": 2.0476499999995466
+          },
+          "soilN": 114.41984275219686
+        },
+        {
+          "year": 4,
+          "foodGaps": 3,
+          "foodHarvest": 6.813194914625589,
+          "foodDemand": 6.8254999999999395,
+          "backlog": 2.220446049250313e-16,
+          "matured": 4.0953,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.03272499999999944,
+            "fiber": 2.0476499999995466
+          },
+          "soilN": 119.78419712606512
+        },
+        {
+          "year": 5,
+          "foodGaps": 3,
+          "foodHarvest": 8.5195699146256,
+          "foodDemand": 8.531874999999953,
+          "backlog": 2.220446049250313e-16,
+          "matured": 5.2734000000000005,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.032724999999999005,
+            "fiber": 2.0476499999995466
+          },
+          "soilN": 112.40014791416276
+        },
+        {
+          "year": 6,
+          "foodGaps": 24,
+          "foodHarvest": 10.128159889056732,
+          "foodDemand": 10.23825000000019,
+          "backlog": 2.220446049250313e-16,
+          "matured": 6.142949999999999,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.03272499999999994,
+            "fiber": 2.0476499999995466
+          },
+          "soilN": 120.24816413501355
+        },
+        {
+          "year": 7,
+          "foodGaps": 24,
+          "foodHarvest": 11.83453488905697,
+          "foodDemand": 11.944625000000428,
+          "backlog": 2.220446049250313e-16,
+          "matured": 7.321049999999987,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.032724999999999976,
+            "fiber": 2.0476499999995466
+          },
+          "soilN": 131.64888113463317
+        },
+        {
+          "year": 8,
+          "foodGaps": 24,
+          "foodHarvest": 13.540909889057207,
+          "foodDemand": 13.651000000000666,
+          "backlog": 2.220446049250313e-16,
+          "matured": 8.190599999999979,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.032724999999999727,
+            "fiber": 2.0476499999995466
+          },
+          "soilN": 121.15613094146528
+        },
+        {
+          "year": 9,
+          "foodGaps": 24,
+          "foodHarvest": 15.247284889057445,
+          "foodDemand": 15.357375000000903,
+          "backlog": 2.220446049250313e-16,
+          "matured": 9.368699999999968,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.032724999999999636,
+            "fiber": 2.0476499999995466
+          },
+          "soilN": 114.39917142885339
+        },
+        {
+          "year": 10,
+          "foodGaps": 27,
+          "foodHarvest": 16.941290269691965,
+          "foodDemand": 17.063750000000738,
+          "backlog": 2.220446049250313e-16,
+          "matured": 10.238249999999962,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.032724999999999754,
+            "fiber": 2.0476499999995466
+          },
+          "soilN": 119.78134767626736
+        }
+      ],
+      "feasible": false
+    },
+    {
+      "schema": "sylva-settlement/v1",
+      "day": 4380,
+      "layout": "current",
+      "population": 10,
+      "scale": 0.1,
+      "pattern": "reference",
+      "events": [
+        {
+          "start": 810,
+          "mode": "drought"
+        },
+        {
+          "start": 1540,
+          "mode": "cold"
+        },
+        {
+          "start": 2270,
+          "mode": "heat"
+        },
+        {
+          "start": 3000,
+          "mode": "drought"
+        },
+        {
+          "start": 3730,
+          "mode": "heat"
+        }
+      ],
+      "foodGaps": 549,
+      "longestFoodGap": 154,
+      "foodService": 0.855181233034987,
+      "totals": {
+        "construction": {
+          "requested": 2.04765,
+          "fulfilled": 2.04765,
+          "missed": 0,
+          "matured": 2.04765,
+          "onTime": 2.04765
+        },
+        "maintenance": {
+          "requested": 10.238250000000003,
+          "fulfilled": 10.238249999999882,
+          "missed": 0.8050349999999986,
+          "matured": 10.238250000000003,
+          "onTime": 9.433215000000002
+        },
+        "replacement": {
+          "requested": 8.19059999999992,
+          "fulfilled": 8.19059999999992,
+          "missed": 0,
+          "matured": 8.19059999999992,
+          "onTime": 8.19059999999992
+        }
+      },
+      "matured": 20.476499999999923,
+      "missed": 0.8050349999999986,
+      "pending": 0,
+      "overdue": 0,
+      "backlog": 4.440892098500626e-16,
+      "peakBacklog": 3.071475,
+      "peakAge": 215,
+      "activeStructure": 2.0476500000000004,
+      "commissioned": 2.04765,
+      "retired": 8.19059999999992,
+      "maintenanceStock": 2.0476500000000004,
+      "constructionTarget": 2.04765,
+      "peakStock": 4.422029999998954,
+      "minN": 0.17389126186263998,
+      "peakError": 2.0463630789890885e-12,
+      "waterError": 2.8235945137566887e-8,
+      "years": [
+        {
+          "year": 1,
+          "foodGaps": 97,
+          "foodHarvest": 2.519226827844089,
+          "foodDemand": 3.412749999999991,
+          "backlog": 0,
+          "matured": 3.071475,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.04765,
+          "materialStock": {
+            "food": 9.72556484266996e-16,
+            "fiber": 3.0714749999995736
+          },
+          "soilN": 116.59350193662992
+        },
+        {
+          "year": 2,
+          "foodGaps": 179,
+          "foodHarvest": 5.171276827844136,
+          "foodDemand": 6.8255000000001145,
+          "backlog": 0,
+          "matured": 4.0953,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.04765,
+          "materialStock": {
+            "food": 0.06545000000000133,
+            "fiber": 4.095299999999085
+          },
+          "soilN": 120.62714085947157
+        },
+        {
+          "year": 3,
+          "foodGaps": 179,
+          "foodHarvest": 8.584026827844232,
+          "foodDemand": 10.238250000000052,
+          "backlog": 5.134781488891349e-16,
+          "matured": 7.166775,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.06545000000000084,
+            "fiber": 4.095299999999085
+          },
+          "soilN": 107.79422512599093
+        },
+        {
+          "year": 4,
+          "foodGaps": 201,
+          "foodHarvest": 11.803278470099986,
+          "foodDemand": 13.650999999999879,
+          "backlog": 4.440892098500626e-16,
+          "matured": 8.1906,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.06545000000000208,
+            "fiber": 4.095299999999088
+          },
+          "soilN": 118.523542853046
+        },
+        {
+          "year": 5,
+          "foodGaps": 253,
+          "foodHarvest": 14.730266087131035,
+          "foodDemand": 17.063749999999906,
+          "backlog": 4.440892098500626e-16,
+          "matured": 10.546800000000001,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.06545000000000119,
+            "fiber": 4.095299999999088
+          },
+          "soilN": 144.2824722087977
+        },
+        {
+          "year": 6,
+          "foodGaps": 278,
+          "foodHarvest": 17.952083198077798,
+          "foodDemand": 20.47650000000038,
+          "backlog": 4.440892098500626e-16,
+          "matured": 12.285899999999998,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.0654500000000018,
+            "fiber": 4.095299999999113
+          },
+          "soilN": 121.5698825564608
+        },
+        {
+          "year": 7,
+          "foodGaps": 384,
+          "foodHarvest": 20.41952536766736,
+          "foodDemand": 23.889250000000857,
+          "backlog": 4.440892098500626e-16,
+          "matured": 14.642099999999974,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 2.5934389455851277e-15,
+            "fiber": 4.095299999999113
+          },
+          "soilN": 113.96521173004602
+        },
+        {
+          "year": 8,
+          "foodGaps": 466,
+          "foodHarvest": 23.07157536766773,
+          "foodDemand": 27.302000000001332,
+          "backlog": 4.440892098500626e-16,
+          "matured": 16.381199999999957,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.06545000000000341,
+            "fiber": 4.095299999999151
+          },
+          "soilN": 120.3367194797517
+        },
+        {
+          "year": 9,
+          "foodGaps": 522,
+          "foodHarvest": 25.96759736776663,
+          "foodDemand": 30.714750000001807,
+          "backlog": 4.440892098500626e-16,
+          "matured": 18.737399999999937,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.06545000000000284,
+            "fiber": 4.095299999999151
+          },
+          "soilN": 144.6519543562804
+        },
+        {
+          "year": 10,
+          "foodGaps": 549,
+          "foodHarvest": 29.18519753040278,
+          "foodDemand": 34.127500000001476,
+          "backlog": 4.440892098500626e-16,
+          "matured": 20.476499999999923,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.06545000000000366,
+            "fiber": 4.0952999999991295
+          },
+          "soilN": 121.57289807743496
+        }
+      ],
+      "feasible": false
+    },
+    {
+      "schema": "sylva-settlement/v1",
+      "day": 4380,
+      "layout": "current",
+      "population": 10,
+      "scale": 0.1,
+      "pattern": "shifted",
+      "events": [
+        {
+          "start": 900,
+          "mode": "heat"
+        },
+        {
+          "start": 1630,
+          "mode": "drought"
+        },
+        {
+          "start": 2360,
+          "mode": "cold"
+        },
+        {
+          "start": 3090,
+          "mode": "heat"
+        },
+        {
+          "start": 3820,
+          "mode": "drought"
+        }
+      ],
+      "foodGaps": 256,
+      "longestFoodGap": 44,
+      "foodService": 0.935515717283223,
+      "totals": {
+        "construction": {
+          "requested": 2.04765,
+          "fulfilled": 2.04765,
+          "missed": 0,
+          "matured": 2.04765,
+          "onTime": 2.04765
+        },
+        "maintenance": {
+          "requested": 10.238250000000003,
+          "fulfilled": 10.238249999999882,
+          "missed": 0.8050349999999986,
+          "matured": 10.238250000000003,
+          "onTime": 9.433215000000002
+        },
+        "replacement": {
+          "requested": 8.19059999999992,
+          "fulfilled": 8.19059999999992,
+          "missed": 0,
+          "matured": 8.19059999999992,
+          "onTime": 8.19059999999992
+        }
+      },
+      "matured": 20.476499999999923,
+      "missed": 0.8050349999999986,
+      "pending": 0,
+      "overdue": 0,
+      "backlog": 4.440892098500626e-16,
+      "peakBacklog": 3.071475,
+      "peakAge": 215,
+      "activeStructure": 2.0476500000000004,
+      "commissioned": 2.04765,
+      "retired": 8.19059999999992,
+      "maintenanceStock": 2.0476500000000004,
+      "constructionTarget": 2.04765,
+      "peakStock": 4.1607499999991004,
+      "minN": 0.29211781932947334,
+      "peakError": 1.7621459846850485e-12,
+      "waterError": 2.8408749130903743e-8,
+      "years": [
+        {
+          "year": 1,
+          "foodGaps": 14,
+          "foodHarvest": 3.2949978442200183,
+          "foodDemand": 3.412749999999991,
+          "backlog": 0,
+          "matured": 3.071475,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.04765,
+          "materialStock": {
+            "food": 0.0654500000000002,
+            "fiber": 3.0714749999995736
+          },
+          "soilN": 131.86800651459208
+        },
+        {
+          "year": 2,
+          "foodGaps": 31,
+          "foodHarvest": 6.573068502012643,
+          "foodDemand": 6.8255000000001145,
+          "backlog": 0,
+          "matured": 4.0953,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.04765,
+          "materialStock": {
+            "food": 0.06545000000000163,
+            "fiber": 4.095299999999093
+          },
+          "soilN": 119.51281405350127
+        },
+        {
+          "year": 3,
+          "foodGaps": 51,
+          "foodHarvest": 9.826604382375614,
+          "foodDemand": 10.238250000000052,
+          "backlog": 5.134781488891349e-16,
+          "matured": 7.166775,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.0654500000000012,
+            "fiber": 4.095299999999093
+          },
+          "soilN": 112.51242401520115
+        },
+        {
+          "year": 4,
+          "foodGaps": 80,
+          "foodHarvest": 12.987701322010846,
+          "foodDemand": 13.650999999999879,
+          "backlog": 4.440892098500626e-16,
+          "matured": 8.1906,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.06545000000000217,
+            "fiber": 4.095299999999093
+          },
+          "soilN": 117.90922521950729
+        },
+        {
+          "year": 5,
+          "foodGaps": 101,
+          "foodHarvest": 16.216015846910206,
+          "foodDemand": 17.063749999999906,
+          "backlog": 4.440892098500626e-16,
+          "matured": 10.546800000000001,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.06545000000000331,
+            "fiber": 4.095299999999093
+          },
+          "soilN": 110.56483329728614
+        },
+        {
+          "year": 6,
+          "foodGaps": 169,
+          "foodHarvest": 18.995343495332165,
+          "foodDemand": 20.47650000000038,
+          "backlog": 4.440892098500626e-16,
+          "matured": 12.285899999999998,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.06545000000000407,
+            "fiber": 4.095299999999093
+          },
+          "soilN": 118.36963559700895
+        },
+        {
+          "year": 7,
+          "foodGaps": 190,
+          "foodHarvest": 22.23857296324599,
+          "foodDemand": 23.889250000000857,
+          "backlog": 4.440892098500626e-16,
+          "matured": 14.642099999999974,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.06545000000000441,
+            "fiber": 4.095299999999093
+          },
+          "soilN": 130.0239375196305
+        },
+        {
+          "year": 8,
+          "foodGaps": 207,
+          "foodHarvest": 25.51256812205124,
+          "foodDemand": 27.302000000001332,
+          "backlog": 4.440892098500626e-16,
+          "matured": 16.381199999999957,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.06545000000000427,
+            "fiber": 4.095299999999093
+          },
+          "soilN": 119.3014676939087
+        },
+        {
+          "year": 9,
+          "foodGaps": 227,
+          "foodHarvest": 28.76601965629361,
+          "foodDemand": 30.714750000001807,
+          "backlog": 4.440892098500626e-16,
+          "matured": 18.737399999999937,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.06545000000000463,
+            "fiber": 4.095299999999093
+          },
+          "soilN": 112.47798578375637
+        },
+        {
+          "year": 10,
+          "foodGaps": 256,
+          "foodHarvest": 31.926812641584576,
+          "foodDemand": 34.127500000001476,
+          "backlog": 4.440892098500626e-16,
+          "matured": 20.476499999999923,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.06545000000000596,
+            "fiber": 4.095299999999093
+          },
+          "soilN": 117.90528485520325
+        }
+      ],
+      "feasible": false
+    },
+    {
+      "schema": "sylva-settlement/v1",
+      "day": 4380,
+      "layout": "current",
+      "population": 25,
+      "scale": 0.25,
+      "pattern": "reference",
+      "events": [
+        {
+          "start": 810,
+          "mode": "drought"
+        },
+        {
+          "start": 1540,
+          "mode": "cold"
+        },
+        {
+          "start": 2270,
+          "mode": "heat"
+        },
+        {
+          "start": 3000,
+          "mode": "drought"
+        },
+        {
+          "start": 3730,
+          "mode": "heat"
+        }
+      ],
+      "foodGaps": 1185,
+      "longestFoodGap": 211,
+      "foodService": 0.6821383643290523,
+      "totals": {
+        "construction": {
+          "requested": 5.1191249999999995,
+          "fulfilled": 5.119125,
+          "missed": 0,
+          "matured": 5.1191249999999995,
+          "onTime": 5.1191249999999995
+        },
+        "maintenance": {
+          "requested": 25.595624999999995,
+          "fulfilled": 25.595625000000208,
+          "missed": 2.01258750000001,
+          "matured": 25.595624999999995,
+          "onTime": 23.583037499999985
+        },
+        "replacement": {
+          "requested": 20.476500000000172,
+          "fulfilled": 20.476500000000172,
+          "missed": 0,
+          "matured": 20.476500000000172,
+          "onTime": 20.476500000000172
+        }
+      },
+      "matured": 51.19125000000017,
+      "missed": 2.01258750000001,
+      "pending": 0,
+      "overdue": 0,
+      "backlog": 7.993605777301127e-15,
+      "peakBacklog": 7.678687499999999,
+      "peakAge": 215,
+      "activeStructure": 5.119125000000001,
+      "commissioned": 5.119125,
+      "retired": 20.476500000000172,
+      "maintenanceStock": 5.1191249999999915,
+      "constructionTarget": 5.1191249999999995,
+      "peakStock": 10.990974999999938,
+      "minN": 0.16793941911688043,
+      "peakError": 4.092726157978177e-12,
+      "waterError": 2.8235945137566887e-8,
+      "years": [
+        {
+          "year": 1,
+          "foodGaps": 166,
+          "foodHarvest": 4.7027817661086555,
+          "foodDemand": 8.531874999999953,
+          "backlog": 7.105427357601002e-15,
+          "matured": 7.678687499999999,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125,
+          "materialStock": {
+            "food": -1.4872861318779318e-15,
+            "fiber": 7.678687500001357
+          },
+          "soilN": 115.71390515545914
+        },
+        {
+          "year": 2,
+          "foodGaps": 261,
+          "foodHarvest": 11.150584630706293,
+          "foodDemand": 17.063749999999924,
+          "backlog": 7.105427357601002e-15,
+          "matured": 10.238249999999999,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125,
+          "materialStock": {
+            "food": -9.607289092148242e-16,
+            "fiber": 10.238250000000328
+          },
+          "soilN": 115.75146436815893
+        },
+        {
+          "year": 3,
+          "foodGaps": 319,
+          "foodHarvest": 18.34789455127323,
+          "foodDemand": 25.595625000000464,
+          "backlog": 7.965850201685498e-15,
+          "matured": 17.9169375,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": 0.11468492056685262,
+            "fiber": 10.23825000000024
+          },
+          "soilN": 102.18882174171225
+        },
+        {
+          "year": 4,
+          "foodGaps": 398,
+          "foodHarvest": 25.057462415718007,
+          "foodDemand": 34.127500000001,
+          "backlog": 7.993605777301127e-15,
+          "matured": 20.476499999999998,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": 0.14656786444435183,
+            "fiber": 10.238250000000278
+          },
+          "soilN": 112.8980224037495
+        },
+        {
+          "year": 5,
+          "foodGaps": 538,
+          "foodHarvest": 30.333117250054205,
+          "foodDemand": 42.65937500000154,
+          "backlog": 7.993605777301127e-15,
+          "matured": 26.366999999999997,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": -1.7501191468261013e-15,
+            "fiber": 10.238250000000278
+          },
+          "soilN": 139.92198635493548
+        },
+        {
+          "year": 6,
+          "foodGaps": 632,
+          "foodHarvest": 36.74158565990107,
+          "foodDemand": 51.19125000000208,
+          "backlog": 7.993605777301127e-15,
+          "matured": 30.714750000000024,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": -1.4928807971752253e-15,
+            "fiber": 10.238250000000278
+          },
+          "soilN": 116.21260785581241
+        },
+        {
+          "year": 7,
+          "foodGaps": 853,
+          "foodHarvest": 40.16140276682959,
+          "foodDemand": 59.72312500000262,
+          "backlog": 7.993605777301127e-15,
+          "matured": 36.60525000000007,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": -1.5393329530965052e-15,
+            "fiber": 10.238250000000377
+          },
+          "soilN": 108.21558835829143
+        },
+        {
+          "year": 8,
+          "foodGaps": 949,
+          "foodHarvest": 46.55687222905454,
+          "foodDemand": 68.25500000000315,
+          "backlog": 7.993605777301127e-15,
+          "matured": 40.9530000000001,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": -1.9412290497262214e-15,
+            "fiber": 10.238250000000356
+          },
+          "soilN": 114.99938471332992
+        },
+        {
+          "year": 9,
+          "foodGaps": 1090,
+          "foodHarvest": 51.80012444093442,
+          "foodDemand": 76.78687500000369,
+          "backlog": 7.993605777301127e-15,
+          "matured": 46.843500000000134,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": -1.815997313869789e-15,
+            "fiber": 10.238250000000257
+          },
+          "soilN": 140.37298245030692
+        },
+        {
+          "year": 10,
+          "foodGaps": 1185,
+          "foodHarvest": 58.19919257160222,
+          "foodDemand": 85.31875000000423,
+          "backlog": 7.993605777301127e-15,
+          "matured": 51.19125000000017,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": -2.711847978435159e-15,
+            "fiber": 10.238250000000278
+          },
+          "soilN": 116.20507709191271
+        }
+      ],
+      "feasible": false
+    },
+    {
+      "schema": "sylva-settlement/v1",
+      "day": 4380,
+      "layout": "current",
+      "population": 25,
+      "scale": 0.25,
+      "pattern": "shifted",
+      "events": [
+        {
+          "start": 900,
+          "mode": "heat"
+        },
+        {
+          "start": 1630,
+          "mode": "drought"
+        },
+        {
+          "start": 2360,
+          "mode": "cold"
+        },
+        {
+          "start": 3090,
+          "mode": "heat"
+        },
+        {
+          "start": 3820,
+          "mode": "drought"
+        }
+      ],
+      "foodGaps": 869,
+      "longestFoodGap": 91,
+      "foodService": 0.7686230033718918,
+      "totals": {
+        "construction": {
+          "requested": 5.1191249999999995,
+          "fulfilled": 5.119125,
+          "missed": 0,
+          "matured": 5.1191249999999995,
+          "onTime": 5.1191249999999995
+        },
+        "maintenance": {
+          "requested": 25.595624999999995,
+          "fulfilled": 25.59562500000021,
+          "missed": 2.01258750000001,
+          "matured": 25.595624999999995,
+          "onTime": 23.583037499999985
+        },
+        "replacement": {
+          "requested": 20.476500000000172,
+          "fulfilled": 20.476500000000172,
+          "missed": 0,
+          "matured": 20.476500000000172,
+          "onTime": 20.476500000000172
+        }
+      },
+      "matured": 51.19125000000017,
+      "missed": 2.01258750000001,
+      "pending": 0,
+      "overdue": 0,
+      "backlog": 7.993605777301127e-15,
+      "peakBacklog": 7.678687499999999,
+      "peakAge": 215,
+      "activeStructure": 5.119125000000001,
+      "commissioned": 5.119125,
+      "retired": 20.476500000000172,
+      "maintenanceStock": 5.1191249999999915,
+      "constructionTarget": 5.1191249999999995,
+      "peakStock": 10.4018750000003,
+      "minN": 0.28990259433593807,
+      "peakError": 4.604316927725449e-12,
+      "waterError": 2.8408749130903743e-8,
+      "years": [
+        {
+          "year": 1,
+          "foodGaps": 25,
+          "foodHarvest": 7.995800382382564,
+          "foodDemand": 8.531874999999953,
+          "backlog": 7.105427357601002e-15,
+          "matured": 7.678687499999999,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125,
+          "materialStock": {
+            "food": 0.16362499999999908,
+            "fiber": 7.678687500001263
+          },
+          "soilN": 129.61218592927742
+        },
+        {
+          "year": 2,
+          "foodGaps": 115,
+          "foodHarvest": 14.51416820291609,
+          "foodDemand": 17.063749999999924,
+          "backlog": 7.105427357601002e-15,
+          "matured": 10.238249999999999,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125,
+          "materialStock": {
+            "food": 1.4999385129668523e-16,
+            "fiber": 10.238250000000296
+          },
+          "soilN": 114.29288966289657
+        },
+        {
+          "year": 3,
+          "foodGaps": 218,
+          "foodHarvest": 20.69546378795416,
+          "foodDemand": 25.595625000000464,
+          "backlog": 7.965850201685498e-15,
+          "matured": 17.9169375,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": 2.6985840862261967e-16,
+            "fiber": 10.238250000000296
+          },
+          "soilN": 106.71410363892191
+        },
+        {
+          "year": 4,
+          "foodGaps": 308,
+          "foodHarvest": 27.152794771013568,
+          "foodDemand": 34.127500000001,
+          "backlog": 7.993605777301127e-15,
+          "matured": 20.476499999999998,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": 2.8133731852333097e-16,
+            "fiber": 10.238250000000296
+          },
+          "soilN": 112.34322337175871
+        },
+        {
+          "year": 5,
+          "foodGaps": 413,
+          "foodHarvest": 33.292790534628836,
+          "foodDemand": 42.65937500000154,
+          "backlog": 7.993605777301127e-15,
+          "matured": 26.366999999999997,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": 1.8659119388475531e-16,
+            "fiber": 10.238250000000296
+          },
+          "soilN": 105.07962832772265
+        },
+        {
+          "year": 6,
+          "foodGaps": 507,
+          "foodHarvest": 39.69175422201054,
+          "foodDemand": 51.19125000000208,
+          "backlog": 7.993605777301127e-15,
+          "matured": 30.714750000000024,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": 4.556146855193982e-16,
+            "fiber": 10.238250000000296
+          },
+          "soilN": 112.80419218365574
+        },
+        {
+          "year": 7,
+          "foodGaps": 586,
+          "foodHarvest": 46.42500422201096,
+          "foodDemand": 59.72312500000262,
+          "backlog": 7.993605777301127e-15,
+          "matured": 36.60525000000007,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": 0.1636249999999999,
+            "fiber": 10.238250000000296
+          },
+          "soilN": 125.17366572168507
+        },
+        {
+          "year": 8,
+          "foodGaps": 676,
+          "foodHarvest": 52.94027170874811,
+          "foodDemand": 68.25500000000315,
+          "backlog": 7.993605777301127e-15,
+          "matured": 40.9530000000001,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": -1.448081597395321e-15,
+            "fiber": 10.238250000000296
+          },
+          "soilN": 113.79395460465177
+        },
+        {
+          "year": 9,
+          "foodGaps": 779,
+          "foodHarvest": 59.12083489735189,
+          "foodDemand": 76.78687500000369,
+          "backlog": 7.993605777301127e-15,
+          "matured": 46.843500000000134,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": -1.268082860939046e-15,
+            "fiber": 10.238250000000296
+          },
+          "soilN": 106.63594577351812
+        },
+        {
+          "year": 10,
+          "foodGaps": 869,
+          "foodHarvest": 65.57795386893885,
+          "foodDemand": 85.31875000000423,
+          "backlog": 7.993605777301127e-15,
+          "matured": 51.19125000000017,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": -9.023242404961865e-16,
+            "fiber": 10.238250000000296
+          },
+          "soilN": 112.33535062422635
+        }
+      ],
+      "feasible": false
+    },
+    {
+      "schema": "sylva-settlement/v1",
+      "day": 4380,
+      "layout": "tuber",
+      "population": 1,
+      "scale": 0.01,
+      "pattern": "reference",
+      "events": [
+        {
+          "start": 810,
+          "mode": "drought"
+        },
+        {
+          "start": 1540,
+          "mode": "cold"
+        },
+        {
+          "start": 2270,
+          "mode": "heat"
+        },
+        {
+          "start": 3000,
+          "mode": "drought"
+        },
+        {
+          "start": 3730,
+          "mode": "heat"
+        }
+      ],
+      "foodGaps": 0,
+      "longestFoodGap": 0,
+      "foodService": 0.9999999999999998,
+      "totals": {
+        "construction": {
+          "requested": 0.204765,
+          "fulfilled": 0.20476500000000003,
+          "missed": 0,
+          "matured": 0.204765,
+          "onTime": 0.204765
+        },
+        "maintenance": {
+          "requested": 1.0238250000000002,
+          "fulfilled": 1.0238250000000066,
+          "missed": 0.08050350000000026,
+          "matured": 1.0238250000000002,
+          "onTime": 0.9433214999999999
+        },
+        "replacement": {
+          "requested": 0.8190600000000064,
+          "fulfilled": 0.8190600000000063,
+          "missed": 4.336808689942018e-19,
+          "matured": 0.8190600000000064,
+          "onTime": 0.8190600000000064
+        }
+      },
+      "matured": 2.0476500000000066,
+      "missed": 0.08050350000000026,
+      "pending": 0,
+      "overdue": 0,
+      "backlog": 0,
+      "peakBacklog": 0.3071475,
+      "peakAge": 215,
+      "activeStructure": 0.20476500000000006,
+      "commissioned": 0.20476500000000003,
+      "retired": 0.8190600000000064,
+      "maintenanceStock": 0.20476499999999986,
+      "constructionTarget": 0.204765,
+      "peakStock": 0.43402700000002364,
+      "minN": 0.17702864699244317,
+      "peakError": 1.8758328224066645e-12,
+      "waterError": 2.8235945137566887e-8,
+      "years": [
+        {
+          "year": 1,
+          "foodGaps": 0,
+          "foodHarvest": 0.3412750000000002,
+          "foodDemand": 0.341275000000001,
+          "backlog": 0,
+          "matured": 0.3071475,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000003,
+          "materialStock": {
+            "food": 0.006545000000000042,
+            "fiber": 0.307147500000017
+          },
+          "soilN": 116.14016161113535
+        },
+        {
+          "year": 2,
+          "foodGaps": 0,
+          "foodHarvest": 0.6825500000000072,
+          "foodDemand": 0.682550000000008,
+          "backlog": 0,
+          "matured": 0.40953,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000003,
+          "materialStock": {
+            "food": 0.006545000000000059,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 123.11504943979028
+        },
+        {
+          "year": 3,
+          "foodGaps": 0,
+          "foodHarvest": 1.0238250000000113,
+          "foodDemand": 1.0238250000000122,
+          "backlog": 0,
+          "matured": 0.7166775000000001,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.006544999999999855,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 114.29330344229695
+        },
+        {
+          "year": 4,
+          "foodGaps": 0,
+          "foodHarvest": 1.3650999999999778,
+          "foodDemand": 1.3650999999999787,
+          "backlog": 0,
+          "matured": 0.8190600000000001,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.006544999999999999,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 121.24188426592883
+        },
+        {
+          "year": 5,
+          "foodGaps": 0,
+          "foodHarvest": 1.7063749999999442,
+          "foodDemand": 1.7063749999999451,
+          "backlog": 0,
+          "matured": 1.0546800000000007,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.006545000000000038,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 142.6501786891495
+        },
+        {
+          "year": 6,
+          "foodGaps": 0,
+          "foodHarvest": 2.047649999999922,
+          "foodDemand": 2.0476499999999227,
+          "backlog": 0,
+          "matured": 1.2285900000000018,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.006545000000000037,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 123.99680546844597
+        },
+        {
+          "year": 7,
+          "foodGaps": 0,
+          "foodHarvest": 2.3889249999999693,
+          "foodDemand": 2.38892499999997,
+          "backlog": 0,
+          "matured": 1.4642100000000031,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.006545000000000035,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 116.29777597183292
+        },
+        {
+          "year": 8,
+          "foodGaps": 0,
+          "foodHarvest": 2.730200000000017,
+          "foodDemand": 2.7302000000000177,
+          "backlog": 0,
+          "matured": 1.6381200000000042,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.006545000000000026,
+            "fiber": 0.4095300000000225
+          },
+          "soilN": 123.09962057113394
+        },
+        {
+          "year": 9,
+          "foodGaps": 0,
+          "foodHarvest": 3.0714750000000643,
+          "foodDemand": 3.0714750000000652,
+          "backlog": 0,
+          "matured": 1.8737400000000057,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.006545000000000035,
+            "fiber": 0.4095300000000225
+          },
+          "soilN": 143.11163383467454
+        },
+        {
+          "year": 10,
+          "foodGaps": 0,
+          "foodHarvest": 3.412750000000112,
+          "foodDemand": 3.4127500000001127,
+          "backlog": 0,
+          "matured": 2.0476500000000066,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.0065450000000000595,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 124.04184789968109
+        }
+      ],
+      "feasible": false
+    },
+    {
+      "schema": "sylva-settlement/v1",
+      "day": 4380,
+      "layout": "tuber",
+      "population": 1,
+      "scale": 0.01,
+      "pattern": "shifted",
+      "events": [
+        {
+          "start": 900,
+          "mode": "heat"
+        },
+        {
+          "start": 1630,
+          "mode": "drought"
+        },
+        {
+          "start": 2360,
+          "mode": "cold"
+        },
+        {
+          "start": 3090,
+          "mode": "heat"
+        },
+        {
+          "start": 3820,
+          "mode": "drought"
+        }
+      ],
+      "foodGaps": 0,
+      "longestFoodGap": 0,
+      "foodService": 0.9999999999999998,
+      "totals": {
+        "construction": {
+          "requested": 0.204765,
+          "fulfilled": 0.20476500000000003,
+          "missed": 0,
+          "matured": 0.204765,
+          "onTime": 0.204765
+        },
+        "maintenance": {
+          "requested": 1.0238250000000002,
+          "fulfilled": 1.0238250000000066,
+          "missed": 0.08050350000000026,
+          "matured": 1.0238250000000002,
+          "onTime": 0.9433214999999999
+        },
+        "replacement": {
+          "requested": 0.8190600000000064,
+          "fulfilled": 0.8190600000000063,
+          "missed": 4.336808689942018e-19,
+          "matured": 0.8190600000000064,
+          "onTime": 0.8190600000000064
+        }
+      },
+      "matured": 2.0476500000000066,
+      "missed": 0.08050350000000026,
+      "pending": 0,
+      "overdue": 0,
+      "backlog": 0,
+      "peakBacklog": 0.3071475,
+      "peakAge": 215,
+      "activeStructure": 0.20476500000000006,
+      "commissioned": 0.20476500000000003,
+      "retired": 0.8190600000000064,
+      "maintenanceStock": 0.20476499999999986,
+      "constructionTarget": 0.204765,
+      "peakStock": 0.41607500000002245,
+      "minN": 0.29346818431624494,
+      "peakError": 2.0463630789890885e-12,
+      "waterError": 2.8408749130903743e-8,
+      "years": [
+        {
+          "year": 1,
+          "foodGaps": 0,
+          "foodHarvest": 0.3412750000000002,
+          "foodDemand": 0.341275000000001,
+          "backlog": 0,
+          "matured": 0.3071475,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000003,
+          "materialStock": {
+            "food": 0.006544999999999945,
+            "fiber": 0.307147500000017
+          },
+          "soilN": 129.81092727957096
+        },
+        {
+          "year": 2,
+          "foodGaps": 0,
+          "foodHarvest": 0.6825500000000072,
+          "foodDemand": 0.682550000000008,
+          "backlog": 0,
+          "matured": 0.40953,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000003,
+          "materialStock": {
+            "food": 0.0065450000000000725,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 121.94069907317821
+        },
+        {
+          "year": 3,
+          "foodGaps": 0,
+          "foodHarvest": 1.0238250000000113,
+          "foodDemand": 1.0238250000000122,
+          "backlog": 0,
+          "matured": 0.7166775000000001,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.006545000000000041,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 113.10774084887686
+        },
+        {
+          "year": 4,
+          "foodGaps": 0,
+          "foodHarvest": 1.3650999999999778,
+          "foodDemand": 1.3650999999999787,
+          "backlog": 0,
+          "matured": 0.8190600000000001,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.0065450000000000326,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 120.63227259548982
+        },
+        {
+          "year": 5,
+          "foodGaps": 0,
+          "foodHarvest": 1.7063749999999442,
+          "foodDemand": 1.7063749999999451,
+          "backlog": 0,
+          "matured": 1.0546800000000007,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.006545000000000039,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 115.61881352253332
+        },
+        {
+          "year": 6,
+          "foodGaps": 0,
+          "foodHarvest": 2.047649999999922,
+          "foodDemand": 2.0476499999999227,
+          "backlog": 0,
+          "matured": 1.2285900000000018,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.006545000000000049,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 121.32144037234917
+        },
+        {
+          "year": 7,
+          "foodGaps": 0,
+          "foodHarvest": 2.3889249999999693,
+          "foodDemand": 2.38892499999997,
+          "backlog": 0,
+          "matured": 1.4642100000000031,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.0065449999999999875,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 129.49189994892583
+        },
+        {
+          "year": 8,
+          "foodGaps": 0,
+          "foodHarvest": 2.730200000000017,
+          "foodDemand": 2.7302000000000177,
+          "backlog": 0,
+          "matured": 1.6381200000000042,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.0065450000000000785,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 121.90305729649072
+        },
+        {
+          "year": 9,
+          "foodGaps": 0,
+          "foodHarvest": 3.0714750000000643,
+          "foodDemand": 3.0714750000000652,
+          "backlog": 0,
+          "matured": 1.8737400000000057,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.006545000000000038,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 113.10109016894509
+        },
+        {
+          "year": 10,
+          "foodGaps": 0,
+          "foodHarvest": 3.412750000000112,
+          "foodDemand": 3.4127500000001127,
+          "backlog": 0,
+          "matured": 2.0476500000000066,
+          "missed": 0.08050350000000026,
+          "activeStructure": 0.20476500000000006,
+          "materialStock": {
+            "food": 0.006545000000000038,
+            "fiber": 0.4095300000000224
+          },
+          "soilN": 120.63143711159478
+        }
+      ],
+      "feasible": false
+    },
+    {
+      "schema": "sylva-settlement/v1",
+      "day": 4380,
+      "layout": "tuber",
+      "population": 5,
+      "scale": 0.05,
+      "pattern": "reference",
+      "events": [
+        {
+          "start": 810,
+          "mode": "drought"
+        },
+        {
+          "start": 1540,
+          "mode": "cold"
+        },
+        {
+          "start": 2270,
+          "mode": "heat"
+        },
+        {
+          "start": 3000,
+          "mode": "drought"
+        },
+        {
+          "start": 3730,
+          "mode": "heat"
+        }
+      ],
+      "foodGaps": 204,
+      "longestFoodGap": 106,
+      "foodService": 0.9441095890411118,
+      "totals": {
+        "construction": {
+          "requested": 1.023825,
+          "fulfilled": 1.023825,
+          "missed": 0,
+          "matured": 1.023825,
+          "onTime": 1.023825
+        },
+        "maintenance": {
+          "requested": 5.119125000000001,
+          "fulfilled": 5.119124999999941,
+          "missed": 0.4025174999999993,
+          "matured": 5.119125000000001,
+          "onTime": 4.716607500000001
+        },
+        "replacement": {
+          "requested": 4.09529999999996,
+          "fulfilled": 4.09529999999996,
+          "missed": 0,
+          "matured": 4.09529999999996,
+          "onTime": 4.09529999999996
+        }
+      },
+      "matured": 10.238249999999962,
+      "missed": 0.4025174999999993,
+      "pending": 0,
+      "overdue": 0,
+      "backlog": 2.220446049250313e-16,
+      "peakBacklog": 1.5357375,
+      "peakAge": 215,
+      "activeStructure": 1.0238250000000002,
+      "commissioned": 1.023825,
+      "retired": 4.09529999999996,
+      "maintenanceStock": 1.0238250000000002,
+      "constructionTarget": 1.023825,
+      "peakStock": 2.1925749999995032,
+      "minN": 0.17501582200715257,
+      "peakError": 1.0800249583553523e-12,
+      "waterError": 2.8235945137566887e-8,
+      "years": [
+        {
+          "year": 1,
+          "foodGaps": 29,
+          "foodHarvest": 1.570799999999996,
+          "foodDemand": 1.7063749999999955,
+          "backlog": 0,
+          "matured": 1.5357375,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.023825,
+          "materialStock": {
+            "food": -4.926614671774132e-16,
+            "fiber": 1.5357374999997868
+          },
+          "soilN": 115.90898488236861
+        },
+        {
+          "year": 2,
+          "foodGaps": 98,
+          "foodHarvest": 2.954600000000037,
+          "foodDemand": 3.4127500000000572,
+          "backlog": 0,
+          "matured": 2.04765,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.023825,
+          "materialStock": {
+            "food": 0.03272499999999971,
+            "fiber": 2.047649999999559
+          },
+          "soilN": 121.79046941513968
+        },
+        {
+          "year": 3,
+          "foodGaps": 98,
+          "foodHarvest": 4.660975000000049,
+          "foodDemand": 5.119125000000026,
+          "backlog": 2.5673907444456745e-16,
+          "matured": 3.5833875,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.03272500000000056,
+            "fiber": 2.047649999999559
+          },
+          "soilN": 112.84345608712475
+        },
+        {
+          "year": 4,
+          "foodGaps": 98,
+          "foodHarvest": 6.367349999999963,
+          "foodDemand": 6.8254999999999395,
+          "backlog": 2.220446049250313e-16,
+          "matured": 4.0953,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.032724999999999775,
+            "fiber": 2.04764999999955
+          },
+          "soilN": 119.73989955726572
+        },
+        {
+          "year": 5,
+          "foodGaps": 98,
+          "foodHarvest": 8.07372499999989,
+          "foodDemand": 8.531874999999953,
+          "backlog": 2.220446049250313e-16,
+          "matured": 5.2734000000000005,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.03272499999999948,
+            "fiber": 2.04764999999955
+          },
+          "soilN": 141.4932236499548
+        },
+        {
+          "year": 6,
+          "foodGaps": 98,
+          "foodHarvest": 9.780100000000127,
+          "foodDemand": 10.23825000000019,
+          "backlog": 2.220446049250313e-16,
+          "matured": 6.142949999999999,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.03272499999999979,
+            "fiber": 2.0476499999995625
+          },
+          "soilN": 122.5410615346004
+        },
+        {
+          "year": 7,
+          "foodGaps": 135,
+          "foodHarvest": 11.31350000000034,
+          "foodDemand": 11.944625000000428,
+          "backlog": 2.220446049250313e-16,
+          "matured": 7.321049999999987,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": -1.3877787807814457e-17,
+            "fiber": 2.0476499999995625
+          },
+          "soilN": 114.77678321149925
+        },
+        {
+          "year": 8,
+          "foodGaps": 204,
+          "foodHarvest": 12.697300000000533,
+          "foodDemand": 13.651000000000666,
+          "backlog": 2.220446049250313e-16,
+          "matured": 8.190599999999979,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.0327249999999998,
+            "fiber": 2.047649999999593
+          },
+          "soilN": 121.64038902973553
+        },
+        {
+          "year": 9,
+          "foodGaps": 204,
+          "foodHarvest": 14.40367500000077,
+          "foodDemand": 15.357375000000903,
+          "backlog": 2.220446049250313e-16,
+          "matured": 9.368699999999968,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.03272499999999926,
+            "fiber": 2.047649999999593
+          },
+          "soilN": 141.97498192981936
+        },
+        {
+          "year": 10,
+          "foodGaps": 204,
+          "foodHarvest": 16.110050000000967,
+          "foodDemand": 17.063750000000738,
+          "backlog": 2.220446049250313e-16,
+          "matured": 10.238249999999962,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.032724999999999824,
+            "fiber": 2.0476499999995834
+          },
+          "soilN": 122.58510261125758
+        }
+      ],
+      "feasible": false
+    },
+    {
+      "schema": "sylva-settlement/v1",
+      "day": 4380,
+      "layout": "tuber",
+      "population": 5,
+      "scale": 0.05,
+      "pattern": "shifted",
+      "events": [
+        {
+          "start": 900,
+          "mode": "heat"
+        },
+        {
+          "start": 1630,
+          "mode": "drought"
+        },
+        {
+          "start": 2360,
+          "mode": "cold"
+        },
+        {
+          "start": 3090,
+          "mode": "heat"
+        },
+        {
+          "start": 3820,
+          "mode": "drought"
+        }
+      ],
+      "foodGaps": 26,
+      "longestFoodGap": 26,
+      "foodService": 0.9929519768196057,
+      "totals": {
+        "construction": {
+          "requested": 1.023825,
+          "fulfilled": 1.023825,
+          "missed": 0,
+          "matured": 1.023825,
+          "onTime": 1.023825
+        },
+        "maintenance": {
+          "requested": 5.119125000000001,
+          "fulfilled": 5.119124999999941,
+          "missed": 0.4025174999999993,
+          "matured": 5.119125000000001,
+          "onTime": 4.716607500000001
+        },
+        "replacement": {
+          "requested": 4.09529999999996,
+          "fulfilled": 4.09529999999996,
+          "missed": 0,
+          "matured": 4.09529999999996,
+          "onTime": 4.09529999999996
+        }
+      },
+      "matured": 10.238249999999962,
+      "missed": 0.4025174999999993,
+      "pending": 0,
+      "overdue": 0,
+      "backlog": 2.220446049250313e-16,
+      "peakBacklog": 1.5357375,
+      "peakAge": 215,
+      "activeStructure": 1.0238250000000002,
+      "commissioned": 1.023825,
+      "retired": 4.09529999999996,
+      "maintenanceStock": 1.0238250000000002,
+      "constructionTarget": 1.023825,
+      "peakStock": 2.0803749999995476,
+      "minN": 0.2925819333001285,
+      "peakError": 1.2505552149377763e-12,
+      "waterError": 2.8408749130903743e-8,
+      "years": [
+        {
+          "year": 1,
+          "foodGaps": 0,
+          "foodHarvest": 1.7063749999999955,
+          "foodDemand": 1.7063749999999955,
+          "backlog": 0,
+          "matured": 1.5357375,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.023825,
+          "materialStock": {
+            "food": 0.032724999999999754,
+            "fiber": 1.5357374999997868
+          },
+          "soilN": 129.1939210985504
+        },
+        {
+          "year": 2,
+          "foodGaps": 0,
+          "foodHarvest": 3.4127500000000572,
+          "foodDemand": 3.4127500000000572,
+          "backlog": 0,
+          "matured": 2.04765,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.023825,
+          "materialStock": {
+            "food": 0.03272500000000015,
+            "fiber": 2.0476499999995466
+          },
+          "soilN": 120.52874876124609
+        },
+        {
+          "year": 3,
+          "foodGaps": 0,
+          "foodHarvest": 5.119125000000026,
+          "foodDemand": 5.119125000000026,
+          "backlog": 2.5673907444456745e-16,
+          "matured": 3.5833875,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.03272499999999985,
+            "fiber": 2.0476499999995466
+          },
+          "soilN": 111.56736122224012
+        },
+        {
+          "year": 4,
+          "foodGaps": 0,
+          "foodHarvest": 6.8254999999999395,
+          "foodDemand": 6.8254999999999395,
+          "backlog": 2.220446049250313e-16,
+          "matured": 4.0953,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.03272499999999998,
+            "fiber": 2.0476499999995466
+          },
+          "soilN": 119.12616273860023
+        },
+        {
+          "year": 5,
+          "foodGaps": 0,
+          "foodHarvest": 8.531874999999953,
+          "foodDemand": 8.531874999999953,
+          "backlog": 2.220446049250313e-16,
+          "matured": 5.2734000000000005,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.03272499999999976,
+            "fiber": 2.0476499999995466
+          },
+          "soilN": 114.17025366859716
+        },
+        {
+          "year": 6,
+          "foodGaps": 26,
+          "foodHarvest": 10.117984294455688,
+          "foodDemand": 10.23825000000019,
+          "backlog": 2.220446049250313e-16,
+          "matured": 6.142949999999999,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.03272500000000018,
+            "fiber": 2.0476499999995466
+          },
+          "soilN": 119.82297756457315
+        },
+        {
+          "year": 7,
+          "foodGaps": 26,
+          "foodHarvest": 11.824359294455926,
+          "foodDemand": 11.944625000000428,
+          "backlog": 2.220446049250313e-16,
+          "matured": 7.321049999999987,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.03272500000000033,
+            "fiber": 2.0476499999995466
+          },
+          "soilN": 128.18845107739998
+        },
+        {
+          "year": 8,
+          "foodGaps": 26,
+          "foodHarvest": 13.530734294456163,
+          "foodDemand": 13.651000000000666,
+          "backlog": 2.220446049250313e-16,
+          "matured": 8.190599999999979,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.03272500000000027,
+            "fiber": 2.0476499999995466
+          },
+          "soilN": 120.41168736208262
+        },
+        {
+          "year": 9,
+          "foodGaps": 26,
+          "foodHarvest": 15.2371092944564,
+          "foodDemand": 15.357375000000903,
+          "backlog": 2.220446049250313e-16,
+          "matured": 9.368699999999968,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.03272499999999991,
+            "fiber": 2.0476499999995466
+          },
+          "soilN": 111.5477818757904
+        },
+        {
+          "year": 10,
+          "foodGaps": 26,
+          "foodHarvest": 16.94348429445628,
+          "foodDemand": 17.063750000000738,
+          "backlog": 2.220446049250313e-16,
+          "matured": 10.238249999999962,
+          "missed": 0.4025174999999993,
+          "activeStructure": 1.0238250000000002,
+          "materialStock": {
+            "food": 0.03272500000000033,
+            "fiber": 2.0476499999995466
+          },
+          "soilN": 119.12381887505515
+        }
+      ],
+      "feasible": false
+    },
+    {
+      "schema": "sylva-settlement/v1",
+      "day": 4380,
+      "layout": "tuber",
+      "population": 10,
+      "scale": 0.1,
+      "pattern": "reference",
+      "events": [
+        {
+          "start": 810,
+          "mode": "drought"
+        },
+        {
+          "start": 1540,
+          "mode": "cold"
+        },
+        {
+          "start": 2270,
+          "mode": "heat"
+        },
+        {
+          "start": 3000,
+          "mode": "drought"
+        },
+        {
+          "start": 3730,
+          "mode": "heat"
+        }
+      ],
+      "foodGaps": 305,
+      "longestFoodGap": 105,
+      "foodService": 0.9174614065180161,
+      "totals": {
+        "construction": {
+          "requested": 2.04765,
+          "fulfilled": 2.04765,
+          "missed": 0,
+          "matured": 2.04765,
+          "onTime": 2.04765
+        },
+        "maintenance": {
+          "requested": 10.238250000000003,
+          "fulfilled": 10.238249999999882,
+          "missed": 0.8050349999999986,
+          "matured": 10.238250000000003,
+          "onTime": 9.433215000000002
+        },
+        "replacement": {
+          "requested": 8.19059999999992,
+          "fulfilled": 8.19059999999992,
+          "missed": 0,
+          "matured": 8.19059999999992,
+          "onTime": 8.19059999999992
+        }
+      },
+      "matured": 20.476499999999923,
+      "missed": 0.8050349999999986,
+      "pending": 0,
+      "overdue": 0,
+      "backlog": 4.440892098500626e-16,
+      "peakBacklog": 3.071475,
+      "peakAge": 215,
+      "activeStructure": 2.0476500000000004,
+      "commissioned": 2.04765,
+      "retired": 8.19059999999992,
+      "maintenanceStock": 2.0476500000000004,
+      "constructionTarget": 2.04765,
+      "peakStock": 4.422029999998952,
+      "minN": 0.17159828282348694,
+      "peakError": 1.7053025658242404e-12,
+      "waterError": 2.8235945137566887e-8,
+      "years": [
+        {
+          "year": 1,
+          "foodGaps": 29,
+          "foodHarvest": 3.1475999999999917,
+          "foodDemand": 3.412749999999991,
+          "backlog": 0,
+          "matured": 3.071475,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.04765,
+          "materialStock": {
+            "food": -8.170547571850761e-16,
+            "fiber": 3.0714749999995736
+          },
+          "soilN": 115.62512688926182
+        },
+        {
+          "year": 2,
+          "foodGaps": 98,
+          "foodHarvest": 5.915200000000073,
+          "foodDemand": 6.8255000000001145,
+          "backlog": 0,
+          "matured": 4.0953,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.04765,
+          "materialStock": {
+            "food": 0.06544999999999952,
+            "fiber": 4.095299999999085
+          },
+          "soilN": 120.18749506936359
+        },
+        {
+          "year": 3,
+          "foodGaps": 98,
+          "foodHarvest": 9.327950000000097,
+          "foodDemand": 10.238250000000052,
+          "backlog": 5.134781488891349e-16,
+          "matured": 7.166775,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.06544999999999894,
+            "fiber": 4.095299999999085
+          },
+          "soilN": 111.01702019440408
+        },
+        {
+          "year": 4,
+          "foodGaps": 117,
+          "foodHarvest": 12.56943693061474,
+          "foodDemand": 13.650999999999879,
+          "backlog": 4.440892098500626e-16,
+          "matured": 8.1906,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.06544999999999969,
+            "fiber": 4.095299999999088
+          },
+          "soilN": 117.86834024767396
+        },
+        {
+          "year": 5,
+          "foodGaps": 122,
+          "foodHarvest": 15.93543693061457,
+          "foodDemand": 17.063749999999906,
+          "backlog": 4.440892098500626e-16,
+          "matured": 10.546800000000001,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.06544999999999845,
+            "fiber": 4.095299999999088
+          },
+          "soilN": 140.1035082621222
+        },
+        {
+          "year": 6,
+          "foodGaps": 159,
+          "foodHarvest": 19.01312499081402,
+          "foodDemand": 20.47650000000038,
+          "backlog": 4.440892098500626e-16,
+          "matured": 12.285899999999998,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.06544999999999906,
+            "fiber": 4.095299999999113
+          },
+          "soilN": 120.7568914168979
+        },
+        {
+          "year": 7,
+          "foodGaps": 198,
+          "foodHarvest": 22.067224990814445,
+          "foodDemand": 23.889250000000857,
+          "backlog": 4.440892098500626e-16,
+          "matured": 14.642099999999974,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": -1.941155569618047e-15,
+            "fiber": 4.095299999999113
+          },
+          "soilN": 112.88525861931404
+        },
+        {
+          "year": 8,
+          "foodGaps": 267,
+          "foodHarvest": 24.83482499081483,
+          "foodDemand": 27.302000000001332,
+          "backlog": 4.440892098500626e-16,
+          "matured": 16.381199999999957,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.06544999999999805,
+            "fiber": 4.095299999999151
+          },
+          "soilN": 119.88003605801833
+        },
+        {
+          "year": 9,
+          "foodGaps": 267,
+          "foodHarvest": 28.247574990815306,
+          "foodDemand": 30.714750000001807,
+          "backlog": 4.440892098500626e-16,
+          "matured": 18.737399999999937,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.06544999999999764,
+            "fiber": 4.095299999999151
+          },
+          "soilN": 140.64308245293282
+        },
+        {
+          "year": 10,
+          "foodGaps": 305,
+          "foodHarvest": 31.310664150944948,
+          "foodDemand": 34.127500000001476,
+          "backlog": 4.440892098500626e-16,
+          "matured": 20.476499999999923,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.06544999999999926,
+            "fiber": 4.0952999999991295
+          },
+          "soilN": 120.79717088521173
+        }
+      ],
+      "feasible": false
+    },
+    {
+      "schema": "sylva-settlement/v1",
+      "day": 4380,
+      "layout": "tuber",
+      "population": 10,
+      "scale": 0.1,
+      "pattern": "shifted",
+      "events": [
+        {
+          "start": 900,
+          "mode": "heat"
+        },
+        {
+          "start": 1630,
+          "mode": "drought"
+        },
+        {
+          "start": 2360,
+          "mode": "cold"
+        },
+        {
+          "start": 3090,
+          "mode": "heat"
+        },
+        {
+          "start": 3820,
+          "mode": "drought"
+        }
+      ],
+      "foodGaps": 129,
+      "longestFoodGap": 51,
+      "foodService": 0.965870481147276,
+      "totals": {
+        "construction": {
+          "requested": 2.04765,
+          "fulfilled": 2.04765,
+          "missed": 0,
+          "matured": 2.04765,
+          "onTime": 2.04765
+        },
+        "maintenance": {
+          "requested": 10.238250000000003,
+          "fulfilled": 10.238249999999882,
+          "missed": 0.8050349999999986,
+          "matured": 10.238250000000003,
+          "onTime": 9.433215000000002
+        },
+        "replacement": {
+          "requested": 8.19059999999992,
+          "fulfilled": 8.19059999999992,
+          "missed": 0,
+          "matured": 8.19059999999992,
+          "onTime": 8.19059999999992
+        }
+      },
+      "matured": 20.476499999999923,
+      "missed": 0.8050349999999986,
+      "pending": 0,
+      "overdue": 0,
+      "backlog": 4.440892098500626e-16,
+      "peakBacklog": 3.071475,
+      "peakAge": 215,
+      "activeStructure": 2.0476500000000004,
+      "commissioned": 2.04765,
+      "retired": 8.19059999999992,
+      "maintenanceStock": 2.0476500000000004,
+      "constructionTarget": 2.04765,
+      "peakStock": 4.160749999999093,
+      "minN": 0.29139512996794764,
+      "peakError": 1.3642420526593924e-12,
+      "waterError": 2.8408749130903743e-8,
+      "years": [
+        {
+          "year": 1,
+          "foodGaps": 0,
+          "foodHarvest": 3.412749999999991,
+          "foodDemand": 3.412749999999991,
+          "backlog": 0,
+          "matured": 3.071475,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.04765,
+          "materialStock": {
+            "food": 0.0654499999999994,
+            "fiber": 3.0714749999995736
+          },
+          "soilN": 128.43522736058986
+        },
+        {
+          "year": 2,
+          "foodGaps": 0,
+          "foodHarvest": 6.8255000000001145,
+          "foodDemand": 6.8255000000001145,
+          "backlog": 0,
+          "matured": 4.0953,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.04765,
+          "materialStock": {
+            "food": 0.065449999999998,
+            "fiber": 4.095299999999093
+          },
+          "soilN": 118.78713507548208
+        },
+        {
+          "year": 3,
+          "foodGaps": 0,
+          "foodHarvest": 10.238250000000052,
+          "foodDemand": 10.238250000000052,
+          "backlog": 5.134781488891349e-16,
+          "matured": 7.166775,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.06544999999999797,
+            "fiber": 4.095299999999093
+          },
+          "soilN": 109.6408106930789
+        },
+        {
+          "year": 4,
+          "foodGaps": 34,
+          "foodHarvest": 13.344797430188263,
+          "foodDemand": 13.650999999999879,
+          "backlog": 4.440892098500626e-16,
+          "matured": 8.1906,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.06544999999999819,
+            "fiber": 4.095299999999093
+          },
+          "soilN": 117.26413696292857
+        },
+        {
+          "year": 5,
+          "foodGaps": 37,
+          "foodHarvest": 16.735497430188232,
+          "foodDemand": 17.063749999999906,
+          "backlog": 4.440892098500626e-16,
+          "matured": 10.546800000000001,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.06544999999999786,
+            "fiber": 4.095299999999093
+          },
+          "soilN": 112.36517138909018
+        },
+        {
+          "year": 6,
+          "foodGaps": 88,
+          "foodHarvest": 19.68339743018864,
+          "foodDemand": 20.47650000000038,
+          "backlog": 4.440892098500626e-16,
+          "matured": 12.285899999999998,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.06544999999999815,
+            "fiber": 4.095299999999093
+          },
+          "soilN": 117.97582617817818
+        },
+        {
+          "year": 7,
+          "foodGaps": 95,
+          "foodHarvest": 23.030697430189107,
+          "foodDemand": 23.889250000000857,
+          "backlog": 4.440892098500626e-16,
+          "matured": 14.642099999999974,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.06544999999999833,
+            "fiber": 4.095299999999093
+          },
+          "soilN": 126.58156178707698
+        },
+        {
+          "year": 8,
+          "foodGaps": 95,
+          "foodHarvest": 26.443447430189583,
+          "foodDemand": 27.302000000001332,
+          "backlog": 4.440892098500626e-16,
+          "matured": 16.381199999999957,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.06544999999999818,
+            "fiber": 4.095299999999093
+          },
+          "soilN": 118.57771843683376
+        },
+        {
+          "year": 9,
+          "foodGaps": 95,
+          "foodHarvest": 29.856197430190058,
+          "foodDemand": 30.714750000001807,
+          "backlog": 4.440892098500626e-16,
+          "matured": 18.737399999999937,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.06544999999999769,
+            "fiber": 4.095299999999093
+          },
+          "soilN": 109.60750677649904
+        },
+        {
+          "year": 10,
+          "foodGaps": 129,
+          "foodHarvest": 32.96274484535509,
+          "foodDemand": 34.127500000001476,
+          "backlog": 4.440892098500626e-16,
+          "matured": 20.476499999999923,
+          "missed": 0.8050349999999986,
+          "activeStructure": 2.0476500000000004,
+          "materialStock": {
+            "food": 0.06544999999999761,
+            "fiber": 4.095299999999093
+          },
+          "soilN": 117.26064856112275
+        }
+      ],
+      "feasible": false
+    },
+    {
+      "schema": "sylva-settlement/v1",
+      "day": 4380,
+      "layout": "tuber",
+      "population": 25,
+      "scale": 0.25,
+      "pattern": "reference",
+      "events": [
+        {
+          "start": 810,
+          "mode": "drought"
+        },
+        {
+          "start": 1540,
+          "mode": "cold"
+        },
+        {
+          "start": 2270,
+          "mode": "heat"
+        },
+        {
+          "start": 3000,
+          "mode": "drought"
+        },
+        {
+          "start": 3730,
+          "mode": "heat"
+        }
+      ],
+      "foodGaps": 279,
+      "longestFoodGap": 96,
+      "foodService": 0.9253221681749167,
+      "totals": {
+        "construction": {
+          "requested": 5.1191249999999995,
+          "fulfilled": 5.119125,
+          "missed": 0,
+          "matured": 5.1191249999999995,
+          "onTime": 5.1191249999999995
+        },
+        "maintenance": {
+          "requested": 25.595624999999995,
+          "fulfilled": 25.595625000000208,
+          "missed": 2.01258750000001,
+          "matured": 25.595624999999995,
+          "onTime": 23.583037499999985
+        },
+        "replacement": {
+          "requested": 20.476500000000172,
+          "fulfilled": 20.476500000000172,
+          "missed": 0,
+          "matured": 20.476500000000172,
+          "onTime": 20.476500000000172
+        }
+      },
+      "matured": 51.19125000000017,
+      "missed": 2.01258750000001,
+      "pending": 0,
+      "overdue": 0,
+      "backlog": 7.993605777301127e-15,
+      "peakBacklog": 7.678687499999999,
+      "peakAge": 215,
+      "activeStructure": 5.119125000000001,
+      "commissioned": 5.119125,
+      "retired": 20.476500000000172,
+      "maintenanceStock": 5.1191249999999915,
+      "constructionTarget": 5.1191249999999995,
+      "peakStock": 10.990974999999942,
+      "minN": 0.16283559614130996,
+      "peakError": 3.751665644813329e-12,
+      "waterError": 2.8235945137566887e-8,
+      "years": [
+        {
+          "year": 1,
+          "foodGaps": 27,
+          "foodHarvest": 7.918749999999958,
+          "foodDemand": 8.531874999999953,
+          "backlog": 7.105427357601002e-15,
+          "matured": 7.678687499999999,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125,
+          "materialStock": {
+            "food": 1.9723805921856297e-15,
+            "fiber": 7.678687500001357
+          },
+          "soilN": 114.7220678481867
+        },
+        {
+          "year": 2,
+          "foodGaps": 96,
+          "foodHarvest": 14.83774999999987,
+          "foodDemand": 17.063749999999924,
+          "backlog": 7.105427357601002e-15,
+          "matured": 10.238249999999999,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125,
+          "materialStock": {
+            "food": 0.16362500000000244,
+            "fiber": 10.238250000000328
+          },
+          "soilN": 115.53519235837418
+        },
+        {
+          "year": 3,
+          "foodGaps": 96,
+          "foodHarvest": 23.369625000000323,
+          "foodDemand": 25.595625000000464,
+          "backlog": 7.965850201685498e-15,
+          "matured": 17.9169375,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": 0.16362500000000244,
+            "fiber": 10.23825000000024
+          },
+          "soilN": 105.79930062614247
+        },
+        {
+          "year": 4,
+          "foodGaps": 144,
+          "foodHarvest": 30.79150000000079,
+          "foodDemand": 34.127500000001,
+          "backlog": 7.993605777301127e-15,
+          "matured": 20.476499999999998,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": 0.16362500000000235,
+            "fiber": 10.238250000000278
+          },
+          "soilN": 112.43221343958703
+        },
+        {
+          "year": 5,
+          "foodGaps": 147,
+          "foodHarvest": 39.289250000001324,
+          "foodDemand": 42.65937500000154,
+          "backlog": 7.993605777301127e-15,
+          "matured": 26.366999999999997,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": 0.1636250000000012,
+            "fiber": 10.238250000000278
+          },
+          "soilN": 136.1917511075083
+        },
+        {
+          "year": 6,
+          "foodGaps": 181,
+          "foodHarvest": 47.086375000001816,
+          "foodDemand": 51.19125000000208,
+          "backlog": 7.993605777301127e-15,
+          "matured": 30.714750000000024,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": 0.16362499999999977,
+            "fiber": 10.238250000000278
+          },
+          "soilN": 115.66338864921603
+        },
+        {
+          "year": 7,
+          "foodGaps": 197,
+          "foodHarvest": 55.2684557359761,
+          "foodDemand": 59.72312500000262,
+          "backlog": 7.993605777301127e-15,
+          "matured": 36.60525000000007,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": -1.781561009828181e-15,
+            "fiber": 10.238250000000377
+          },
+          "soilN": 107.30727048871475
+        },
+        {
+          "year": 8,
+          "foodGaps": 266,
+          "foodHarvest": 62.187455735976535,
+          "foodDemand": 68.25500000000315,
+          "backlog": 7.993605777301127e-15,
+          "matured": 40.9530000000001,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": 0.16362499999999866,
+            "fiber": 10.238250000000356
+          },
+          "soilN": 114.87715191815222
+        },
+        {
+          "year": 9,
+          "foodGaps": 266,
+          "foodHarvest": 70.71933073597707,
+          "foodDemand": 76.78687500000369,
+          "backlog": 7.993605777301127e-15,
+          "matured": 46.843500000000134,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": 0.1636249999999987,
+            "fiber": 10.238250000000257
+          },
+          "soilN": 136.96948528395416
+        },
+        {
+          "year": 10,
+          "foodGaps": 279,
+          "foodHarvest": 78.94733073597759,
+          "foodDemand": 85.31875000000423,
+          "backlog": 7.993605777301127e-15,
+          "matured": 51.19125000000017,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": 0.1636249999999972,
+            "fiber": 10.238250000000278
+          },
+          "soilN": 115.79195087280424
+        }
+      ],
+      "feasible": false
+    },
+    {
+      "schema": "sylva-settlement/v1",
+      "day": 4380,
+      "layout": "tuber",
+      "population": 25,
+      "scale": 0.25,
+      "pattern": "shifted",
+      "events": [
+        {
+          "start": 900,
+          "mode": "heat"
+        },
+        {
+          "start": 1630,
+          "mode": "drought"
+        },
+        {
+          "start": 2360,
+          "mode": "cold"
+        },
+        {
+          "start": 3090,
+          "mode": "heat"
+        },
+        {
+          "start": 3820,
+          "mode": "drought"
+        }
+      ],
+      "foodGaps": 69,
+      "longestFoodGap": 29,
+      "foodService": 0.9819598363907321,
+      "totals": {
+        "construction": {
+          "requested": 5.1191249999999995,
+          "fulfilled": 5.119125,
+          "missed": 0,
+          "matured": 5.1191249999999995,
+          "onTime": 5.1191249999999995
+        },
+        "maintenance": {
+          "requested": 25.595624999999995,
+          "fulfilled": 25.59562500000021,
+          "missed": 2.01258750000001,
+          "matured": 25.595624999999995,
+          "onTime": 23.583037499999985
+        },
+        "replacement": {
+          "requested": 20.476500000000172,
+          "fulfilled": 20.476500000000172,
+          "missed": 0,
+          "matured": 20.476500000000172,
+          "onTime": 20.476500000000172
+        }
+      },
+      "matured": 51.19125000000017,
+      "missed": 2.01258750000001,
+      "pending": 0,
+      "overdue": 0,
+      "backlog": 7.993605777301127e-15,
+      "peakBacklog": 7.678687499999999,
+      "peakAge": 215,
+      "activeStructure": 5.119125000000001,
+      "commissioned": 5.119125,
+      "retired": 20.476500000000172,
+      "maintenanceStock": 5.1191249999999915,
+      "constructionTarget": 5.1191249999999995,
+      "peakStock": 10.4018750000003,
+      "minN": 0.2882609843746068,
+      "peakError": 4.206412995699793e-12,
+      "waterError": 2.8408749130903743e-8,
+      "years": [
+        {
+          "year": 1,
+          "foodGaps": 0,
+          "foodHarvest": 8.531874999999951,
+          "foodDemand": 8.531874999999953,
+          "backlog": 7.105427357601002e-15,
+          "matured": 7.678687499999999,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125,
+          "materialStock": {
+            "food": 0.16362500000000352,
+            "fiber": 7.678687500001263
+          },
+          "soilN": 126.22184364473391
+        },
+        {
+          "year": 2,
+          "foodGaps": 0,
+          "foodHarvest": 17.063749999999924,
+          "foodDemand": 17.063749999999924,
+          "backlog": 7.105427357601002e-15,
+          "matured": 10.238249999999999,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125,
+          "materialStock": {
+            "food": 0.16362500000000352,
+            "fiber": 10.238250000000296
+          },
+          "soilN": 113.7385795605777
+        },
+        {
+          "year": 3,
+          "foodGaps": 0,
+          "foodHarvest": 25.595625000000464,
+          "foodDemand": 25.595625000000464,
+          "backlog": 7.965850201685498e-15,
+          "matured": 17.9169375,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": 0.16362500000000352,
+            "fiber": 10.238250000000296
+          },
+          "soilN": 103.90049304304647
+        },
+        {
+          "year": 4,
+          "foodGaps": 25,
+          "foodHarvest": 33.56883579106275,
+          "foodDemand": 34.127500000001,
+          "backlog": 7.993605777301127e-15,
+          "matured": 20.476499999999998,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": 0.16362500000000374,
+            "fiber": 10.238250000000296
+          },
+          "soilN": 111.91658696109752
+        },
+        {
+          "year": 5,
+          "foodGaps": 25,
+          "foodHarvest": 42.10071079106329,
+          "foodDemand": 42.65937500000154,
+          "backlog": 7.993605777301127e-15,
+          "matured": 26.366999999999997,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": 0.1636250000000038,
+            "fiber": 10.238250000000296
+          },
+          "soilN": 107.20057934986424
+        },
+        {
+          "year": 6,
+          "foodGaps": 54,
+          "foodHarvest": 49.96071079106379,
+          "foodDemand": 51.19125000000208,
+          "backlog": 7.993605777301127e-15,
+          "matured": 30.714750000000024,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": 0.16362500000000388,
+            "fiber": 10.238250000000296
+          },
+          "soilN": 112.68756860012604
+        },
+        {
+          "year": 7,
+          "foodGaps": 54,
+          "foodHarvest": 58.49258579106433,
+          "foodDemand": 59.72312500000262,
+          "backlog": 7.993605777301127e-15,
+          "matured": 36.60525000000007,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": 0.16362500000000393,
+            "fiber": 10.238250000000296
+          },
+          "soilN": 121.99141874089243
+        },
+        {
+          "year": 8,
+          "foodGaps": 54,
+          "foodHarvest": 67.02446079106487,
+          "foodDemand": 68.25500000000315,
+          "backlog": 7.993605777301127e-15,
+          "matured": 40.9530000000001,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": 0.1636250000000039,
+            "fiber": 10.238250000000296
+          },
+          "soilN": 113.30679596601152
+        },
+        {
+          "year": 9,
+          "foodGaps": 54,
+          "foodHarvest": 75.55633579106541,
+          "foodDemand": 76.78687500000369,
+          "backlog": 7.993605777301127e-15,
+          "matured": 46.843500000000134,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": 0.1636250000000039,
+            "fiber": 10.238250000000296
+          },
+          "soilN": 103.83737966738094
+        },
+        {
+          "year": 10,
+          "foodGaps": 69,
+          "foodHarvest": 83.77958579106593,
+          "foodDemand": 85.31875000000423,
+          "backlog": 7.993605777301127e-15,
+          "matured": 51.19125000000017,
+          "missed": 2.01258750000001,
+          "activeStructure": 5.119125000000001,
+          "materialStock": {
+            "food": 0.16362500000000388,
+            "fiber": 10.238250000000296
+          },
+          "soilN": 111.93768404882202
+        }
+      ],
+      "feasible": false
+    }
+  ]
+}
