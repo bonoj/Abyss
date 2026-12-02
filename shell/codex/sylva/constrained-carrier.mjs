@@ -1,5 +1,5 @@
 // Bounded source queue, one round trip at a time, no bypass.
-export function createConstrainedCarrier({capacity=.004,queueLimit=4,speed=3,destination={x:-.5,z:-.5},selection='nearest',onHarvest=null}={}){
+export function createConstrainedCarrier({capacity=.004,queueLimit=4,speed=3,destination={x:-.5,z:-.5},selection='nearest',onHarvest=null,sourceAccess=null,onAccess=null}={}){
  if(!Number.isFinite(capacity)||capacity<0||!Number.isInteger(queueLimit)||queueLimit<1||!Number.isFinite(speed)||speed<=0||!['nearest','round-robin','near-rest','near-reserve'].includes(selection))throw Error('configuration');
  const pending=[],recent=[];let available=0,stock=0,peak=0,peakWaiting=0,peakTravel=0,delivered=0,extracted=0,trips=0,arrived=0,busyDays=0,saturatedDays=0,blockedDays=0,planned=[],cursor=0,rr=-1,day=0;
  const lastHarvest=new Map();
@@ -8,7 +8,7 @@ export function createConstrainedCarrier({capacity=.004,queueLimit=4,speed=3,des
  day=d;planned=[];cursor=0;const amounts=plots.map(()=>0),slots=queueLimit-pending.length;
  if(need>1e-12&&slots<=0)saturatedDays++;
  if(need<=1e-12||capacity===0||slots<=0){if(need>1e-12)blockedDays++;return amounts;}
- const order=plots.map((p,i)=>({p,i})).filter(({i})=>caps[i]>1e-12);
+ const order=plots.map((p,i)=>({p,i})).filter(({p,i})=>{if(caps[i]<=1e-12)return false;if(sourceAccess&&!sourceAccess(p,d)){if(onAccess)onAccess({source:p.id,day:d,available:caps[i]});return false;}return true;});
  const duration=p=>Math.max(1,Math.ceil(2*distance(p)/speed));
  const score=p=>selection==='near-rest'?duration(p)+2*Math.max(0,1-(d-(lastHarvest.get(p.id)??-10000))/14):duration(p)+2*(1-Math.min(1,p.tissue/.32));
  order.sort((a,b)=>selection==='nearest'?distance(a.p)-distance(b.p)||a.p.id-b.p.id:selection==='round-robin'?(a.p.id<=rr?1:0)-(b.p.id<=rr?1:0)||a.p.id-b.p.id:score(a.p)-score(b.p)||distance(a.p)-distance(b.p)||a.p.id-b.p.id);
