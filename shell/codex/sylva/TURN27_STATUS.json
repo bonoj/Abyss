@@ -1,1 +1,38 @@
-{}
+{
+  "schema": "sylva-completion-campaign/v1",
+  "turn": 27,
+  "state": "specified",
+  "authorization": "awaiting next human turn",
+  "createdUTC": "2026-12-02T15:53:42.194Z",
+  "stages": [
+    {
+      "id": 1,
+      "title": "Conserved plural transport kernel",
+      "state": "pending"
+    },
+    {
+      "id": 2,
+      "title": "Matched fleet matrix",
+      "state": "pending"
+    },
+    {
+      "id": 3,
+      "title": "Independent challenge",
+      "state": "pending"
+    },
+    {
+      "id": 4,
+      "title": "Visible plural settlement",
+      "state": "pending"
+    },
+    {
+      "id": 5,
+      "title": "Closure and evaluation",
+      "state": "pending"
+    }
+  ],
+  "checkpoints": [],
+  "artifacts": [],
+  "firstWitness": null,
+  "closure": null
+}
