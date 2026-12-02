@@ -1,1 +1,1590 @@
-{}
+{
+  "schema": "sylva-renewal/v1",
+  "days": 4380,
+  "results": [
+    {
+      "day": 4380,
+      "layout": "current",
+      "population": 1,
+      "pattern": "reference",
+      "lead": 0,
+      "foodGaps": 0,
+      "structureGapDays": 158,
+      "structureDeficit": 4.938412874999987,
+      "active": 0.20476500000000053,
+      "staged": 0,
+      "maint": 0.20476499999999997,
+      "peakStaged": 0,
+      "target": 0.204765,
+      "commissioned": 0.20476500000000003,
+      "firstCommissioned": 902,
+      "backlog": -1.0842021724855044e-19,
+      "matured": 2.022054375000007,
+      "missed": 0.0037166250000002263,
+      "totals": {
+        "construction": {
+          "requested": 0.204765,
+          "fulfilled": 0.20476500000000003,
+          "matured": 0.204765,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 1.0238250000000002,
+          "fulfilled": 1.0238250000000058,
+          "matured": 0.9982293750000003,
+          "missed": 0.0037166250000002263
+        },
+        "replacement": {
+          "requested": 0.8190600000000063,
+          "fulfilled": 0.8190600000000011,
+          "matured": 0.8190600000000063,
+          "missed": 0
+        }
+      },
+      "minN": 0.17718121879547286,
+      "peakError": 5.115907697472721e-13,
+      "waterError": 2.8235945137566887e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "current",
+      "population": 1,
+      "pattern": "reference",
+      "lead": 90,
+      "foodGaps": 0,
+      "structureGapDays": 0,
+      "structureDeficit": 0,
+      "active": 0.20476500000000003,
+      "staged": 0,
+      "maint": 0.20476499999999984,
+      "peakStaged": 0.06732000000000003,
+      "target": 0.204765,
+      "commissioned": 0.20476500000000003,
+      "firstCommissioned": 902,
+      "backlog": 0.022440000000000182,
+      "matured": 2.022054375000007,
+      "missed": 0.0037166250000002263,
+      "totals": {
+        "construction": {
+          "requested": 0.204765,
+          "fulfilled": 0.20476500000000003,
+          "matured": 0.204765,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 1.0238250000000002,
+          "fulfilled": 1.0238250000000062,
+          "matured": 0.9982293750000003,
+          "missed": 0.0037166250000002263
+        },
+        "replacement": {
+          "requested": 0.8415000000000069,
+          "fulfilled": 0.8190600000000067,
+          "matured": 0.8190600000000067,
+          "missed": 0
+        }
+      },
+      "minN": 0.17718121879547286,
+      "peakError": 4.547473508864641e-13,
+      "waterError": 2.8235945137566887e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "current",
+      "population": 1,
+      "pattern": "reference",
+      "lead": 180,
+      "foodGaps": 0,
+      "structureGapDays": 0,
+      "structureDeficit": 0,
+      "active": 0.20476500000000003,
+      "staged": 0.05518837499999996,
+      "maint": 0.2047649999999999,
+      "peakStaged": 0.06865237500000002,
+      "target": 0.204765,
+      "commissioned": 0.20476500000000003,
+      "firstCommissioned": 902,
+      "backlog": 0.14957662500000063,
+      "matured": 2.022054375000007,
+      "missed": 0.0037166250000002263,
+      "totals": {
+        "construction": {
+          "requested": 0.204765,
+          "fulfilled": 0.20476500000000003,
+          "matured": 0.204765,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 1.0238250000000002,
+          "fulfilled": 1.0238250000000062,
+          "matured": 0.9982293750000003,
+          "missed": 0.0037166250000002263
+        },
+        "replacement": {
+          "requested": 1.023825000000008,
+          "fulfilled": 0.8742483749999908,
+          "matured": 0.8190600000000067,
+          "missed": 0
+        }
+      },
+      "minN": 0.17718121879547286,
+      "peakError": 5.115907697472721e-13,
+      "waterError": 2.8235945137566887e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "current",
+      "population": 1,
+      "pattern": "shifted",
+      "lead": 0,
+      "foodGaps": 0,
+      "structureGapDays": 158,
+      "structureDeficit": 4.938412874999997,
+      "active": 0.20476500000000003,
+      "staged": 0,
+      "maint": 0.20476499999999984,
+      "peakStaged": 0,
+      "target": 0.204765,
+      "commissioned": 0.20476500000000003,
+      "firstCommissioned": 902,
+      "backlog": 0,
+      "matured": 2.022054375000007,
+      "missed": 0.0037166250000002263,
+      "totals": {
+        "construction": {
+          "requested": 0.204765,
+          "fulfilled": 0.20476500000000003,
+          "matured": 0.204765,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 1.0238250000000002,
+          "fulfilled": 1.0238250000000062,
+          "matured": 0.9982293750000003,
+          "missed": 0.0037166250000002263
+        },
+        "replacement": {
+          "requested": 0.8190600000000063,
+          "fulfilled": 0.8190600000000063,
+          "matured": 0.8190600000000063,
+          "missed": 0
+        }
+      },
+      "minN": 0.2935309036666294,
+      "peakError": 4.547473508864641e-13,
+      "waterError": 2.8408749130903743e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "current",
+      "population": 1,
+      "pattern": "shifted",
+      "lead": 90,
+      "foodGaps": 0,
+      "structureGapDays": 0,
+      "structureDeficit": 0,
+      "active": 0.20476500000000003,
+      "staged": 0,
+      "maint": 0.20476499999999984,
+      "peakStaged": 0.06732000000000003,
+      "target": 0.204765,
+      "commissioned": 0.20476500000000003,
+      "firstCommissioned": 902,
+      "backlog": 0.022440000000000182,
+      "matured": 2.022054375000007,
+      "missed": 0.0037166250000002263,
+      "totals": {
+        "construction": {
+          "requested": 0.204765,
+          "fulfilled": 0.20476500000000003,
+          "matured": 0.204765,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 1.0238250000000002,
+          "fulfilled": 1.0238250000000062,
+          "matured": 0.9982293750000003,
+          "missed": 0.0037166250000002263
+        },
+        "replacement": {
+          "requested": 0.8415000000000069,
+          "fulfilled": 0.8190600000000067,
+          "matured": 0.8190600000000067,
+          "missed": 0
+        }
+      },
+      "minN": 0.2935309036666294,
+      "peakError": 5.684341886080801e-13,
+      "waterError": 2.8408749130903743e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "current",
+      "population": 1,
+      "pattern": "shifted",
+      "lead": 180,
+      "foodGaps": 0,
+      "structureGapDays": 0,
+      "structureDeficit": 0,
+      "active": 0.20476500000000003,
+      "staged": 0.05518837499999996,
+      "maint": 0.2047649999999999,
+      "peakStaged": 0.06865237500000002,
+      "target": 0.204765,
+      "commissioned": 0.20476500000000003,
+      "firstCommissioned": 902,
+      "backlog": 0.14957662500000063,
+      "matured": 2.022054375000007,
+      "missed": 0.0037166250000002263,
+      "totals": {
+        "construction": {
+          "requested": 0.204765,
+          "fulfilled": 0.20476500000000003,
+          "matured": 0.204765,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 1.0238250000000002,
+          "fulfilled": 1.0238250000000062,
+          "matured": 0.9982293750000003,
+          "missed": 0.0037166250000002263
+        },
+        "replacement": {
+          "requested": 1.023825000000008,
+          "fulfilled": 0.8742483749999908,
+          "matured": 0.8190600000000067,
+          "missed": 0
+        }
+      },
+      "minN": 0.2935309036666294,
+      "peakError": 5.115907697472721e-13,
+      "waterError": 2.8408749130903743e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "current",
+      "population": 5,
+      "pattern": "reference",
+      "lead": 0,
+      "foodGaps": 221,
+      "structureGapDays": 158,
+      "structureDeficit": 24.69206437500003,
+      "active": 1.023825,
+      "staged": 0,
+      "maint": 1.0238250000000009,
+      "peakStaged": 0,
+      "target": 1.023825,
+      "commissioned": 1.023825,
+      "firstCommissioned": 902,
+      "backlog": 1.1102230246251565e-16,
+      "matured": 10.11027187499996,
+      "missed": 0.018583124999999673,
+      "totals": {
+        "construction": {
+          "requested": 1.023825,
+          "fulfilled": 1.023825,
+          "matured": 1.023825,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 5.119125,
+          "fulfilled": 5.1191249999999435,
+          "matured": 4.991146875,
+          "missed": 0.018583124999999673
+        },
+        "replacement": {
+          "requested": 4.09529999999996,
+          "fulfilled": 4.09529999999996,
+          "matured": 4.09529999999996,
+          "missed": 0
+        }
+      },
+      "minN": 0.17614386906388538,
+      "peakError": 1.3642420526593924e-12,
+      "waterError": 2.8235945137566887e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "current",
+      "population": 5,
+      "pattern": "reference",
+      "lead": 90,
+      "foodGaps": 221,
+      "structureGapDays": 0,
+      "structureDeficit": 0,
+      "active": 1.023825,
+      "staged": -1.6653345369377348e-16,
+      "maint": 1.0238249999999998,
+      "peakStaged": 0.33659999999999995,
+      "target": 1.023825,
+      "commissioned": 1.023825,
+      "firstCommissioned": 902,
+      "backlog": 0.11219999999999997,
+      "matured": 10.11027187499996,
+      "missed": 0.018583125000000783,
+      "totals": {
+        "construction": {
+          "requested": 1.023825,
+          "fulfilled": 1.023825,
+          "matured": 1.023825,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 5.119125,
+          "fulfilled": 5.1191249999999515,
+          "matured": 4.991146875,
+          "missed": 0.018583125000000783
+        },
+        "replacement": {
+          "requested": 4.207499999999958,
+          "fulfilled": 4.095299999999996,
+          "matured": 4.09529999999996,
+          "missed": 0
+        }
+      },
+      "minN": 0.17614386906388538,
+      "peakError": 1.4210854715202004e-12,
+      "waterError": 2.8235945137566887e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "current",
+      "population": 5,
+      "pattern": "reference",
+      "lead": 180,
+      "foodGaps": 221,
+      "structureGapDays": 0,
+      "structureDeficit": 0,
+      "active": 1.023825,
+      "staged": 0.2759418749999995,
+      "maint": 1.0238250000000004,
+      "peakStaged": 0.34326187499999994,
+      "target": 1.023825,
+      "commissioned": 1.023825,
+      "firstCommissioned": 902,
+      "backlog": 0.7478831249999998,
+      "matured": 10.11027187499996,
+      "missed": 0.01858312500000045,
+      "totals": {
+        "construction": {
+          "requested": 1.023825,
+          "fulfilled": 1.023825,
+          "matured": 1.023825,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 5.119125,
+          "fulfilled": 5.119124999999945,
+          "matured": 4.991146875,
+          "missed": 0.01858312500000045
+        },
+        "replacement": {
+          "requested": 5.11912499999994,
+          "fulfilled": 4.37124187499997,
+          "matured": 4.09529999999996,
+          "missed": 0
+        }
+      },
+      "minN": 0.17614386906388538,
+      "peakError": 1.5916157281026244e-12,
+      "waterError": 2.8235945137566887e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "current",
+      "population": 5,
+      "pattern": "shifted",
+      "lead": 0,
+      "foodGaps": 27,
+      "structureGapDays": 158,
+      "structureDeficit": 24.69206437500004,
+      "active": 1.0238249999999998,
+      "staged": 0,
+      "maint": 1.0238250000000007,
+      "peakStaged": 0,
+      "target": 1.023825,
+      "commissioned": 1.023825,
+      "firstCommissioned": 902,
+      "backlog": 1.3877787807814457e-16,
+      "matured": 10.11027187499996,
+      "missed": 0.018583124999999423,
+      "totals": {
+        "construction": {
+          "requested": 1.023825,
+          "fulfilled": 1.023825,
+          "matured": 1.023825,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 5.119125,
+          "fulfilled": 5.119124999999944,
+          "matured": 4.991146875,
+          "missed": 0.018583124999999423
+        },
+        "replacement": {
+          "requested": 4.09529999999996,
+          "fulfilled": 4.09529999999996,
+          "matured": 4.09529999999996,
+          "missed": 0
+        }
+      },
+      "minN": 0.2929726537124128,
+      "peakError": 1.4779288903810084e-12,
+      "waterError": 2.8408749130903743e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "current",
+      "population": 5,
+      "pattern": "shifted",
+      "lead": 90,
+      "foodGaps": 27,
+      "structureGapDays": 0,
+      "structureDeficit": 0,
+      "active": 1.023825,
+      "staged": -1.6653345369377348e-16,
+      "maint": 1.0238250000000002,
+      "peakStaged": 0.33659999999999984,
+      "target": 1.023825,
+      "commissioned": 1.023825,
+      "firstCommissioned": 902,
+      "backlog": 0.11219999999999997,
+      "matured": 10.11027187499996,
+      "missed": 0.018583124999999423,
+      "totals": {
+        "construction": {
+          "requested": 1.023825,
+          "fulfilled": 1.023825,
+          "matured": 1.023825,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 5.119125,
+          "fulfilled": 5.1191249999999435,
+          "matured": 4.991146875,
+          "missed": 0.018583124999999423
+        },
+        "replacement": {
+          "requested": 4.207499999999958,
+          "fulfilled": 4.095299999999974,
+          "matured": 4.09529999999996,
+          "missed": 0
+        }
+      },
+      "minN": 0.2929726537124128,
+      "peakError": 1.5347723092418164e-12,
+      "waterError": 2.8408749130903743e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "current",
+      "population": 5,
+      "pattern": "shifted",
+      "lead": 180,
+      "foodGaps": 27,
+      "structureGapDays": 0,
+      "structureDeficit": 0,
+      "active": 1.023825,
+      "staged": 0.2759418749999988,
+      "maint": 1.0238250000000007,
+      "peakStaged": 0.3432618749999998,
+      "target": 1.023825,
+      "commissioned": 1.023825,
+      "firstCommissioned": 902,
+      "backlog": 0.7478831249999998,
+      "matured": 10.11027187499996,
+      "missed": 0.018583124999999423,
+      "totals": {
+        "construction": {
+          "requested": 1.023825,
+          "fulfilled": 1.023825,
+          "matured": 1.023825,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 5.119125,
+          "fulfilled": 5.119124999999947,
+          "matured": 4.991146875,
+          "missed": 0.018583124999999423
+        },
+        "replacement": {
+          "requested": 5.11912499999994,
+          "fulfilled": 4.371241874999994,
+          "matured": 4.09529999999996,
+          "missed": 0
+        }
+      },
+      "minN": 0.2929726537124128,
+      "peakError": 1.6484591469634324e-12,
+      "waterError": 2.8408749130903743e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "current",
+      "population": 25,
+      "pattern": "reference",
+      "lead": 0,
+      "foodGaps": 1185,
+      "structureGapDays": 158,
+      "structureDeficit": 123.46032187499726,
+      "active": 5.119125000000027,
+      "staged": 0,
+      "maint": 5.11912499999999,
+      "peakStaged": 0,
+      "target": 5.1191249999999995,
+      "commissioned": 5.119125,
+      "firstCommissioned": 902,
+      "backlog": 2.4424906541753444e-15,
+      "matured": 50.55135937500016,
+      "missed": 0.0929156250000087,
+      "totals": {
+        "construction": {
+          "requested": 5.1191249999999995,
+          "fulfilled": 5.119125,
+          "matured": 5.1191249999999995,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 25.595624999999988,
+          "fulfilled": 25.595625000000183,
+          "matured": 24.955734374999988,
+          "missed": 0.0929156250000087
+        },
+        "replacement": {
+          "requested": 20.47650000000017,
+          "fulfilled": 20.476500000000183,
+          "matured": 20.47650000000017,
+          "missed": 0
+        }
+      },
+      "minN": 0.16793941911688043,
+      "peakError": 2.2168933355715126e-12,
+      "waterError": 2.8235945137566887e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "current",
+      "population": 25,
+      "pattern": "reference",
+      "lead": 90,
+      "foodGaps": 1185,
+      "structureGapDays": 0,
+      "structureDeficit": 0,
+      "active": 5.119125,
+      "staged": 0,
+      "maint": 5.119124999999991,
+      "peakStaged": 1.6830000000000007,
+      "target": 5.1191249999999995,
+      "commissioned": 5.119125,
+      "firstCommissioned": 902,
+      "backlog": 0.5610000000000095,
+      "matured": 50.55135937500016,
+      "missed": 0.0929156250000087,
+      "totals": {
+        "construction": {
+          "requested": 5.1191249999999995,
+          "fulfilled": 5.119125,
+          "matured": 5.1191249999999995,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 25.595624999999988,
+          "fulfilled": 25.595625000000187,
+          "matured": 24.955734374999988,
+          "missed": 0.0929156250000087
+        },
+        "replacement": {
+          "requested": 21.03750000000018,
+          "fulfilled": 20.476500000000172,
+          "matured": 20.476500000000172,
+          "missed": 0
+        }
+      },
+      "minN": 0.16793941911688043,
+      "peakError": 3.296918293926865e-12,
+      "waterError": 2.8235945137566887e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "current",
+      "population": 25,
+      "pattern": "reference",
+      "lead": 180,
+      "foodGaps": 1185,
+      "structureGapDays": 0,
+      "structureDeficit": 0,
+      "active": 5.119125,
+      "staged": 1.379709374999996,
+      "maint": 5.119124999999994,
+      "peakStaged": 1.7163093749999998,
+      "target": 5.1191249999999995,
+      "commissioned": 5.119125,
+      "firstCommissioned": 902,
+      "backlog": 3.739415625000029,
+      "matured": 50.55135937500016,
+      "missed": 0.0929156250000087,
+      "totals": {
+        "construction": {
+          "requested": 5.1191249999999995,
+          "fulfilled": 5.119125,
+          "matured": 5.1191249999999995,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 25.595624999999988,
+          "fulfilled": 25.595625000000183,
+          "matured": 24.955734374999988,
+          "missed": 0.0929156250000087
+        },
+        "replacement": {
+          "requested": 25.595625000000243,
+          "fulfilled": 21.85620937500019,
+          "matured": 20.476500000000172,
+          "missed": 0
+        }
+      },
+      "minN": 0.16793941911688043,
+      "peakError": 8.526512829121202e-12,
+      "waterError": 2.8235945137566887e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "current",
+      "population": 25,
+      "pattern": "shifted",
+      "lead": 0,
+      "foodGaps": 869,
+      "structureGapDays": 158,
+      "structureDeficit": 123.46032187499726,
+      "active": 5.119125000000027,
+      "staged": 0,
+      "maint": 5.11912499999999,
+      "peakStaged": 0,
+      "target": 5.1191249999999995,
+      "commissioned": 5.119125,
+      "firstCommissioned": 902,
+      "backlog": 3.552713678800501e-15,
+      "matured": 50.55135937500016,
+      "missed": 0.0929156250000087,
+      "totals": {
+        "construction": {
+          "requested": 5.1191249999999995,
+          "fulfilled": 5.119125,
+          "matured": 5.1191249999999995,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 25.595624999999988,
+          "fulfilled": 25.59562500000019,
+          "matured": 24.955734374999988,
+          "missed": 0.0929156250000087
+        },
+        "replacement": {
+          "requested": 20.47650000000017,
+          "fulfilled": 20.476500000000183,
+          "matured": 20.47650000000017,
+          "missed": 0
+        }
+      },
+      "minN": 0.28990259433593807,
+      "peakError": 2.3874235921539366e-12,
+      "waterError": 2.8408749130903743e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "current",
+      "population": 25,
+      "pattern": "shifted",
+      "lead": 90,
+      "foodGaps": 869,
+      "structureGapDays": 0,
+      "structureDeficit": 0,
+      "active": 5.119125,
+      "staged": 0,
+      "maint": 5.119124999999991,
+      "peakStaged": 1.6830000000000007,
+      "target": 5.1191249999999995,
+      "commissioned": 5.119125,
+      "firstCommissioned": 902,
+      "backlog": 0.5610000000000105,
+      "matured": 50.55135937500016,
+      "missed": 0.0929156250000087,
+      "totals": {
+        "construction": {
+          "requested": 5.1191249999999995,
+          "fulfilled": 5.119125,
+          "matured": 5.1191249999999995,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 25.595624999999988,
+          "fulfilled": 25.595625000000187,
+          "matured": 24.955734374999988,
+          "missed": 0.0929156250000087
+        },
+        "replacement": {
+          "requested": 21.03750000000018,
+          "fulfilled": 20.476500000000172,
+          "matured": 20.476500000000172,
+          "missed": 0
+        }
+      },
+      "minN": 0.28990259433593807,
+      "peakError": 5.002220859751105e-12,
+      "waterError": 2.8408749130903743e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "current",
+      "population": 25,
+      "pattern": "shifted",
+      "lead": 180,
+      "foodGaps": 869,
+      "structureGapDays": 0,
+      "structureDeficit": 0,
+      "active": 5.119125,
+      "staged": 1.379709374999996,
+      "maint": 5.119124999999994,
+      "peakStaged": 1.7163093749999998,
+      "target": 5.1191249999999995,
+      "commissioned": 5.119125,
+      "firstCommissioned": 902,
+      "backlog": 3.7394156250000297,
+      "matured": 50.55135937500016,
+      "missed": 0.0929156250000087,
+      "totals": {
+        "construction": {
+          "requested": 5.1191249999999995,
+          "fulfilled": 5.119125,
+          "matured": 5.1191249999999995,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 25.595624999999988,
+          "fulfilled": 25.595625000000187,
+          "matured": 24.955734374999988,
+          "missed": 0.0929156250000087
+        },
+        "replacement": {
+          "requested": 25.595625000000243,
+          "fulfilled": 21.85620937500019,
+          "matured": 20.476500000000172,
+          "missed": 0
+        }
+      },
+      "minN": 0.28990259433593807,
+      "peakError": 8.469669410260394e-12,
+      "waterError": 2.8408749130903743e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "tuber",
+      "population": 1,
+      "pattern": "reference",
+      "lead": 0,
+      "foodGaps": 0,
+      "structureGapDays": 158,
+      "structureDeficit": 4.938412874999987,
+      "active": 0.20476500000000053,
+      "staged": 0,
+      "maint": 0.20476499999999997,
+      "peakStaged": 0,
+      "target": 0.204765,
+      "commissioned": 0.20476500000000003,
+      "firstCommissioned": 902,
+      "backlog": -1.0842021724855044e-19,
+      "matured": 2.022054375000007,
+      "missed": 0.0037166250000002263,
+      "totals": {
+        "construction": {
+          "requested": 0.204765,
+          "fulfilled": 0.20476500000000003,
+          "matured": 0.204765,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 1.0238250000000002,
+          "fulfilled": 1.0238250000000058,
+          "matured": 0.9982293750000003,
+          "missed": 0.0037166250000002263
+        },
+        "replacement": {
+          "requested": 0.8190600000000063,
+          "fulfilled": 0.8190600000000011,
+          "matured": 0.8190600000000063,
+          "missed": 0
+        }
+      },
+      "minN": 0.17702864699244317,
+      "peakError": 1.8758328224066645e-12,
+      "waterError": 2.8235945137566887e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "tuber",
+      "population": 1,
+      "pattern": "reference",
+      "lead": 90,
+      "foodGaps": 0,
+      "structureGapDays": 0,
+      "structureDeficit": 0,
+      "active": 0.20476500000000003,
+      "staged": 0,
+      "maint": 0.20476499999999984,
+      "peakStaged": 0.06732000000000003,
+      "target": 0.204765,
+      "commissioned": 0.20476500000000003,
+      "firstCommissioned": 902,
+      "backlog": 0.022440000000000182,
+      "matured": 2.022054375000007,
+      "missed": 0.0037166250000002263,
+      "totals": {
+        "construction": {
+          "requested": 0.204765,
+          "fulfilled": 0.20476500000000003,
+          "matured": 0.204765,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 1.0238250000000002,
+          "fulfilled": 1.0238250000000062,
+          "matured": 0.9982293750000003,
+          "missed": 0.0037166250000002263
+        },
+        "replacement": {
+          "requested": 0.8415000000000069,
+          "fulfilled": 0.8190600000000067,
+          "matured": 0.8190600000000067,
+          "missed": 0
+        }
+      },
+      "minN": 0.17702864699244317,
+      "peakError": 1.8758328224066645e-12,
+      "waterError": 2.8235945137566887e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "tuber",
+      "population": 1,
+      "pattern": "reference",
+      "lead": 180,
+      "foodGaps": 0,
+      "structureGapDays": 0,
+      "structureDeficit": 0,
+      "active": 0.20476500000000003,
+      "staged": 0.05518837499999996,
+      "maint": 0.2047649999999999,
+      "peakStaged": 0.06865237500000002,
+      "target": 0.204765,
+      "commissioned": 0.20476500000000003,
+      "firstCommissioned": 902,
+      "backlog": 0.14957662500000063,
+      "matured": 2.022054375000007,
+      "missed": 0.0037166250000002263,
+      "totals": {
+        "construction": {
+          "requested": 0.204765,
+          "fulfilled": 0.20476500000000003,
+          "matured": 0.204765,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 1.0238250000000002,
+          "fulfilled": 1.0238250000000062,
+          "matured": 0.9982293750000003,
+          "missed": 0.0037166250000002263
+        },
+        "replacement": {
+          "requested": 1.023825000000008,
+          "fulfilled": 0.8742483749999908,
+          "matured": 0.8190600000000067,
+          "missed": 0
+        }
+      },
+      "minN": 0.17702864699244317,
+      "peakError": 1.9326762412674725e-12,
+      "waterError": 2.8235945137566887e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "tuber",
+      "population": 1,
+      "pattern": "shifted",
+      "lead": 0,
+      "foodGaps": 0,
+      "structureGapDays": 158,
+      "structureDeficit": 4.938412874999997,
+      "active": 0.20476500000000003,
+      "staged": 0,
+      "maint": 0.20476499999999984,
+      "peakStaged": 0,
+      "target": 0.204765,
+      "commissioned": 0.20476500000000003,
+      "firstCommissioned": 902,
+      "backlog": 0,
+      "matured": 2.022054375000007,
+      "missed": 0.0037166250000002263,
+      "totals": {
+        "construction": {
+          "requested": 0.204765,
+          "fulfilled": 0.20476500000000003,
+          "matured": 0.204765,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 1.0238250000000002,
+          "fulfilled": 1.0238250000000062,
+          "matured": 0.9982293750000003,
+          "missed": 0.0037166250000002263
+        },
+        "replacement": {
+          "requested": 0.8190600000000063,
+          "fulfilled": 0.8190600000000063,
+          "matured": 0.8190600000000063,
+          "missed": 0
+        }
+      },
+      "minN": 0.29346818431624494,
+      "peakError": 1.9895196601282805e-12,
+      "waterError": 2.8408749130903743e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "tuber",
+      "population": 1,
+      "pattern": "shifted",
+      "lead": 90,
+      "foodGaps": 0,
+      "structureGapDays": 0,
+      "structureDeficit": 0,
+      "active": 0.20476500000000003,
+      "staged": 0,
+      "maint": 0.20476499999999984,
+      "peakStaged": 0.06732000000000003,
+      "target": 0.204765,
+      "commissioned": 0.20476500000000003,
+      "firstCommissioned": 902,
+      "backlog": 0.022440000000000182,
+      "matured": 2.022054375000007,
+      "missed": 0.0037166250000002263,
+      "totals": {
+        "construction": {
+          "requested": 0.204765,
+          "fulfilled": 0.20476500000000003,
+          "matured": 0.204765,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 1.0238250000000002,
+          "fulfilled": 1.0238250000000062,
+          "matured": 0.9982293750000003,
+          "missed": 0.0037166250000002263
+        },
+        "replacement": {
+          "requested": 0.8415000000000069,
+          "fulfilled": 0.8190600000000067,
+          "matured": 0.8190600000000067,
+          "missed": 0
+        }
+      },
+      "minN": 0.29346818431624494,
+      "peakError": 1.9895196601282805e-12,
+      "waterError": 2.8408749130903743e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "tuber",
+      "population": 1,
+      "pattern": "shifted",
+      "lead": 180,
+      "foodGaps": 0,
+      "structureGapDays": 0,
+      "structureDeficit": 0,
+      "active": 0.20476500000000003,
+      "staged": 0.05518837499999996,
+      "maint": 0.2047649999999999,
+      "peakStaged": 0.06865237500000002,
+      "target": 0.204765,
+      "commissioned": 0.20476500000000003,
+      "firstCommissioned": 902,
+      "backlog": 0.14957662500000063,
+      "matured": 2.022054375000007,
+      "missed": 0.0037166250000002263,
+      "totals": {
+        "construction": {
+          "requested": 0.204765,
+          "fulfilled": 0.20476500000000003,
+          "matured": 0.204765,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 1.0238250000000002,
+          "fulfilled": 1.0238250000000062,
+          "matured": 0.9982293750000003,
+          "missed": 0.0037166250000002263
+        },
+        "replacement": {
+          "requested": 1.023825000000008,
+          "fulfilled": 0.8742483749999908,
+          "matured": 0.8190600000000067,
+          "missed": 0
+        }
+      },
+      "minN": 0.29346818431624494,
+      "peakError": 1.9895196601282805e-12,
+      "waterError": 2.8408749130903743e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "tuber",
+      "population": 5,
+      "pattern": "reference",
+      "lead": 0,
+      "foodGaps": 204,
+      "structureGapDays": 158,
+      "structureDeficit": 24.69206437500003,
+      "active": 1.023825,
+      "staged": 0,
+      "maint": 1.0238250000000009,
+      "peakStaged": 0,
+      "target": 1.023825,
+      "commissioned": 1.023825,
+      "firstCommissioned": 902,
+      "backlog": 1.1102230246251565e-16,
+      "matured": 10.11027187499996,
+      "missed": 0.018583124999999673,
+      "totals": {
+        "construction": {
+          "requested": 1.023825,
+          "fulfilled": 1.023825,
+          "matured": 1.023825,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 5.119125,
+          "fulfilled": 5.1191249999999435,
+          "matured": 4.991146875,
+          "missed": 0.018583124999999673
+        },
+        "replacement": {
+          "requested": 4.09529999999996,
+          "fulfilled": 4.09529999999996,
+          "matured": 4.09529999999996,
+          "missed": 0
+        }
+      },
+      "minN": 0.17501582200715257,
+      "peakError": 9.663381206337363e-13,
+      "waterError": 2.8235945137566887e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "tuber",
+      "population": 5,
+      "pattern": "reference",
+      "lead": 90,
+      "foodGaps": 204,
+      "structureGapDays": 0,
+      "structureDeficit": 0,
+      "active": 1.023825,
+      "staged": -1.6653345369377348e-16,
+      "maint": 1.0238249999999998,
+      "peakStaged": 0.33659999999999995,
+      "target": 1.023825,
+      "commissioned": 1.023825,
+      "firstCommissioned": 902,
+      "backlog": 0.11219999999999997,
+      "matured": 10.11027187499996,
+      "missed": 0.018583125000000783,
+      "totals": {
+        "construction": {
+          "requested": 1.023825,
+          "fulfilled": 1.023825,
+          "matured": 1.023825,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 5.119125,
+          "fulfilled": 5.1191249999999515,
+          "matured": 4.991146875,
+          "missed": 0.018583125000000783
+        },
+        "replacement": {
+          "requested": 4.207499999999958,
+          "fulfilled": 4.095299999999996,
+          "matured": 4.09529999999996,
+          "missed": 0
+        }
+      },
+      "minN": 0.17501582200715257,
+      "peakError": 9.094947017729282e-13,
+      "waterError": 2.8235945137566887e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "tuber",
+      "population": 5,
+      "pattern": "reference",
+      "lead": 180,
+      "foodGaps": 204,
+      "structureGapDays": 0,
+      "structureDeficit": 0,
+      "active": 1.023825,
+      "staged": 0.2759418749999995,
+      "maint": 1.0238250000000004,
+      "peakStaged": 0.34326187499999994,
+      "target": 1.023825,
+      "commissioned": 1.023825,
+      "firstCommissioned": 902,
+      "backlog": 0.7478831249999998,
+      "matured": 10.11027187499996,
+      "missed": 0.01858312500000045,
+      "totals": {
+        "construction": {
+          "requested": 1.023825,
+          "fulfilled": 1.023825,
+          "matured": 1.023825,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 5.119125,
+          "fulfilled": 5.119124999999945,
+          "matured": 4.991146875,
+          "missed": 0.01858312500000045
+        },
+        "replacement": {
+          "requested": 5.11912499999994,
+          "fulfilled": 4.37124187499997,
+          "matured": 4.09529999999996,
+          "missed": 0
+        }
+      },
+      "minN": 0.17501582200715257,
+      "peakError": 9.094947017729282e-13,
+      "waterError": 2.8235945137566887e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "tuber",
+      "population": 5,
+      "pattern": "shifted",
+      "lead": 0,
+      "foodGaps": 26,
+      "structureGapDays": 158,
+      "structureDeficit": 24.69206437500004,
+      "active": 1.0238249999999998,
+      "staged": 0,
+      "maint": 1.0238250000000007,
+      "peakStaged": 0,
+      "target": 1.023825,
+      "commissioned": 1.023825,
+      "firstCommissioned": 902,
+      "backlog": 1.3877787807814457e-16,
+      "matured": 10.11027187499996,
+      "missed": 0.018583124999999423,
+      "totals": {
+        "construction": {
+          "requested": 1.023825,
+          "fulfilled": 1.023825,
+          "matured": 1.023825,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 5.119125,
+          "fulfilled": 5.119124999999944,
+          "matured": 4.991146875,
+          "missed": 0.018583124999999423
+        },
+        "replacement": {
+          "requested": 4.09529999999996,
+          "fulfilled": 4.09529999999996,
+          "matured": 4.09529999999996,
+          "missed": 0
+        }
+      },
+      "minN": 0.2925819333001285,
+      "peakError": 1.2505552149377763e-12,
+      "waterError": 2.8408749130903743e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "tuber",
+      "population": 5,
+      "pattern": "shifted",
+      "lead": 90,
+      "foodGaps": 26,
+      "structureGapDays": 0,
+      "structureDeficit": 0,
+      "active": 1.023825,
+      "staged": -1.6653345369377348e-16,
+      "maint": 1.0238250000000002,
+      "peakStaged": 0.33659999999999984,
+      "target": 1.023825,
+      "commissioned": 1.023825,
+      "firstCommissioned": 902,
+      "backlog": 0.11219999999999997,
+      "matured": 10.11027187499996,
+      "missed": 0.018583124999999423,
+      "totals": {
+        "construction": {
+          "requested": 1.023825,
+          "fulfilled": 1.023825,
+          "matured": 1.023825,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 5.119125,
+          "fulfilled": 5.1191249999999435,
+          "matured": 4.991146875,
+          "missed": 0.018583124999999423
+        },
+        "replacement": {
+          "requested": 4.207499999999958,
+          "fulfilled": 4.095299999999974,
+          "matured": 4.09529999999996,
+          "missed": 0
+        }
+      },
+      "minN": 0.2925819333001285,
+      "peakError": 1.2505552149377763e-12,
+      "waterError": 2.8408749130903743e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "tuber",
+      "population": 5,
+      "pattern": "shifted",
+      "lead": 180,
+      "foodGaps": 26,
+      "structureGapDays": 0,
+      "structureDeficit": 0,
+      "active": 1.023825,
+      "staged": 0.2759418749999988,
+      "maint": 1.0238250000000007,
+      "peakStaged": 0.3432618749999998,
+      "target": 1.023825,
+      "commissioned": 1.023825,
+      "firstCommissioned": 902,
+      "backlog": 0.7478831249999998,
+      "matured": 10.11027187499996,
+      "missed": 0.018583124999999423,
+      "totals": {
+        "construction": {
+          "requested": 1.023825,
+          "fulfilled": 1.023825,
+          "matured": 1.023825,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 5.119125,
+          "fulfilled": 5.119124999999947,
+          "matured": 4.991146875,
+          "missed": 0.018583124999999423
+        },
+        "replacement": {
+          "requested": 5.11912499999994,
+          "fulfilled": 4.371241874999994,
+          "matured": 4.09529999999996,
+          "missed": 0
+        }
+      },
+      "minN": 0.2925819333001285,
+      "peakError": 1.1937117960769683e-12,
+      "waterError": 2.8408749130903743e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "tuber",
+      "population": 25,
+      "pattern": "reference",
+      "lead": 0,
+      "foodGaps": 279,
+      "structureGapDays": 158,
+      "structureDeficit": 123.46032187499726,
+      "active": 5.119125000000027,
+      "staged": 0,
+      "maint": 5.11912499999999,
+      "peakStaged": 0,
+      "target": 5.1191249999999995,
+      "commissioned": 5.119125,
+      "firstCommissioned": 902,
+      "backlog": 2.4424906541753444e-15,
+      "matured": 50.55135937500016,
+      "missed": 0.0929156250000087,
+      "totals": {
+        "construction": {
+          "requested": 5.1191249999999995,
+          "fulfilled": 5.119125,
+          "matured": 5.1191249999999995,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 25.595624999999988,
+          "fulfilled": 25.595625000000183,
+          "matured": 24.955734374999988,
+          "missed": 0.0929156250000087
+        },
+        "replacement": {
+          "requested": 20.47650000000017,
+          "fulfilled": 20.476500000000183,
+          "matured": 20.47650000000017,
+          "missed": 0
+        }
+      },
+      "minN": 0.16283559614130996,
+      "peakError": 1.8758328224066645e-12,
+      "waterError": 2.8235945137566887e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "tuber",
+      "population": 25,
+      "pattern": "reference",
+      "lead": 90,
+      "foodGaps": 279,
+      "structureGapDays": 0,
+      "structureDeficit": 0,
+      "active": 5.119125,
+      "staged": 0,
+      "maint": 5.119124999999991,
+      "peakStaged": 1.6830000000000007,
+      "target": 5.1191249999999995,
+      "commissioned": 5.119125,
+      "firstCommissioned": 902,
+      "backlog": 0.5610000000000095,
+      "matured": 50.55135937500016,
+      "missed": 0.0929156250000087,
+      "totals": {
+        "construction": {
+          "requested": 5.1191249999999995,
+          "fulfilled": 5.119125,
+          "matured": 5.1191249999999995,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 25.595624999999988,
+          "fulfilled": 25.595625000000187,
+          "matured": 24.955734374999988,
+          "missed": 0.0929156250000087
+        },
+        "replacement": {
+          "requested": 21.03750000000018,
+          "fulfilled": 20.476500000000172,
+          "matured": 20.476500000000172,
+          "missed": 0
+        }
+      },
+      "minN": 0.16283559614130996,
+      "peakError": 2.8990143619012088e-12,
+      "waterError": 2.8235945137566887e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "tuber",
+      "population": 25,
+      "pattern": "reference",
+      "lead": 180,
+      "foodGaps": 279,
+      "structureGapDays": 0,
+      "structureDeficit": 0,
+      "active": 5.119125,
+      "staged": 1.379709374999996,
+      "maint": 5.119124999999994,
+      "peakStaged": 1.7163093749999998,
+      "target": 5.1191249999999995,
+      "commissioned": 5.119125,
+      "firstCommissioned": 902,
+      "backlog": 3.739415625000029,
+      "matured": 50.55135937500016,
+      "missed": 0.0929156250000087,
+      "totals": {
+        "construction": {
+          "requested": 5.1191249999999995,
+          "fulfilled": 5.119125,
+          "matured": 5.1191249999999995,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 25.595624999999988,
+          "fulfilled": 25.595625000000183,
+          "matured": 24.955734374999988,
+          "missed": 0.0929156250000087
+        },
+        "replacement": {
+          "requested": 25.595625000000243,
+          "fulfilled": 21.85620937500019,
+          "matured": 20.476500000000172,
+          "missed": 0
+        }
+      },
+      "minN": 0.16283559614130996,
+      "peakError": 8.242295734817162e-12,
+      "waterError": 2.8235945137566887e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "tuber",
+      "population": 25,
+      "pattern": "shifted",
+      "lead": 0,
+      "foodGaps": 69,
+      "structureGapDays": 158,
+      "structureDeficit": 123.46032187499726,
+      "active": 5.119125000000027,
+      "staged": 0,
+      "maint": 5.11912499999999,
+      "peakStaged": 0,
+      "target": 5.1191249999999995,
+      "commissioned": 5.119125,
+      "firstCommissioned": 902,
+      "backlog": 3.552713678800501e-15,
+      "matured": 50.55135937500016,
+      "missed": 0.0929156250000087,
+      "totals": {
+        "construction": {
+          "requested": 5.1191249999999995,
+          "fulfilled": 5.119125,
+          "matured": 5.1191249999999995,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 25.595624999999988,
+          "fulfilled": 25.59562500000019,
+          "matured": 24.955734374999988,
+          "missed": 0.0929156250000087
+        },
+        "replacement": {
+          "requested": 20.47650000000017,
+          "fulfilled": 20.476500000000183,
+          "matured": 20.47650000000017,
+          "missed": 0
+        }
+      },
+      "minN": 0.2882609843746068,
+      "peakError": 1.9326762412674725e-12,
+      "waterError": 2.8408749130903743e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "tuber",
+      "population": 25,
+      "pattern": "shifted",
+      "lead": 90,
+      "foodGaps": 69,
+      "structureGapDays": 0,
+      "structureDeficit": 0,
+      "active": 5.119125,
+      "staged": 0,
+      "maint": 5.119124999999991,
+      "peakStaged": 1.6830000000000007,
+      "target": 5.1191249999999995,
+      "commissioned": 5.119125,
+      "firstCommissioned": 902,
+      "backlog": 0.5610000000000105,
+      "matured": 50.55135937500016,
+      "missed": 0.0929156250000087,
+      "totals": {
+        "construction": {
+          "requested": 5.1191249999999995,
+          "fulfilled": 5.119125,
+          "matured": 5.1191249999999995,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 25.595624999999988,
+          "fulfilled": 25.595625000000187,
+          "matured": 24.955734374999988,
+          "missed": 0.0929156250000087
+        },
+        "replacement": {
+          "requested": 21.03750000000018,
+          "fulfilled": 20.476500000000172,
+          "matured": 20.476500000000172,
+          "missed": 0
+        }
+      },
+      "minN": 0.2882609843746068,
+      "peakError": 4.604316927725449e-12,
+      "waterError": 2.8408749130903743e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "tuber",
+      "population": 25,
+      "pattern": "shifted",
+      "lead": 180,
+      "foodGaps": 69,
+      "structureGapDays": 0,
+      "structureDeficit": 0,
+      "active": 5.119125,
+      "staged": 1.379709374999996,
+      "maint": 5.119124999999994,
+      "peakStaged": 1.7163093749999998,
+      "target": 5.1191249999999995,
+      "commissioned": 5.119125,
+      "firstCommissioned": 902,
+      "backlog": 3.7394156250000297,
+      "matured": 50.55135937500016,
+      "missed": 0.0929156250000087,
+      "totals": {
+        "construction": {
+          "requested": 5.1191249999999995,
+          "fulfilled": 5.119125,
+          "matured": 5.1191249999999995,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 25.595624999999988,
+          "fulfilled": 25.595625000000187,
+          "matured": 24.955734374999988,
+          "missed": 0.0929156250000087
+        },
+        "replacement": {
+          "requested": 25.595625000000243,
+          "fulfilled": 21.85620937500019,
+          "matured": 20.476500000000172,
+          "missed": 0
+        }
+      },
+      "minN": 0.2882609843746068,
+      "peakError": 8.128608897095546e-12,
+      "waterError": 2.8408749130903743e-8,
+      "feasible": false
+    }
+  ]
+}
