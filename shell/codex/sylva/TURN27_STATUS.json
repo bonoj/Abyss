@@ -1,35 +1,42 @@
 {
   "schema": "sylva-completion-campaign/v1",
   "turn": 27,
-  "state": "running",
+  "state": "retired",
   "authorization": "Human arrow, all five stages",
   "createdUTC": "2026-12-02T15:53:42.194Z",
   "stages": [
     {
       "id": 1,
       "title": "Conserved plural transport kernel",
-      "state": "running",
-      "startedUTC": "2026-12-02T16:01:26.134Z"
+      "state": "retired",
+      "startedUTC": "2026-12-02T16:01:26.134Z",
+      "previousState": "running",
+      "supersededBy": "Ordinary turn 27, fleet-v1.json"
     },
     {
       "id": 2,
       "title": "Matched fleet matrix",
-      "state": "pending"
+      "state": "retired",
+      "previousState": "pending",
+      "supersededBy": "Ordinary turn 27, fleet-v1.json"
     },
     {
       "id": 3,
       "title": "Independent challenge",
-      "state": "pending"
+      "state": "retired",
+      "previousState": "pending"
     },
     {
       "id": 4,
       "title": "Visible plural settlement",
-      "state": "pending"
+      "state": "retired",
+      "previousState": "pending"
     },
     {
       "id": 5,
       "title": "Closure and evaluation",
-      "state": "pending"
+      "state": "retired",
+      "previousState": "pending"
     }
   ],
   "checkpoints": [
@@ -37,14 +44,36 @@
       "utc": "2026-12-02T16:01:26.134Z",
       "stage": 1,
       "event": "begin"
+    },
+    {
+      "utc": "2026-12-02T16:34:39.724Z",
+      "event": "retired by human direction; ordinary scientific turn closed"
     }
   ],
-  "artifacts": [],
+  "artifacts": [
+    {
+      "path": "fleet-v1.json",
+      "commit": "b26f0482f52147a273c152c71a634734278e252c",
+      "scope": "ordinary turn, not bundled pilot"
+    }
+  ],
   "firstWitness": {
     "utc": "2026-12-02T16:01:26.134Z",
     "effort": null,
     "mode": null,
     "note": "First durable clock witness after cold-boot reads"
   },
-  "closure": null
+  "closure": {
+    "kind": "retired",
+    "utc": "2026-12-02T16:34:39.724Z",
+    "ordinaryTurn": 27
+  },
+  "retiredUTC": "2026-12-02T16:34:39.724Z",
+  "retirement": {
+    "reason": "Human retired completion-driven aside after two premature responses; restored ordinary Sylva cadence.",
+    "pilotAcceptedStages": 0,
+    "ordinaryTurn": 27,
+    "ordinaryEvidence": "fleet-v1.json",
+    "note": "Scientific stages 1–2 were addressed independently in the ordinary turn; do not treat as completion of original five-stage campaign. Stages 3–5 not executed as part of the retired pilot."
+  }
 }
