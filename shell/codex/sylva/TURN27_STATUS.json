@@ -1,14 +1,15 @@
 {
   "schema": "sylva-completion-campaign/v1",
   "turn": 27,
-  "state": "specified",
-  "authorization": "awaiting next human turn",
+  "state": "running",
+  "authorization": "Human arrow, all five stages",
   "createdUTC": "2026-12-02T15:53:42.194Z",
   "stages": [
     {
       "id": 1,
       "title": "Conserved plural transport kernel",
-      "state": "pending"
+      "state": "running",
+      "startedUTC": "2026-12-02T16:01:26.134Z"
     },
     {
       "id": 2,
@@ -31,8 +32,19 @@
       "state": "pending"
     }
   ],
-  "checkpoints": [],
+  "checkpoints": [
+    {
+      "utc": "2026-12-02T16:01:26.134Z",
+      "stage": 1,
+      "event": "begin"
+    }
+  ],
   "artifacts": [],
-  "firstWitness": null,
+  "firstWitness": {
+    "utc": "2026-12-02T16:01:26.134Z",
+    "effort": null,
+    "mode": null,
+    "note": "First durable clock witness after cold-boot reads"
+  },
   "closure": null
 }
