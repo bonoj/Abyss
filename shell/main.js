@@ -9,7 +9,8 @@ const selection=new URLSearchParams(location.search).get('world');
 const europa=selection==='europa';
 const strand=selection==='strand';
 const sylva=selection==='sylva';
-const world=sylva?createSylva():strand?createStrand():europa?createEuropa():createEntropy();
+const settlement=sylva&&new URLSearchParams(location.search).get('settlement')==='1';
+const world=sylva?createSylva({settlement}):strand?createStrand():europa?createEuropa():createEntropy();
 globalThis.Athanor.mount(sylva?'sylva':strand?'strand':europa?'europa':'entropy',world);
 world.attachView(globalThis.Athanor.view());
 
@@ -69,6 +70,10 @@ if(europa){
 }
 
 if(sylva){
+ const toggle=document.createElement('button');toggle.type='button';toggle.textContent=settlement?'🌿':'⌂';toggle.title=settlement?'Return to baseline Sylva':'Open experimental settlement';toggle.setAttribute('aria-label',toggle.title);
+ toggle.onclick=()=>{const u=new URL(location.href);if(settlement)u.searchParams.delete('settlement');else u.searchParams.set('settlement','1');location.href=u.href;};document.querySelector('#buttons')?.prepend(toggle);
+}
+if(sylva&&!settlement){
  const climate=document.createElement('button');climate.type='button';climate.textContent='☀';climate.title='Cycle Sylva climate: normal / drought / cold / heat';
  const modes=['normal','drought','cold','heat'];let i=0;
  climate.onclick=()=>{i=(i+1)%modes.length;world.setClimate(modes[i]);climate.textContent=['☀','Drought','Cold','Heat'][i]};document.querySelector('#buttons')?.prepend(climate);
