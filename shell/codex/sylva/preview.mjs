@@ -32,3 +32,18 @@ export function causalProjection(s,clock=s.day){
  }
  return {clock:now,phase,position,cargo,eventId:e?.id??null,reserved:Math.max(0,t.stock),delivered:t.delivered,queued:t.pending-(e?1:0),fulfilled:Object.values(s.totals).reduce((a,v)=>a+v.fulfilled,0),bypass:Math.max(0,Object.values(s.totals).reduce((a,v)=>a+v.fulfilled,0)-t.delivered)};
 }
+
+// All extracted batches are represented exactly once: source stock until pickup,
+// then cargo until the scheduled delivery boundary. No physical pool is added.
+export function constrainedProjection(s,pending,site,clock=s.day){
+ const t=s.transit,now=Math.max(s.day,Math.min(s.day+1,clock));
+ const e=pending.find(e=>e.depart<=now&&now<e.arrival);
+ let position={x:site.x,z:site.z},phase=pending.length?'waiting':'idle',cargo=0;
+ if(e){const u=(now-e.depart)/(e.arrival-e.depart),f=u<.5?u*2:(1-u)*2;
+ position={x:e.destination.x+(e.sourcePosition.x-e.destination.x)*f,z:e.destination.z+(e.sourcePosition.z-e.destination.z)*f};
+ phase=u<.5?'collect':'carry';cargo=phase==='carry'?e.quantity:0;}
+ const sourceBatches=pending.filter(p=>p.id!==e?.id||phase==='collect').map(p=>({id:p.id,source:p.source,position:{...p.sourcePosition},quantity:p.quantity}));
+ const sourceMass=sourceBatches.reduce((a,b)=>a+b.quantity,0);
+ if(Math.abs(sourceMass+cargo-t.stock)>1e-8)throw Error('projection transport balance');
+ return {clock:now,phase,position,cargo,eventId:e?.id??null,sourceBatches,sourceMass,reserved:t.stock,extracted:t.extracted,delivered:t.delivered,queued:t.pending,queueLimit:t.queueLimit,trips:t.arrived,blockedDays:t.blockedDays,fulfilled:Object.values(s.totals).reduce((a,v)=>a+v.fulfilled,0)};
+}
