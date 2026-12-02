@@ -1,1 +1,489 @@
-{}
+{
+  "schema": "sylva-fleet-index/v1",
+  "daysPerCase": 4380,
+  "uniqueCases": 40,
+  "uniqueZeroFiberBaselines": 2,
+  "executedBaselineInstances": 4,
+  "uniqueScenarioDays": 175200,
+  "baselineDays": 8760,
+  "replayCases": 40,
+  "replayExact": true,
+  "historicalControls": 8,
+  "shards": [
+    {
+      "file": "fleet-reference-a-v1.json",
+      "blob": "d4726c5ed2bb4b16fe07e60072f052f9e01c429d",
+      "cases": 8,
+      "replayExact": true
+    },
+    {
+      "file": "fleet-shifted-a-v1.json",
+      "blob": "6e70dc09db4112f967682894af112c3dc690dd4e",
+      "cases": 8,
+      "replayExact": true
+    },
+    {
+      "file": "fleet-reference-b-v1.json",
+      "blob": "a76c80025f8840c44a9baa8cd47ecc019b46e9ae",
+      "cases": 12,
+      "replayExact": true
+    },
+    {
+      "file": "fleet-shifted-b-v1.json",
+      "blob": "bb96630631ea0c5806a505865e524509148e346f",
+      "cases": 12,
+      "replayExact": true
+    }
+  ],
+  "sourceBlobs": {
+    "materials.mjs": "0681fca509a65f81dd5d6909fd18d748a360dea8",
+    "nutrients.mjs": "5914e7c26bf84c957f3cd5e1766fc5d05348c6ea",
+    "hydrology.mjs": "4e96539822d23060762cc8e5a0e7f39ee5dcef31",
+    "ecology.mjs": "976b25fc986e5a793bffa9bee528f4e565d65e2c",
+    "tissues.mjs": "ca4569de9685bbef2df121a339c99a033c189955",
+    "atlas-fixture.mjs": "630313e3dffecffb198aad3ee8d449ab6f6371ab",
+    "pantry.mjs": "f03e3cbc4a4745d7433832ad162c79f2b6b74065",
+    "stewardship.mjs": "3dd9dbfa5d7c6bc0d18c6fd1ca7bd7e1a81712e8",
+    "constrained-carrier.mjs": "268170dc8e9dbf35a55c53db6f45d8f8a0a4577a",
+    "constrained-settlement.mjs": "7082285777f2e8fcf841670409d5b0ed67c887cb",
+    "fleet-trial.mjs": "84dc20991758eed92c702185e0f13bdbd46a8b33"
+  },
+  "summary": [
+    {
+      "fleetSize": 1,
+      "queueLimit": 4,
+      "cases": 8,
+      "worstGapDays": 52,
+      "worstMissed": 0.10616925000000046,
+      "worstFoodGaps": 0,
+      "commissionDays": [
+        903,
+        903
+      ]
+    },
+    {
+      "fleetSize": 2,
+      "queueLimit": 4,
+      "cases": 8,
+      "worstGapDays": 0,
+      "worstMissed": 0.005960625000000228,
+      "worstFoodGaps": 0,
+      "commissionDays": [
+        903,
+        903
+      ]
+    },
+    {
+      "fleetSize": 2,
+      "queueLimit": 8,
+      "cases": 8,
+      "worstGapDays": 0,
+      "worstMissed": 0.005960625000000228,
+      "worstFoodGaps": 0,
+      "commissionDays": [
+        903,
+        903
+      ]
+    },
+    {
+      "fleetSize": 3,
+      "queueLimit": 4,
+      "cases": 8,
+      "worstGapDays": 0,
+      "worstMissed": 0.005960625000000228,
+      "worstFoodGaps": 0,
+      "commissionDays": [
+        903,
+        903
+      ]
+    },
+    {
+      "fleetSize": 3,
+      "queueLimit": 12,
+      "cases": 8,
+      "worstGapDays": 0,
+      "worstMissed": 0.005960625000000228,
+      "worstFoodGaps": 0,
+      "commissionDays": [
+        903,
+        903
+      ]
+    }
+  ],
+  "ecological": [
+    {
+      "pattern": "reference",
+      "policy": "nearest",
+      "tissueDeficit": 464.89942320241244,
+      "structureDeficit": 34.78530647222981,
+      "uniqueSources": 2,
+      "topShare": 0.9067808219178083,
+      "minimumUsedTissue": 0.02609934948816091,
+      "minimumUsedStructure": 0.22005634297071128,
+      "busyDays": [
+        929,
+        86
+      ],
+      "windowHarvest": 0.19088025000000006,
+      "preAdmitted": 1
+    },
+    {
+      "pattern": "reference",
+      "policy": "near-reserve",
+      "tissueDeficit": 305.6666989776613,
+      "structureDeficit": 127.83710172243197,
+      "uniqueSources": 9,
+      "topShare": 0.4506849315068583,
+      "minimumUsedTissue": 0.1701687301477253,
+      "minimumUsedStructure": 0.21087544528619961,
+      "busyDays": [
+        930,
+        104
+      ],
+      "windowHarvest": 0.19088025000000006,
+      "preAdmitted": 1
+    },
+    {
+      "pattern": "shifted",
+      "policy": "nearest",
+      "tissueDeficit": 302.64381004877373,
+      "structureDeficit": 64.0434973884812,
+      "uniqueSources": 2,
+      "topShare": 0.9067808219178083,
+      "minimumUsedTissue": 0.1271079371130253,
+      "minimumUsedStructure": 0.275697704952413,
+      "busyDays": [
+        929,
+        86
+      ],
+      "windowHarvest": 0.19088025000000006,
+      "preAdmitted": 1
+    },
+    {
+      "pattern": "shifted",
+      "policy": "near-reserve",
+      "tissueDeficit": 150.38955975383735,
+      "structureDeficit": 183.2676397473748,
+      "uniqueSources": 6,
+      "topShare": 0.4552739726027488,
+      "minimumUsedTissue": 0.24429117036609474,
+      "minimumUsedStructure": 0.276052018582738,
+      "busyDays": [
+        929,
+        86
+      ],
+      "windowHarvest": 0.19088025000000006,
+      "preAdmitted": 1
+    }
+  ],
+  "peakNutrientError": 2.0463630789890885e-12,
+  "peakWaterError": 2.8408749130903743e-8,
+  "allClosedHarvestZero": true,
+  "fixture": {
+    "schedule": [
+      {
+        "id": 0,
+        "source": 0,
+        "sourcePosition": {
+          "x": 1.5,
+          "z": 0
+        },
+        "destination": {
+          "x": 0,
+          "z": 0
+        },
+        "quantity": 0.004,
+        "harvestDay": 1,
+        "depart": 1,
+        "arrival": 2,
+        "parts": [
+          {
+            "quantity": 0.004,
+            "requestId": 0
+          }
+        ],
+        "carrierId": 0
+      },
+      {
+        "id": 1,
+        "source": 1,
+        "sourcePosition": {
+          "x": 1.5,
+          "z": 0
+        },
+        "destination": {
+          "x": 0,
+          "z": 0
+        },
+        "quantity": 0.004,
+        "harvestDay": 1,
+        "depart": 1,
+        "arrival": 2,
+        "parts": [
+          {
+            "quantity": 0.004,
+            "requestId": 1
+          }
+        ],
+        "carrierId": 1
+      },
+      {
+        "id": 2,
+        "source": 2,
+        "sourcePosition": {
+          "x": 1.5,
+          "z": 0
+        },
+        "destination": {
+          "x": 0,
+          "z": 0
+        },
+        "quantity": 0.004,
+        "harvestDay": 1,
+        "depart": 1,
+        "arrival": 2,
+        "parts": [
+          {
+            "quantity": 0.004,
+            "requestId": 2
+          }
+        ],
+        "carrierId": 2
+      },
+      {
+        "id": 3,
+        "source": 3,
+        "sourcePosition": {
+          "x": 1.5,
+          "z": 0
+        },
+        "destination": {
+          "x": 0,
+          "z": 0
+        },
+        "quantity": 0.004,
+        "harvestDay": 1,
+        "depart": 2,
+        "arrival": 3,
+        "parts": [
+          {
+            "quantity": 0.004,
+            "requestId": 3
+          }
+        ],
+        "carrierId": 0
+      }
+    ],
+    "initial": {
+      "capacity": 0.004,
+      "queueLimit": 4,
+      "speed": 3,
+      "selection": "nearest",
+      "stock": 0.016,
+      "waiting": 0.004,
+      "travel": 0.012,
+      "peak": 0.016,
+      "peakWaiting": 0.004,
+      "peakTravel": 0.012,
+      "extracted": 0.016,
+      "delivered": 0,
+      "trips": 4,
+      "arrived": 0,
+      "pending": 4,
+      "busyDays": 4,
+      "saturatedDays": 0,
+      "blockedDays": 1,
+      "recent": [],
+      "active": {
+        "id": 0,
+        "source": 0,
+        "sourcePosition": {
+          "x": 1.5,
+          "z": 0
+        },
+        "destination": {
+          "x": 0,
+          "z": 0
+        },
+        "quantity": 0.004,
+        "harvestDay": 1,
+        "depart": 1,
+        "arrival": 2,
+        "parts": [
+          {
+            "quantity": 0.004,
+            "requestId": 0
+          }
+        ],
+        "carrierId": 0
+      }
+    },
+    "final": {
+      "capacity": 0.004,
+      "queueLimit": 4,
+      "speed": 3,
+      "selection": "nearest",
+      "stock": 0,
+      "waiting": 0,
+      "travel": 0,
+      "peak": 0.016,
+      "peakWaiting": 0.004,
+      "peakTravel": 0.012,
+      "extracted": 0.016,
+      "delivered": 0.016,
+      "trips": 4,
+      "arrived": 4,
+      "pending": 0,
+      "busyDays": 4,
+      "saturatedDays": 1,
+      "blockedDays": 3,
+      "recent": [
+        {
+          "id": 0,
+          "source": 0,
+          "sourcePosition": {
+            "x": 1.5,
+            "z": 0
+          },
+          "destination": {
+            "x": 0,
+            "z": 0
+          },
+          "quantity": 0.004,
+          "harvestDay": 1,
+          "depart": 1,
+          "arrival": 2,
+          "parts": [
+            {
+              "quantity": 0.004,
+              "requestId": 0
+            }
+          ],
+          "carrierId": 0
+        },
+        {
+          "id": 1,
+          "source": 1,
+          "sourcePosition": {
+            "x": 1.5,
+            "z": 0
+          },
+          "destination": {
+            "x": 0,
+            "z": 0
+          },
+          "quantity": 0.004,
+          "harvestDay": 1,
+          "depart": 1,
+          "arrival": 2,
+          "parts": [
+            {
+              "quantity": 0.004,
+              "requestId": 1
+            }
+          ],
+          "carrierId": 1
+        },
+        {
+          "id": 2,
+          "source": 2,
+          "sourcePosition": {
+            "x": 1.5,
+            "z": 0
+          },
+          "destination": {
+            "x": 0,
+            "z": 0
+          },
+          "quantity": 0.004,
+          "harvestDay": 1,
+          "depart": 1,
+          "arrival": 2,
+          "parts": [
+            {
+              "quantity": 0.004,
+              "requestId": 2
+            }
+          ],
+          "carrierId": 2
+        },
+        {
+          "id": 3,
+          "source": 3,
+          "sourcePosition": {
+            "x": 1.5,
+            "z": 0
+          },
+          "destination": {
+            "x": 0,
+            "z": 0
+          },
+          "quantity": 0.004,
+          "harvestDay": 1,
+          "depart": 2,
+          "arrival": 3,
+          "parts": [
+            {
+              "quantity": 0.004,
+              "requestId": 3
+            }
+          ],
+          "carrierId": 0
+        }
+      ],
+      "active": null
+    },
+    "lanes": [
+      {
+        "id": 0,
+        "extracted": 0.008,
+        "delivered": 0.008,
+        "trips": 2,
+        "arrived": 2,
+        "busyDays": 2,
+        "idleDays": 1,
+        "waiting": 0,
+        "travel": 0,
+        "pending": 0,
+        "sources": {
+          "0": 0.004,
+          "3": 0.004
+        }
+      },
+      {
+        "id": 1,
+        "extracted": 0.004,
+        "delivered": 0.004,
+        "trips": 1,
+        "arrived": 1,
+        "busyDays": 1,
+        "idleDays": 2,
+        "waiting": 0,
+        "travel": 0,
+        "pending": 0,
+        "sources": {
+          "1": 0.004
+        }
+      },
+      {
+        "id": 2,
+        "extracted": 0.004,
+        "delivered": 0.004,
+        "trips": 1,
+        "arrived": 1,
+        "busyDays": 1,
+        "idleDays": 2,
+        "waiting": 0,
+        "travel": 0,
+        "pending": 0,
+        "sources": {
+          "2": 0.004
+        }
+      }
+    ],
+    "zero": true
+  },
+  "replay": {
+    "method": "Load exact committed source; remove module import/export declarations to execute the dependency-ordered pure modules in one JS closure; compare JSON.stringify report to committed bytes. Node ESM equivalent: import fleetTrial and fleetFixtures from ./fleet-trial.mjs; read local-resilience-v1.json and each shard; call fleetTrial(pattern, [[1,4],[2,4]], legacy) for A, fleetTrial(pattern, [[2,8],[3,4],[3,12]]) for B. Compare serialized outputs."
+  }
+}
