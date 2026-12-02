@@ -37,3 +37,9 @@ Future controlled comparison only if the human voluntarily chooses: normal use, 
 Integration-to-pre-close interval 1681 seconds. Regression execution and recovery occurred in this interval; tool durations and foreground timestamps are unavailable. No causal attribution. Prior turn timings cannot be reconstructed from adjacent Chronicle timestamps because inter-turn idle time is unknown.
 
 Protocol established 2026-12-02T13:35:21.770Z; next ecological turn remains 19.
+
+## Follow-up observation and completion-driven pilot — 2026-12-02T15:54:54.218Z
+
+Human reports multiple aged-thread turns whose writes were already persisted before visible response completion or notification; turn 26 README/Chronicle were approximately 22 minutes old when checked. Independent readback confirmed turn 26 was closed at 15:03:13 UTC (first witness 14:54:19 UTC; 534.127 seconds to pre-close). Model's claim of interrupted closure was incorrect. Exact display time, notification state, client lifecycle and server completion state remain unknown. This supports investigating a separate reporting/synchronization failure rather than conflating all observed delays with ongoing execution.
+
+Turn 27 is a fresh-thread completion-driven pilot: see [TURN27_CAMPAIGN.md](TURN27_CAMPAIGN.md). Track stage-level UTC witnesses, unique verified cases and simulated days, replay and retry counts, stage outcomes, artifact identities, and whether one authorization satisfied the complete specification. This is a naturally bounded workload, not a 30-minute timer. No artificial delays, background promises or usage-limit circumvention. Compare observed productive work and execution interval to the historical turns, with fresh-thread and workload confounds explicit. Record app-reported timing only if volunteered.
