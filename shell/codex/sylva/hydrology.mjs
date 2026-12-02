@@ -1,5 +1,5 @@
 // Conservative, dimensionless soil/surface-water network. No extra rain for any guild.
-export function createHydrology(plots,{routing=true,facilitation=true,sedgeRetention=true,understoryRetention=true,spacing=1.55}={}){
+export function createHydrology(plots,{routing=true,facilitation=true,sedgeRetention=true,understoryRetention=true,spacing=1.55,onFlux=null}={}){
  const n=plots.length, neighbors=plots.map((p,i)=>plots.map((q,j)=>({j,d:Math.hypot(p.x-q.x,p.z-q.z)})).filter(q=>q.j!==i&&q.d<=spacing).map(q=>q.j));
  const surface=new Float64Array(n),delta=new Float64Array(n);
  const sum=()=>plots.reduce((a,p,i)=>a+p.water+surface[i],0);
@@ -18,7 +18,7 @@ export function createHydrology(plots,{routing=true,facilitation=true,sedgeReten
    const overflow=Math.max(0,surface[i]-(.025+.45*r));
    surface[i]-=overflow;
    const downhill=routing?neighbors[i].filter(j=>plots[j].elevation<p.elevation-1e-6):[];
-   if(downhill.length){const weights=downhill.map(j=>p.elevation-plots[j].elevation),w=weights.reduce((a,b)=>a+b,0);downhill.forEach((j,k)=>delta[j]+=overflow*weights[k]/w);transfer+=overflow;}else outflow+=overflow;
+   if(downhill.length){const weights=downhill.map(j=>p.elevation-plots[j].elevation),w=weights.reduce((a,b)=>a+b,0);downhill.forEach((j,k)=>{const f=overflow*weights[k]/w;delta[j]+=f;if(onFlux)onFlux(i,j,f);});transfer+=overflow;}else {outflow+=overflow;if(onFlux)onFlux(i,-1,overflow);}
   }
   for(let i=0;i<n;i++)surface[i]+=delta[i];
   // Symmetric soil moisture equalization; simultaneous fluxes, bounded by stock.
@@ -26,7 +26,7 @@ export function createHydrology(plots,{routing=true,facilitation=true,sedgeReten
    delta.fill(0);
    for(let i=0;i<n;i++)for(const j of neighbors[i])if(j>i){
     const a=plots[i],b=plots[j],f=.12*(a.water-b.water)/Math.max(neighbors[i].length,neighbors[j].length,1);
-    delta[i]-=f;delta[j]+=f;transfer+=Math.abs(f);
+    delta[i]-=f;delta[j]+=f;transfer+=Math.abs(f);if(onFlux&&f!==0)onFlux(f>0?i:j,f>0?j:i,Math.abs(f));
    }
    for(let i=0;i<n;i++)plots[i].water+=delta[i];
   }
