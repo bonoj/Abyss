@@ -17,3 +17,18 @@ export function settlementSite(sites,surface,visible){
  }
  return best;
 }
+
+// The causal clock is the completed ecological day plus its fractional interpolation.
+// Position is a schematic round trip; source stock is already reserved at harvest.
+export function causalProjection(s,clock=s.day){
+ const t=s.transit,now=Math.max(s.day,Math.min(s.day+1,clock));
+ const e=t.events.find(e=>!e.delivered&&e.depart<=now&&now<e.arrival);
+ const destination=t.events[0]?.destination??null;
+ let position=destination,phase=t.pending?'waiting':'idle',cargo=0;
+ if(e){
+ const u=(now-e.depart)/(e.arrival-e.depart),f=u<.5?u*2:(1-u)*2;
+ position={x:e.destination.x+(e.sourcePosition.x-e.destination.x)*f,z:e.destination.z+(e.sourcePosition.z-e.destination.z)*f};
+ phase=u<.5?'collect':'carry';cargo=phase==='carry'?e.quantity:0;
+ }
+ return {clock:now,phase,position,cargo,eventId:e?.id??null,reserved:Math.max(0,t.stock),delivered:t.delivered,queued:t.pending-(e?1:0),fulfilled:Object.values(s.totals).reduce((a,v)=>a+v.fulfilled,0),bypass:Math.max(0,Object.values(s.totals).reduce((a,v)=>a+v.fulfilled,0)-t.delivered)};
+}
