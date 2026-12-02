@@ -36,7 +36,7 @@ export function causalProjection(s,clock=s.day){
 // All extracted batches are represented exactly once: source stock until pickup,
 // then cargo until the scheduled delivery boundary. No physical pool is added.
 export function constrainedProjection(s,pending,site,clock=s.day){
- const t=s.transit,now=Math.max(s.day,Math.min(s.day+1,clock));
+ const t=s.transit,now=Math.max(s.day,Math.min(4380,s.day+1,clock));
  const e=pending.find(e=>e.depart<=now&&now<e.arrival);
  let position={x:site.x,z:site.z},phase=pending.length?'waiting':'idle',cargo=0;
  if(e){const u=(now-e.depart)/(e.arrival-e.depart),f=u<.5?u*2:(1-u)*2;
