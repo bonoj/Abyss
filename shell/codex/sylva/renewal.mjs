@@ -3,7 +3,7 @@ import {atlasSites} from './atlas-fixture.mjs';
 import {PANTRY} from './pantry.mjs';
 import {stewardshipPolicy} from './stewardship.mjs';
 // Deterministic retirement is known; future weather is not. No new stock.
-export function createRenewalSettlement(sites,{layout='tuber',population=1,pattern='reference',lead=90}={}){
+export function createRenewalSettlement(sites,{layout='tuber',population=1,pattern='reference',lead=90,onTransfer=null}={}){
  if(![0,90,180].includes(lead))throw Error('invalid lead');
  const n=sites.length,selected=new Set([1,2].flatMap(g=>sites.map((s,i)=>({s,i})).filter(x=>x.s.guild===g).filter((_,i)=>i%2===0).slice(0,18).map(x=>x.i)));
  const planted=sites.map((s,i)=>({...s,guild:layout==='tuber'&&selected.has(i)?6:s.guild}));
@@ -22,14 +22,14 @@ export function createRenewalSettlement(sites,{layout='tuber',population=1,patte
  let remaining=h,parts=[];
  while(remaining>1e-15&&cursor<plan.length){
  const q=plan[cursor],take=Math.min(q.left,remaining);q.left-=take;remaining-=take;
- if(take>0)parts.push({amount:take,activation:Math.max(harvestDay,q.activation+1)});
+ if(take>0)parts.push({amount:take,activation:Math.max(harvestDay,q.activation+1),kind:q.kind});
  if(q.left<=1e-15)cursor++;
  }
- if(remaining>0)parts.push({amount:remaining,activation:harvestDay});
+ if(remaining>0)parts.push({amount:remaining,activation:harvestDay,kind:'roundoff'});
  if(remaining>1e-10)throw Error('unplanned fiber');
  return parts;
  }
- const ecology=createTissueEcology(planted,{extraGuilds:catalog,harvestPolicy:layout==='tuber'?stewardshipPolicy('perishable-first'):null,demand,materialResidence:{foodDays:7,fiberDays:730,fiberActivation}});
+ const ecology=createTissueEcology(planted,{extraGuilds:catalog,harvestPolicy:layout==='tuber'?stewardshipPolicy('perishable-first'):null,demand,materialResidence:{foodDays:7,fiberDays:730,fiberActivation,onTransfer}});
  const events=Array.from({length:5},(_,i)=>({start:730+i*730+(pattern==='reference'?80:170),mode:(pattern==='reference'?['drought','cold','heat','drought','heat']:['heat','drought','cold','heat','drought'])[i]}));
  function step(){
  const d=day,occupied=d>=730,season=d%365;
@@ -44,7 +44,7 @@ export function createRenewalSettlement(sites,{layout='tuber',population=1,patte
  queue.sort((a,b)=>a.deadline-b.deadline);
  const urgent=queue.some(q=>q.left>1e-12&&q.deadline-d<=30);
  demand.fiber=((season>=80&&season<=300)||urgent?Math.min(Math.max(0,backlog),4*daily):0)/n;
- plan=queue.map(q=>({left:q.left,activation:q.activation}));cursor=0;
+ plan=queue.map(q=>({left:q.left,activation:q.activation,kind:q.kind}));cursor=0;
  }
  ecology.step();last=ecology.inspect();const f=last.services.food,l=last.services.fiber,m=last.materialCirculation;
  peakError=Math.max(peakError,Math.abs(last.conservationError));
