@@ -1,1 +1,1139 @@
-{}
+{
+  "schema": "sylva-causal-transit/v1",
+  "days": 4380,
+  "control": {
+    "day": 4380,
+    "layout": "tuber",
+    "population": 1,
+    "pattern": "reference",
+    "lead": 90,
+    "foodGaps": 0,
+    "structureGapDays": 0,
+    "structureDeficit": 0,
+    "active": 0.20476500000000003,
+    "staged": 0,
+    "maint": 0.20476499999999984,
+    "peakStaged": 0.06732000000000003,
+    "target": 0.204765,
+    "commissioned": 0.20476500000000003,
+    "firstCommissioned": 902,
+    "backlog": 0.022440000000000182,
+    "matured": 2.022054375000007,
+    "missed": 0.0037166250000002263,
+    "totals": {
+      "construction": {
+        "requested": 0.204765,
+        "fulfilled": 0.20476500000000003,
+        "matured": 0.204765,
+        "missed": 0
+      },
+      "maintenance": {
+        "requested": 1.0238250000000002,
+        "fulfilled": 1.0238250000000062,
+        "matured": 0.9982293750000003,
+        "missed": 0.0037166250000002263
+      },
+      "replacement": {
+        "requested": 0.8415000000000069,
+        "fulfilled": 0.8190600000000067,
+        "matured": 0.8190600000000067,
+        "missed": 0
+      }
+    },
+    "minN": 0.17702864699244317,
+    "peakError": 1.8758328224066645e-12,
+    "waterError": 2.8235945137566887e-8,
+    "feasible": false
+  },
+  "results": [
+    {
+      "day": 4380,
+      "layout": "tuber",
+      "population": 1,
+      "pattern": "reference",
+      "lead": 90,
+      "transit": {
+        "stock": 5.421010862427522e-20,
+        "peak": 0.0009617142857142856,
+        "selected": 0.0009617142857142856,
+        "delivered": 0.0009617142857142856,
+        "excluded": 0.02147828571428566,
+        "considered": 0.022439999999999922,
+        "events": [
+          {
+            "id": 0,
+            "source": 0,
+            "sourcePosition": {
+              "x": -3.062742899990298,
+              "z": -7.23
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 811,
+            "arrival": 811,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 1,
+            "source": 3,
+            "sourcePosition": {
+              "x": -0.012718501410138822,
+              "z": -7.415727511226913
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 811,
+            "arrival": 811,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 2,
+            "source": 6,
+            "sourcePosition": {
+              "x": 3.082067083572219,
+              "z": -7.397998237798602
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 811,
+            "arrival": 811,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 3,
+            "source": 8,
+            "sourcePosition": {
+              "x": -3.0362061430476066,
+              "z": -6.4187990995920545
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 811,
+            "arrival": 811,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 4,
+            "source": 11,
+            "sourcePosition": {
+              "x": -0.06167741471850422,
+              "z": -6.220761995010711
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 811,
+            "arrival": 811,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 5,
+            "source": 14,
+            "sourcePosition": {
+              "x": 3.1299173159636635,
+              "z": -6.268002848116808
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 811,
+            "arrival": 811,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 6,
+            "source": 18,
+            "sourcePosition": {
+              "x": -3.030733361529195,
+              "z": -5.134779565601956
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 811,
+            "arrival": 811,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 7,
+            "source": 21,
+            "sourcePosition": {
+              "x": -0.0992194415388124,
+              "z": -5.341162549543059
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 811,
+            "arrival": 811,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 8,
+            "source": 24,
+            "sourcePosition": {
+              "x": 3.1814849824444718,
+              "z": -5.265355642755289
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 811,
+            "arrival": 811,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 9,
+            "source": 27,
+            "sourcePosition": {
+              "x": 6.351381920339539,
+              "z": -5.142015980763697
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 811,
+            "arrival": 811,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 10,
+            "source": 28,
+            "sourcePosition": {
+              "x": -6.337587453891971,
+              "z": -4.1814898260134905
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 811,
+            "arrival": 811,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 11,
+            "source": 31,
+            "sourcePosition": {
+              "x": -3.0473376025229615,
+              "z": -4.309335631426161
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 811,
+            "arrival": 811,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 12,
+            "source": 34,
+            "sourcePosition": {
+              "x": -0.11839531104485823,
+              "z": -4.098737524952101
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 811,
+            "arrival": 811,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 13,
+            "source": 37,
+            "sourcePosition": {
+              "x": 3.22722457600284,
+              "z": -4.201593209666767
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 811,
+            "arrival": 811,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 14,
+            "source": 40,
+            "sourcePosition": {
+              "x": 6.301062157114849,
+              "z": -4.299517179943578
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 811,
+            "arrival": 811,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 15,
+            "source": 42,
+            "sourcePosition": {
+              "x": -6.286225822346018,
+              "z": -3.1515932096667676
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 811,
+            "arrival": 811,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 16,
+            "source": 45,
+            "sourcePosition": {
+              "x": -3.0829453141378065,
+              "z": -3.0487375249521014
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 811,
+            "arrival": 811,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 17,
+            "source": 48,
+            "sourcePosition": {
+              "x": -0.11565544635409053,
+              "z": -3.2593356314261617
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 811,
+            "arrival": 811,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 18,
+            "source": 51,
+            "sourcePosition": {
+              "x": 3.2586694034407953,
+              "z": -3.1314898260134902
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 811,
+            "arrival": 811,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 19,
+            "source": 54,
+            "sourcePosition": {
+              "x": 6.25054578177099,
+              "z": -3.0609414963823465
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 811,
+            "arrival": 811,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 20,
+            "source": 57,
+            "sourcePosition": {
+              "x": -6.237413879749571,
+              "z": -2.1153556427552886
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 811,
+            "arrival": 811,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 21,
+            "source": 60,
+            "sourcePosition": {
+              "x": -3.1309652797434353,
+              "z": -2.1911625495430584
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 811,
+            "arrival": 811,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 22,
+            "source": 63,
+            "sourcePosition": {
+              "x": -0.09150701405755232,
+              "z": -1.9847795656019562
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 811,
+            "arrival": 811,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 23,
+            "source": 66,
+            "sourcePosition": {
+              "x": 3.269998824786085,
+              "z": -2.1350566570480605
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 811,
+            "arrival": 811,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          }
+        ],
+        "pending": 0
+      },
+      "foodGaps": 0,
+      "structureGapDays": 0,
+      "structureDeficit": 9.117706589734098e-14,
+      "active": 0.20476499999999997,
+      "staged": -5.545694112263355e-17,
+      "maint": 0.20476499999999992,
+      "peakStaged": 0.06731999999999992,
+      "target": 0.204765,
+      "commissioned": 0.20476499999999997,
+      "firstCommissioned": 902,
+      "backlog": 0.022440000000000623,
+      "matured": 2.022054375000007,
+      "missed": 0.0037166250000002688,
+      "totals": {
+        "construction": {
+          "requested": 0.204765,
+          "fulfilled": 0.20476499999999997,
+          "matured": 0.204765,
+          "missed": 5.421010862427522e-20
+        },
+        "maintenance": {
+          "requested": 1.0238250000000002,
+          "fulfilled": 1.023825000000006,
+          "matured": 0.9982293750000003,
+          "missed": 0.0037166250000002688
+        },
+        "replacement": {
+          "requested": 0.8415000000000069,
+          "fulfilled": 0.8190600000000067,
+          "matured": 0.8190600000000067,
+          "missed": 0
+        }
+      },
+      "minN": 0.17702864699244317,
+      "peakError": 1.8758328224066645e-12,
+      "waterError": 2.8235945137566887e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "tuber",
+      "population": 1,
+      "pattern": "reference",
+      "lead": 90,
+      "transit": {
+        "stock": 5.421010862427522e-20,
+        "peak": 0.0009617142857142856,
+        "selected": 0.0009617142857142856,
+        "delivered": 0.0009617142857142856,
+        "excluded": 0.02147828571428566,
+        "considered": 0.022439999999999922,
+        "events": [
+          {
+            "id": 0,
+            "source": 0,
+            "sourcePosition": {
+              "x": -3.062742899990298,
+              "z": -7.23
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 811,
+            "arrival": 816,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 1,
+            "source": 3,
+            "sourcePosition": {
+              "x": -0.012718501410138822,
+              "z": -7.415727511226913
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 816,
+            "arrival": 821,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 2,
+            "source": 6,
+            "sourcePosition": {
+              "x": 3.082067083572219,
+              "z": -7.397998237798602
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 821,
+            "arrival": 827,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 3,
+            "source": 8,
+            "sourcePosition": {
+              "x": -3.0362061430476066,
+              "z": -6.4187990995920545
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 827,
+            "arrival": 832,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 4,
+            "source": 11,
+            "sourcePosition": {
+              "x": -0.06167741471850422,
+              "z": -6.220761995010711
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 832,
+            "arrival": 836,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 5,
+            "source": 14,
+            "sourcePosition": {
+              "x": 3.1299173159636635,
+              "z": -6.268002848116808
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 836,
+            "arrival": 841,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 6,
+            "source": 18,
+            "sourcePosition": {
+              "x": -3.030733361529195,
+              "z": -5.134779565601956
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 841,
+            "arrival": 845,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 7,
+            "source": 21,
+            "sourcePosition": {
+              "x": -0.0992194415388124,
+              "z": -5.341162549543059
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 845,
+            "arrival": 849,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 8,
+            "source": 24,
+            "sourcePosition": {
+              "x": 3.1814849824444718,
+              "z": -5.265355642755289
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 849,
+            "arrival": 854,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 9,
+            "source": 27,
+            "sourcePosition": {
+              "x": 6.351381920339539,
+              "z": -5.142015980763697
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 854,
+            "arrival": 860,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 10,
+            "source": 28,
+            "sourcePosition": {
+              "x": -6.337587453891971,
+              "z": -4.1814898260134905
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 860,
+            "arrival": 865,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 11,
+            "source": 31,
+            "sourcePosition": {
+              "x": -3.0473376025229615,
+              "z": -4.309335631426161
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 865,
+            "arrival": 869,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 12,
+            "source": 34,
+            "sourcePosition": {
+              "x": -0.11839531104485823,
+              "z": -4.098737524952101
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 869,
+            "arrival": 872,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 13,
+            "source": 37,
+            "sourcePosition": {
+              "x": 3.22722457600284,
+              "z": -4.201593209666767
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 872,
+            "arrival": 876,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 14,
+            "source": 40,
+            "sourcePosition": {
+              "x": 6.301062157114849,
+              "z": -4.299517179943578
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 876,
+            "arrival": 882,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 15,
+            "source": 42,
+            "sourcePosition": {
+              "x": -6.286225822346018,
+              "z": -3.1515932096667676
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 882,
+            "arrival": 887,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 16,
+            "source": 45,
+            "sourcePosition": {
+              "x": -3.0829453141378065,
+              "z": -3.0487375249521014
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 887,
+            "arrival": 890,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 17,
+            "source": 48,
+            "sourcePosition": {
+              "x": -0.11565544635409053,
+              "z": -3.2593356314261617
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 890,
+            "arrival": 892,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 18,
+            "source": 51,
+            "sourcePosition": {
+              "x": 3.2586694034407953,
+              "z": -3.1314898260134902
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 892,
+            "arrival": 896,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 19,
+            "source": 54,
+            "sourcePosition": {
+              "x": 6.25054578177099,
+              "z": -3.0609414963823465
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 896,
+            "arrival": 901,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 20,
+            "source": 57,
+            "sourcePosition": {
+              "x": -6.237413879749571,
+              "z": -2.1153556427552886
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 901,
+            "arrival": 905,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 21,
+            "source": 60,
+            "sourcePosition": {
+              "x": -3.1309652797434353,
+              "z": -2.1911625495430584
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 905,
+            "arrival": 908,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 22,
+            "source": 63,
+            "sourcePosition": {
+              "x": -0.09150701405755232,
+              "z": -1.9847795656019562
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 908,
+            "arrival": 910,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          },
+          {
+            "id": 23,
+            "source": 66,
+            "sourcePosition": {
+              "x": 3.269998824786085,
+              "z": -2.1350566570480605
+            },
+            "destination": {
+              "x": -0.5,
+              "z": -0.5
+            },
+            "quantity": 0.00004007142857142854,
+            "harvestDay": 811,
+            "depart": 910,
+            "arrival": 913,
+            "kind": "construction",
+            "requestId": 0,
+            "delivered": true
+          }
+        ],
+        "pending": 0
+      },
+      "foodGaps": 0,
+      "structureGapDays": 0,
+      "structureDeficit": 0,
+      "active": 0.20476500000000003,
+      "staged": 6.670553866217066e-16,
+      "maint": 0.2047649999999998,
+      "peakStaged": 0.06828171428571478,
+      "target": 0.204765,
+      "commissioned": 0.20476500000000003,
+      "firstCommissioned": 913,
+      "backlog": 0.021518357142856687,
+      "matured": 2.0220543750000073,
+      "missed": 0.0037566964285717145,
+      "totals": {
+        "construction": {
+          "requested": 0.204765,
+          "fulfilled": 0.20476500000000003,
+          "matured": 0.204765,
+          "missed": 0.00004007142857142859
+        },
+        "maintenance": {
+          "requested": 1.0238250000000002,
+          "fulfilled": 1.023825000000006,
+          "matured": 0.9982293750000003,
+          "missed": 0.0037166250000002896
+        },
+        "replacement": {
+          "requested": 0.8405783571428643,
+          "fulfilled": 0.8190600000000026,
+          "matured": 0.819060000000007,
+          "missed": -3.903127820947816e-18
+        }
+      },
+      "minN": 0.17702864699244317,
+      "peakError": 1.9326762412674725e-12,
+      "waterError": 2.8235945137566887e-8,
+      "feasible": false
+    },
+    {
+      "day": 4380,
+      "layout": "tuber",
+      "population": 1,
+      "pattern": "reference",
+      "lead": 90,
+      "transit": {
+        "stock": 0,
+        "peak": 0,
+        "selected": 0,
+        "delivered": 0,
+        "excluded": 0.022439999999999922,
+        "considered": 0.022439999999999922,
+        "events": [],
+        "pending": 0
+      },
+      "foodGaps": 0,
+      "structureGapDays": 0,
+      "structureDeficit": 0,
+      "active": 0.20476500000000003,
+      "staged": -5.551115123125783e-17,
+      "maint": 0.20476499999999992,
+      "peakStaged": 0.06731999999999992,
+      "target": 0.204765,
+      "commissioned": 0.20476500000000003,
+      "firstCommissioned": 902,
+      "backlog": 0.022440000000000623,
+      "matured": 2.0220543750000073,
+      "missed": 0.0037166250000003243,
+      "totals": {
+        "construction": {
+          "requested": 0.204765,
+          "fulfilled": 0.20476500000000003,
+          "matured": 0.204765,
+          "missed": 0
+        },
+        "maintenance": {
+          "requested": 1.0238250000000002,
+          "fulfilled": 1.023825000000006,
+          "matured": 0.9982293750000003,
+          "missed": 0.0037166250000003243
+        },
+        "replacement": {
+          "requested": 0.8415000000000072,
+          "fulfilled": 0.819060000000007,
+          "matured": 0.819060000000007,
+          "missed": 0
+        }
+      },
+      "minN": 0.17702864699244317,
+      "peakError": 1.8758328224066645e-12,
+      "waterError": 2.8235945137566887e-8,
+      "feasible": false
+    }
+  ],
+  "firstDispatch": {
+    "day": 811,
+    "transit": 0.0009617142857142856,
+    "fulfilled": 0.0012822857142857143,
+    "controlFulfilled": 0.002244
+  },
+  "firstArrival": {
+    "day": 816,
+    "delivered": 0.00004007142857142854
+  },
+  "peakDifference": 0.000961714285714288,
+  "maxZero": 4.874572967494828e-16,
+  "maxBlocked": 5.429684479807406e-16
+}
