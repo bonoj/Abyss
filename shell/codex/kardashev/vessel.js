@@ -51,7 +51,7 @@ export function createClaudia(){
  make(new T.BoxGeometry(W+.16,fullH+.16,.12),dark,frame,0,0,-.15);
  const depth=make(new T.PlaneGeometry(W,fullH),new T.MeshBasicMaterial({color:0x000000,transparent:true,opacity:0,blending:T.NoBlending,depthWrite:true,depthTest:true,side:T.FrontSide,toneMapped:false}),frame,0,0,.03);
  // Cinema mode temporarily clears foreground artwork without changing the player.
- let watch=false,screen=null,camera=null,cssScene=null,cssRenderer=null,surface=null,drag=null,last=null,scale=1,formNow=.16,ambient=0,watchSaved=null;
+ let watch=false,screen=null,camera=null,cssScene=null,cssRenderer=null,surface=null,drag=null,last=null,scale=1,formNow=.16,ambient=0;
  const desired=new T.Vector3(0,.75,-.65),ray=new T.Raycaster(),ndc=new T.Vector2(),plane=new T.Plane(new T.Vector3(0,0,1),.65),hit=new T.Vector3();
  function onPlane(e,out){ndc.set(e.clientX/innerWidth*2-1,1-e.clientY/innerHeight*2);ray.setFromCamera(ndc,camera);return ray.ray.intersectPlane(plane,out)}
  async function attach(el,view,handle){
@@ -68,15 +68,15 @@ export function createClaudia(){
   // Keep native iframe pointer events out of camera gestures. The grip alone moves the screen.
   screen.addEventListener('pointerdown',e=>e.stopPropagation());screen.addEventListener('wheel',e=>e.stopPropagation());
   addEventListener('resize',()=>cssRenderer.setSize(innerWidth,innerHeight));
-  project();
+  syncSurface();cssRenderer.render(cssScene,camera);
  }
- function project(){
-  if(!screen||!camera)return;
+ function syncSurface(){
+  if(!screen||!camera||!surface)return;
+  if(watch){depth.visible=false;return;}
   camera.updateMatrixWorld();frame.updateWorldMatrix(true,false);
   const front=camera.position.z>frame.position.z+.15;
   surface.visible=front&&!watch;depth.visible=front&&!watch;
   surface.position.copy(frame.position);surface.position.z+=.03;surface.scale.setScalar(W/1024*frame.scale.x);
-  cssRenderer.render(cssScene,camera);
   const v=frame.position.clone().project(camera);
   last={anchor:frame.position.toArray(),projectedCenter:[(v.x+1)*innerWidth/2,(1-v.y)*innerHeight/2],worldSize:[W*frame.scale.x,fullH*frame.scale.y],front,watch,scale:frame.scale.x};
  }
@@ -101,12 +101,12 @@ export function createClaudia(){
  // Watch mode deliberately preserves native player visibility via a camera-facing
  // CSS3D pose, not by replacing the video or placing controls over it.
  function afterRender(){
-  if(!surface||!camera)return;if(!watch){project();return}
+  if(!surface||!camera)return;if(!watch){syncSurface();cssRenderer.render(cssScene,camera);return}
   camera.updateMatrixWorld();surface.visible=true;depth.visible=false;
   const p=new T.Vector3(0,0,-Math.max(13,17/camera.aspect)).applyMatrix4(camera.matrixWorld);
   surface.position.copy(p);surface.quaternion.copy(camera.quaternion);surface.scale.setScalar(W/1024);
   cssRenderer.domElement.style.zIndex='3';cssRenderer.render(cssScene,camera);
  }
  function watchMode(v){if(!surface)return;watch=!!v;if(!watch){surface.quaternion.identity();cssRenderer.domElement.style.zIndex='1'} }
- return {group:vessel.group,attach,setScale,reset,pose,afterRender,watchMode,inspect:()=>({vessel:vessel.inspect(),stations:stations.length,materials:[stone.name,ice.name],screen:last,form:formNow,ambient,watch,compositor:'CSS3D + transparent depth window'})};
+ return {group:vessel.group,attach,setScale,reset,pose,beforeRender:syncSurface,afterRender,watchMode,inspect:()=>({vessel:vessel.inspect(),stations:stations.length,materials:[stone.name,ice.name],screen:last,form:formNow,ambient,watch,compositor:'CSS3D + transparent depth window'})};
 }
