@@ -72,13 +72,16 @@ export function createClaudia(){
  }
  function setScale(v){scale=T.MathUtils.clamp(v,.65,1.20)}
  function reset(){desired.set(0,1.1,2.85);scale=1}
+ let acousticTarget=0,bassTarget=0,acoustic=0,bass=0;
+ function setAcoustic(level,low){acousticTarget=T.MathUtils.clamp(level,0,1);bassTarget=T.MathUtils.clamp(low,0,1)}
  function pose(time,form,remember,dt=1/60){
   ambient+=dt;
   const f=1-Math.exp(-dt*4.5);formNow+=(T.MathUtils.clamp(form,.14,1)-formNow)*f;
   frame.position.lerp(desired,1-Math.exp(-dt*14));frame.scale.lerp(new T.Vector3(scale,scale,scale),1-Math.exp(-dt*12));
   poseShip(time);
-  glow.scale.setScalar(1+(remember?.8:0)+Math.sin(ambient*3)*.10);glow.material.opacity=remember?.25:.12;
-  ember.scale.setScalar(remember?1.6:1);
+  acoustic+=(acousticTarget-acoustic)*(1-Math.exp(-dt*10));bass+=(bassTarget-bass)*(1-Math.exp(-dt*8));
+  glow.scale.setScalar(1+(remember?.8:0)+Math.sin(ambient*3)*.10+bass*.9);glow.material.opacity=Math.min(.6,(remember?.25:.12)+acoustic*.28);
+  ember.scale.setScalar((remember?1.6:1)+bass*.35);
  }
  // Watch mode deliberately preserves native player visibility via a camera-facing
  // CSS3D pose, not by replacing the video or placing controls over it.
@@ -90,5 +93,5 @@ export function createClaudia(){
   cssRenderer.domElement.style.zIndex='3';cssRenderer.render(cssScene,camera);
  }
  function watchMode(v){if(!surface)return;watch=!!v;if(!watch){surface.quaternion.identity();cssRenderer.domElement.style.zIndex='1'} }
- return {group:g,attach,setScale,reset,pose,beforeRender:syncSurface,afterRender,watchMode,inspect:()=>({vessel:{name:'Claudia E2',shell:false},stations:construction.ship.registry.size,ship:{stage,installed,inbound,modules:[...construction.ship.registry.values()].map(m=>({id:m.id,parent:construction.ship.links.find(l=>l.b===m.id)?.a||null,kind:m.kind,p:m.root.position.toArray(),visible:m.root.visible,attached:m.id===construction.seed.id||construction.ship.links.some(l=>l.b===m.id)})),construction:construction.inspect(),earthRadius:earth.scale.x,sunRadius:sun.visible?sun.scale.x:0},materials:[stone.name,ice.name],screen:last,form:formNow,ambient,watch,compositor:'CSS3D + transparent depth window'})};
+ return {group:g,attach,setScale,reset,pose,setAcoustic,beforeRender:syncSurface,afterRender,watchMode,inspect:()=>({vessel:{name:'Claudia E2',shell:false},stations:construction.ship.registry.size,ship:{stage,installed,inbound,modules:[...construction.ship.registry.values()].map(m=>({id:m.id,parent:construction.ship.links.find(l=>l.b===m.id)?.a||null,kind:m.kind,p:m.root.position.toArray(),visible:m.root.visible,attached:m.id===construction.seed.id||construction.ship.links.some(l=>l.b===m.id)})),construction:construction.inspect(),earthRadius:earth.scale.x,sunRadius:sun.visible?sun.scale.x:0},materials:[stone.name,ice.name],screen:last,form:formNow,ambient,watch,compositor:'CSS3D + transparent depth window'})};
 }
