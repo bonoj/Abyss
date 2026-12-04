@@ -15,6 +15,7 @@ export function packet(report,{frames=[],viewport=[],screen=null,render=null,non
  player:{ready:!!p.ready,state:typeof p.state==='number'?p.state:null,clock:round(p.clock),duration:round(p.duration),follow:!!p.follow,error:!!p.error,rate:round(w.clockSampling?.sampleRate),sample:round(w.clockSampling?.sampleClock)},
  cue:{index:w.cue?.index??null,mode:['home','parallax','ladder','star','galaxy'].includes(w.mode)?w.mode:null,amount:round(w.amount),form:round(v.form),ambient:round(v.ambient)},
  vessel:{stations:Number.isFinite(v.stations)?v.stations:null,watch:!!v.watch,anchor:vec(v.screen?.anchor),center:vec(v.screen?.projectedCenter),size:vec(v.screen?.worldSize),front:v.screen?.front??null,scale:round(v.screen?.scale)},
+ ship:v.ship?{stage:['earth','cislunar','solar','belt'].includes(v.ship.stage)?v.ship.stage:null,installed:round(v.ship.installed),inbound:round(v.ship.inbound),earthRadius:round(v.ship.earthRadius),sunRadius:round(v.ship.sunRadius),modules:(v.ship.modules||[]).slice(0,12).map(m=>({id:typeof m.id==='string'&&/^claudia\.[a-z.]{1,40}$/.test(m.id)?m.id:null,parent:typeof m.parent==='string'&&/^claudia\.[a-z.]{1,40}$/.test(m.parent)?m.parent:null,p:vec(m.p),visible:!!m.visible,attached:!!m.attached}))}:null,
  screen,render};
 }
 export async function publishEye(value,request=fetch){
