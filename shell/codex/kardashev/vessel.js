@@ -1,5 +1,4 @@
 import * as T from 'https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js';
-import {CSS3DRenderer,CSS3DObject} from 'https://esm.sh/three@0.180.0/examples/jsm/renderers/CSS3DRenderer.js?bundle';
 import {createHermeticon} from '../../arcana/hermeticon.js';
 import {createStrandStone} from '../strand/strand-stone.js';
 import {createStrandIce} from '../strand/strand-ice.js';
@@ -55,14 +54,15 @@ export function createClaudia(){
  let watch=false,screen=null,camera=null,cssScene=null,cssRenderer=null,surface=null,drag=null,last=null,scale=1,formNow=.16,ambient=0,watchSaved=null;
  const desired=new T.Vector3(0,.75,-.65),ray=new T.Raycaster(),ndc=new T.Vector2(),plane=new T.Plane(new T.Vector3(0,0,1),.65),hit=new T.Vector3();
  function onPlane(e,out){ndc.set(e.clientX/innerWidth*2-1,1-e.clientY/innerHeight*2);ray.setFromCamera(ndc,camera);return ray.ray.intersectPlane(plane,out)}
- function attach(el,view,handle){
+ async function attach(el,view,handle){
+  const {CSS3DRenderer,CSS3DObject}=await import('https://esm.sh/three@0.180.0/examples/jsm/renderers/CSS3DRenderer.js?bundle');
   screen=el;camera=view.camera;cssScene=new T.Scene();cssRenderer=new CSS3DRenderer();
   cssRenderer.setSize(innerWidth,innerHeight);cssRenderer.domElement.style.cssText='position:fixed;inset:0;z-index:1;pointer-events:none';
   document.querySelector('#stage').append(cssRenderer.domElement);
-  screen.style.cssText='position:absolute;width:1024px;height:604px;overflow:hidden;background:#070b12;pointer-events:auto;backface-visibility:hidden';
+  screen.style.cssText='position:absolute;left:0;top:0;right:auto;bottom:auto;width:1024px;height:604px;padding:0;border:0;border-radius:0;overflow:hidden;background:#070b12;pointer-events:auto;backface-visibility:hidden;box-shadow:none';
   surface=new CSS3DObject(screen);cssScene.add(surface);
   surface.scale.setScalar(W/1024);
-  handle.addEventListener('pointerdown',e=>{e.stopPropagation();e.preventDefault();if(!onPlane(e,hit))return;drag={id:e.pointerId,x:hit.x-desired.x,y:hit.y-desired.y};handle.setPointerCapture(e.pointerId)});
+  handle.addEventListener('pointerdown',e=>{e.stopPropagation();e.preventDefault();if(watch||!onPlane(e,hit))return;drag={id:e.pointerId,x:hit.x-desired.x,y:hit.y-desired.y};handle.setPointerCapture(e.pointerId)});
   handle.addEventListener('pointermove',e=>{e.stopPropagation();if(!drag||drag.id!==e.pointerId||!onPlane(e,hit))return;desired.set(T.MathUtils.clamp(hit.x-drag.x,-2,2),T.MathUtils.clamp(hit.y-drag.y,-1.2,2.3),-.65)});
   const end=e=>{e.stopPropagation();if(drag?.id===e.pointerId)drag=null};handle.addEventListener('pointerup',end);handle.addEventListener('pointercancel',end);
   // Keep native iframe pointer events out of camera gestures. The grip alone moves the screen.
@@ -79,11 +79,6 @@ export function createClaudia(){
   cssRenderer.render(cssScene,camera);
   const v=frame.position.clone().project(camera);
   last={anchor:frame.position.toArray(),projectedCenter:[(v.x+1)*innerWidth/2,(1-v.y)*innerHeight/2],worldSize:[W*frame.scale.x,fullH*frame.scale.y],front,watch,scale:frame.scale.x};
- }
- function setWatch(v){
-  // Non-occluded watching uses the same iframe in a fixed, full-view CSS3D presentation.
-  // No source change or iframe remount; camera orbit presentation is restored on exit.
-  watch=!!v;if(watch){screen.style.position='fixed';screen.style.width='1024px';}
  }
  function setScale(v){scale=T.MathUtils.clamp(v,.65,1.20)}
  function reset(){desired.set(0,.75,-.65);scale=1}
@@ -106,12 +101,12 @@ export function createClaudia(){
  // Watch mode deliberately preserves native player visibility via a camera-facing
  // CSS3D pose, not by replacing the video or placing controls over it.
  function afterRender(){
-  if(!watch){project();return}
+  if(!surface||!camera)return;if(!watch){project();return}
   camera.updateMatrixWorld();surface.visible=true;depth.visible=false;
-  const p=new T.Vector3(0,0,-Math.max(13,15/camera.aspect)).applyMatrix4(camera.matrixWorld);
+  const p=new T.Vector3(0,0,-Math.max(13,17/camera.aspect)).applyMatrix4(camera.matrixWorld);
   surface.position.copy(p);surface.quaternion.copy(camera.quaternion);surface.scale.setScalar(W/1024);
   cssRenderer.domElement.style.zIndex='3';cssRenderer.render(cssScene,camera);
  }
- function watchMode(v){watch=!!v;if(!watch){surface.quaternion.identity();cssRenderer.domElement.style.zIndex='1'} }
+ function watchMode(v){if(!surface)return;watch=!!v;if(!watch){surface.quaternion.identity();cssRenderer.domElement.style.zIndex='1'} }
  return {group:vessel.group,attach,setScale,reset,pose,afterRender,watchMode,inspect:()=>({vessel:vessel.inspect(),stations:stations.length,materials:[stone.name,ice.name],screen:last,form:formNow,ambient,watch,compositor:'CSS3D + transparent depth window'})};
 }
