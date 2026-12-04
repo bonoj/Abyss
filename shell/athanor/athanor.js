@@ -1,5 +1,6 @@
 
 import * as T from 'https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js';
+import {packet as kardashevPacket,publishEye as publishKardashevEye} from '../codex/kardashev/eye.mjs';
 import {createEdgeDetection} from '../arcana/edge-detection.js';
 
 // Build metadata is stamped by the Pages workflow from the deployed commit.
@@ -141,11 +142,23 @@ surfaceImage.style.cssText='display:none;width:min(192px,45vw);height:auto;image
 probePanel.append(surfaceImage);
 let probeFrames=0,probeFrameMs=0,probeLast=performance.now(),displayFps=null;
 const fpsLabel=document.querySelector('#fps');
+const eyeFrames=[];let eyeBusy=false;
 function inspectWorld(){
  const report={surfaceEye:surfaceEvidence,identity:{build:BUILD,fps:displayFps},mount:{name:mounts.size?'worlds':'empty',children:world.children.length,count:mounts.size,worlds:[...mounts.values()].map(inspectMount)},camera:{azimuth:angle,elevation:elev,distance:dist,targetY,fov:camera.fov,position:camera.position.toArray(),aspect:camera.aspect,near:camera.near,far:camera.far},lighting:{hemisphere:{intensity:scene.children.find(o=>o.isHemisphereLight)?.intensity??null},directional:{intensity:sun.intensity,position:sun.position.toArray()},point:{intensity:blue.intensity,position:blue.position.toArray()}},renderer:{width:renderer.domElement.width,height:renderer.domElement.height,pixelRatio:renderer.getPixelRatio()},edgeDetection:edgeDetection.inspect()};
  probeText.value=JSON.stringify(report,null,2);return report;
 }
-probeButton.onclick=()=>{
+probeButton.onclick=async()=>{
+ if(spatialCinema){
+  if(eyeBusy)return;eyeBusy=true;probeButton.disabled=true;probeButton.textContent='👁 …';
+  try{
+   const report=inspectWorld(),film=document.getElementById('kardashev-screen'),iframe=document.getElementById('kardashev-player'),bounds=film?.getBoundingClientRect();
+   const numeric=n=>Number.isFinite(n)?Math.round(n*100)/100:null;
+   const asset=String(import.meta.url).match(/main\.([0-9a-f]{40})\.js(?:[?#]|$)/)?.[1]||null;
+   const value=kardashevPacket(report,{frames:eyeFrames.slice(),viewport:[innerWidth,innerHeight,devicePixelRatio],nonce:crypto.randomUUID(),at:new Date().toISOString(),executingAsset:asset,screen:{present:!!film,iframe:!!iframe,rect:bounds?[bounds.x,bounds.y,bounds.width,bounds.height].map(numeric):null,css3d:!!film?.parentElement?.style.transform,visible:!!film&&getComputedStyle(film).display!=='none',fallback:document.getElementById('k-grip')?.textContent==='CINEMA FALLBACK'},render:{calls:renderer.info.render.calls,triangles:renderer.info.render.triangles,geometries:renderer.info.memory.geometries,contextLost:renderer.getContext().isContextLost()}});
+   const id=await publishKardashevEye(value);probeButton.textContent='👁 ✓';probeButton.title='Saved #'+id;const t=document.getElementById('k-time');if(t)t.textContent='Eye saved #'+id;
+  }catch(error){probeButton.textContent='👁 !';probeButton.title='Observation not confirmed';console.warn('Kardashev Eye',error)}finally{eyeBusy=false;probeButton.disabled=false}return;
+ }
+
  try{
   surfaceEvidence=null;surfaceImage.style.display='none';
   const surfaceWorld=[...mounts.values()].find(m=>m.active&&typeof m.source.captureSurface==='function');
@@ -184,9 +197,9 @@ globalThis.BaubleInspect=inspectWorld;
 const edgeDetection=createEdgeDetection(T,renderer,camera);
 edgeDetection.setMode('HYBRID');
 let last=performance.now();
-document.addEventListener('visibilitychange',()=>{last=performance.now();probeLast=last;probeFrames=0;probeFrameMs=0});
+document.addEventListener('visibilitychange',()=>{last=performance.now();probeLast=last;probeFrames=0;probeFrameMs=0;eyeFrames.length=0});
 function frame(now){requestAnimationFrame(frame);
- const elapsed=now-last;last=now;
+ const elapsed=now-last;last=now;if(spatialCinema&&elapsed>0&&!document.hidden){eyeFrames.push(elapsed);if(eyeFrames.length>240)eyeFrames.shift();}
  if(elapsed>0&&elapsed<250){probeFrames++;probeFrameMs+=elapsed}
  if(now-probeLast>2500){
   if(probeFrames>=20&&probeFrameMs>0){displayFps=1000*probeFrames/probeFrameMs;fpsLabel.textContent=displayFps.toFixed(1)+' fps'}
