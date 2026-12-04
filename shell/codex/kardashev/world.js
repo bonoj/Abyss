@@ -80,7 +80,7 @@ export function createKardashev(){
   lampA.position.copy(detector.position).add(new T.Vector3(-1.2,0,0));lampB.position.copy(detector.position).add(new T.Vector3(.8,.6,-Math.sqrt(.44)).multiplyScalar(dist));
   for(let i=0;i<2;i++){const a=rays[i].geometry.attributes.position;a.setXYZ(0,...[lampA,lampB][i].position.toArray());a.setXYZ(1,...detector.position.toArray());a.needsUpdate=true;rays[i].geometry.computeBoundingSphere()}
   observer.position.set(baselineX,0,4);sight.forEach((line,i)=>{const a=line.geometry.attributes.position;a.setXYZ(0,baselineX,.65,4);a.setXYZ(1,...[nearStar,farStar][i].position.toArray());a.needsUpdate=true;line.geometry.computeBoundingSphere()});
-  if(!root)return;
+  if(!root||!title)return;
   chapter.textContent=follow?cue.title:copy[mode][0];
   title.textContent=copy[mode][0];sub.textContent=copy[mode][1];hint.textContent=copy[mode][2];
   dialLabel.textContent=mode===1?'Move your telescope':mode===2?'Move the distant candle':'Civilization energy reach';
@@ -153,7 +153,7 @@ export function createKardashev(){
   document.body.append(root);const q=id=>document.getElementById(id);
   chapter=q('k-chapter');consolePanel=q('kardashev-console');labButton=q('k-lab');consolePanel.hidden=true;
   let screenScale=1; q('k-smaller').onclick=()=>{screenScale=Math.max(.65,screenScale-.15);claudia.setScale(screenScale)};
-  q('k-larger').onclick=()=>{screenScale=Math.min(1.5,screenScale+.15);claudia.setScale(screenScale)};
+  q('k-larger').onclick=()=>{screenScale=Math.min(1.2,screenScale+.15);claudia.setScale(screenScale)};
   q('k-center').onclick=()=>{screenScale=1;claudia.reset()};
   labButton.onclick=()=>{consolePanel.hidden=!consolePanel.hidden;labButton.setAttribute('aria-pressed',String(!consolePanel.hidden));if(!consolePanel.hidden){follow=false;apply()}};
   let watch=false;const watchButton=q('k-watch');watchButton.onclick=()=>{watch=!watch;claudia.watchMode(watch);watchButton.textContent=watch?'ORRERY':'WATCH';watchButton.setAttribute('aria-pressed',String(watch))};
@@ -188,5 +188,5 @@ export function createKardashev(){
  }
  function tap(){if(follow)return; if(consolePanel?.hidden)return;if(mode===1)baselineX=baselineX>0?-2.5:2.5;else if(mode===2)dist=dist>=7.99?1:Math.min(8,dist*1.6);else amount=Math.min(1,amount+.1);apply()}
  function inspect(){return {world:'kardashev',mode:modes[mode],amount,distanceRatio:dist,relativeFlux:1/(dist*dist),parallax:{baselineX,angles:parallaxAngles(baselineX)},cue,claudia:claudia.inspect(),player:{ready,state:playerState,clock,duration,follow,error:playerError,videoId:'NrzbZaSMa_k'},clockSampling:{sampleClock,sampleRate,clockLocked},calibration:'K=(log10(P watts)-6)/10; geometry illustrative; song flight uses timestamp cues from supplied transcript; future speculative',collectors:{planet:panels.filter(p=>p.visible).length,stellar:swarms.filter(p=>p.visible).length,galactic:nodes.filter(p=>p.visible).length}}}
- apply();return {group,attachView,update,inspect,tap,afterRender:()=>claudia.afterRender()};
+ apply();return {group,attachView,update,inspect,tap,beforeRender:()=>claudia.beforeRender(),afterRender:()=>claudia.afterRender()};
 }
