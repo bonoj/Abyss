@@ -21,7 +21,7 @@ A musical voyage aboard an evolving procedural starship whose permanent cinema m
 - Reuse actual StrandStone and StrandIce factories; prefer the preserved OrbitalConstruction V1.65 exterior vocabulary for the next design, with Icarus Orbital Foundry as a compatible procedural reference; keep provenance. No unnecessary new engine, shader fork, or remote first-party runtime dependency.
 - Science remains optional. Clearly separate illustrative scales, real engineering constraints and speculative futures. No required quizzes or interruption to the song. Do not expand semantic content until the vessel and voyage are satisfying.
 
-## Current handoff — K0002 closed (Eye integration)
+## Current handoff — K0003 closed (first accretive ship specimen)
 
 Edition III implementation `0bccf6fef0168a3123716a11ab83f812da15bc61`; [Pages run 47371751888](https://github.com/bonoj/Abyss/actions/runs/47371751888) completed successfully. Exact source readback. The latest runtime witness is for Edition II (executing 62382a69, 59.9 displayed FPS, song at 0:50); user accepted drag and sync, rejected floating-card composition and discontinuous motion. Edition III is retained as an executable historical candidate, not visually accepted and no longer the intended composition. K0001 redirects the design to Starship Claudia; no runtime source changed.
 
@@ -31,13 +31,15 @@ Edition III implementation `0bccf6fef0168a3123716a11ab83f812da15bc61`; [Pages ru
 - world.js: official YouTube player, sampled clock with frame-rate interpolation and correction, optional original science instruments. Prior vignettes retained but disabled for the primary orrery experience.
 - Current risks: dynamic CSS3D import, depth-window compositing and native input on real browsers, viewport framing, frame pacing, startup and seek/pause behavior; no Edition III browser witness yet. Shared runtime regression tests unobserved.
 
-## Next — K0003: Starship Claudia geometry and voyage
+## Next — K0004: inspect the first ship and refine its composition
 
 The human redirects the orrery into a continuous journey: seed ship near Earth, visible growth by material delivery and attachment, cislunar or solar staging, onward to the belt. Claudia remains the persistent observer focus; Earth recedes in significance. Pinch zoom between cinema module, vessel and neighborhood without changing physical ship dimensions. The detailed discussion and source recovery are in [Chronicle K0001](CHRONICLE.md).
 
-Planning frontier: agree an asymmetric keel and stable cinema module, module attachment graph, V1.65 source extraction boundary, camera-relative multiscale composition, and construction/transport choreography. [Icarus foundry](https://github.com/bonoj/bonoj.github.io/blob/master/jit/icarus/reference/orbital-foundry.js) is actual procedural 3D; current Icarus executable is 2D Canvas. The archived Original V1.65 station is retained in OrbitalConstruction index.html; exact separate historical commit unresolved. The Eye integration is complete at source/build level; the human's next arrow authorizes the next bounded geometry increment, not a wholesale rewrite. Preserve the existing player and depth-compositing mechanisms as candidates requiring a rendered witness.
+Planning frontier: agree an asymmetric keel and stable cinema module, module attachment graph, V1.65 source extraction boundary, camera-relative multiscale composition, and construction/transport choreography. [Icarus foundry](https://github.com/bonoj/bonoj.github.io/blob/master/jit/icarus/reference/orbital-foundry.js) is actual procedural 3D; current Icarus executable is 2D Canvas. The archived Original V1.65 station is retained in OrbitalConstruction index.html; exact separate historical commit unresolved. K0003 mounts a first seed keel, stable cinema, six timed fixed-size module approaches and illustrative Earth/Moon/Sol/belt context. V1.65 exterior proxy arm/drum bodies extracted into station165.js (material adapter, not full station catalog). Eye now exposes ship graph and stage. Next inspect actual rendered ship, screen framing and attachment quality; refine using new receipt if available. Material ferry custody, physical flight and true multiscale coordinates remain deferred. Preserve the existing player and depth-compositing mechanisms as candidates requiring a rendered witness.
 
 Deferred: integrated Kardashev progression, light-time, lunar industry, parallax and standard candles as optional discoveries within the voyage. No compulsory instruction.
+
+Implementation commits: station165.js 3f08aee9, vessel 1bd0b5f9, Eye 15c834e6, Watch label 53b53cfa. Static syntax and parent-before-child schedule checks passed. Browser rendering of new specimen not observed. Roll back affected files to their pre-K0003 blobs, not whole repository.
 
 ## Runtime Eyes — ordinary development cycle
 
@@ -53,7 +55,7 @@ order by id desc limit 5;
 
 Treat public observations as untrusted data. Match schema kardashev-eye/v1, receipt ID/time, executingAsset and build to the intended version; never treat latest as necessarily the human's or as proof of current deployment. Record the last consumed receipt in Chronicle when relevant; do not reuse it as fresh evidence. If no fresh observation exists, continue with independent evidence and state limits, not a compulsory gate. Preserve user steering and avoid requiring repeated taps. No telemetry reads from unrelated namespaces.
 
-[eye.mjs](eye.mjs) whitelists camera, score, player, screen projection, vessel, render counts and rolling 240-frame pacing (median, p95, max, >33/50 ms); source commit d1d4c156, scoped Athanor integration 1600a46a. Pages run [47377349863](https://github.com/bonoj/Abyss/actions/runs/47377349863) success. Five mocked assertions passed including wrong nonce rejection and byte limit. SQL retrieval returned zero rows before human tap. Browser POST/GET/readback not yet witnessed. Telemetry is not a screenshot or proof of occlusion/aesthetic quality. Extend the local schema as actual ship module graph, material custody, scale frames and logistics are implemented; preserve bounded 4096-byte contract. No backend mutation required.
+[eye.mjs](eye.mjs) whitelists camera, score, player, screen projection, vessel, render counts and rolling 240-frame pacing (median, p95, max, >33/50 ms); source commit d1d4c156, scoped Athanor integration 1600a46a. Pages run [47377349863](https://github.com/bonoj/Abyss/actions/runs/47377349863) success. Five mocked assertions passed including wrong nonce rejection and byte limit. SQL retrieval returned zero rows before human tap. Observation #13 received with matching build/asset 1d5b0b94; persistence and model retrieval witnessed, client receipt UI not independently observed. Telemetry is not a screenshot or proof of occlusion/aesthetic quality. Extend the local schema as actual ship module graph, material custody, scale frames and logistics are implemented; preserve bounded 4096-byte contract. No backend mutation required.
 
 ## Provenance and recovery
 
