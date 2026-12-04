@@ -21,7 +21,7 @@ A musical voyage aboard an evolving procedural starship whose permanent cinema m
 - Reuse actual StrandStone and StrandIce factories; prefer OrbitalConstruction Expedition E2 configurable factory for the next design, with Icarus Orbital Foundry as a compatible procedural reference; keep provenance. No unnecessary new engine, shader fork, or remote first-party runtime dependency.
 - Science remains optional. Clearly separate illustrative scales, real engineering constraints and speculative futures. No required quizzes or interruption to the song. Do not expand semantic content until the vessel and voyage are satisfying.
 
-## Current handoff — K0008 closed (Runtime Ears candidate)
+## Current handoff — K0009 closed (physical Ears witness and analysis plan)
 
 Edition III implementation `0bccf6fef0168a3123716a11ab83f812da15bc61`; [Pages run 47371751888](https://github.com/bonoj/Abyss/actions/runs/47371751888) completed successfully. Exact source readback. The latest runtime witness is for Edition II (executing 62382a69, 59.9 displayed FPS, song at 0:50); user accepted drag and sync, rejected floating-card composition and discontinuous motion. Edition III is retained as an executable historical candidate, not visually accepted and no longer the intended composition. K0001 redirects the design to Starship Claudia; no runtime source changed.
 
@@ -31,7 +31,7 @@ Edition III implementation `0bccf6fef0168a3123716a11ab83f812da15bc61`; [Pages ru
 - world.js: official YouTube player, sampled clock with frame-rate interpolation and correction, optional original science instruments. Prior vignettes retained but disabled for the primary orrery experience.
 - Current risks: dynamic CSS3D import, depth-window compositing and native input on real browsers, viewport framing, frame pacing, startup and seek/pause behavior; no Edition III browser witness yet. Shared runtime regression tests unobserved.
 
-## Next — K0009: continuous industrial ballet
+## Next — K0010: rhythmic analyzer or continuous industrial ballet
 
 The human redirects the orrery into a continuous journey: seed ship near Earth, visible growth by material delivery and attachment, cislunar or solar staging, onward to the belt. Claudia remains the persistent observer focus; Earth recedes in significance. Pinch zoom between cinema module, vessel and neighborhood without changing physical ship dimensions. The detailed discussion and source recovery are in [Chronicle K0001](CHRONICLE.md).
 
@@ -53,7 +53,7 @@ K0007: consumed Eye #16–18 and six human screenshots of build 27f8205d. Integr
 
 ## Runtime Ears — optional instrument
 
-K0008 added native, locally enabled acoustic visualization via signed JIT Browser v0.5.0. [Canonical signed run](https://github.com/bonoj/bonoj.github.io/actions/runs/47387857243) · [JIT experimental evidence](https://github.com/bonoj/bonoj.github.io/blob/master/jit/mcp/EXPERIMENTS.md). No remote microphone permission or activation; no saved/streamed audio or public Memory feature trace. The native Connect menu enables a foreground-only, scope-limited four-minute session; page receives ephemeral RMS and three coarse band values, drives smoothed ember and local display. Pause video for original three-tone EAR TEST, then stop mic; retained local verdict is visible to consented JIT MCP DOM observation. No re-enrollment needed for signed in-place upgrade. Actual hardware, installed version and end-to-end observation unverified. Pages run [47388562724](https://github.com/bonoj/Abyss/actions/runs/47388562724) succeeded; public fetch not witnessed. Continue K0009 industrial ballet independently of optional acoustic witness. Do not treat microphone levels as a deterministic song score or try to extract a YouTube audio file.
+K0008 added native, locally enabled acoustic visualization via signed JIT Browser v0.5.0. [Canonical signed run](https://github.com/bonoj/bonoj.github.io/actions/runs/47387857243) · [JIT experimental evidence](https://github.com/bonoj/bonoj.github.io/blob/master/jit/mcp/EXPERIMENTS.md). No remote microphone permission or activation; no saved/streamed audio or public Memory feature trace. The native Connect menu enables a foreground-only, scope-limited four-minute session; page receives ephemeral RMS and three coarse band values, drives smoothed ember and local display. Pause video for original three-tone EAR TEST, then stop mic; retained local verdict is visible to consented JIT MCP DOM observation. No re-enrollment needed for signed in-place upgrade. Human screenshots at K0009 witness installed microphone and native-to-page delivery; bass calibration and beat inference remain unverified. See [EARS.md](EARS.md) for next analyzer and explicit diagnostic export design. Pages run [47388562724](https://github.com/bonoj/Abyss/actions/runs/47388562724) succeeded; public fetch not witnessed. Industrial ballet remains independent of analyzer development. Do not treat microphone levels as a deterministic song score or try to extract a YouTube audio file.
 
 ## Runtime Eyes — ordinary development cycle
 
