@@ -12,9 +12,9 @@ export function createConstruction(T,parent){
  const cargo=ship.add('claudia.cargo','long-arm');
  ship.align(seed,ship.port(seed,'radial-2'),cargo,ship.port(cargo,'aft'));
  const target=cargo.root.position.clone(),targetQ=cargo.root.quaternion.clone(),normal=ship.port(seed,'radial-2').n.clone();
- const staging=new T.Vector3(-13,-2,-8),stagingQ=new T.Quaternion().setFromAxisAngle(new T.Vector3(0,1,0),.3);
+ yard.root.updateMatrixWorld(true);const receiving=yard.registry.get('receiving-bay').root;const staging=receiving.localToWorld(new T.Vector3(0,1.4,0)),stagingQ=new T.Quaternion().setFromAxisAngle(new T.Vector3(0,1,0),.3);
  const approach=target.clone().addScaledVector(normal,2.3),parking=staging.clone().add(new T.Vector3(0,4,2));
- const offset=new T.Vector3(0,1.4,0),pickup=staging.clone().add(offset);
+ const offset=new T.Vector3(0,1.4,0),pickup=staging.clone().add(offset.clone().applyQuaternion(stagingQ));
  const ease=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x)};
  const lerp=(a,b,t)=>a.clone().lerp(b,ease(t));
  let attached=false,state='staged',last=0;
@@ -24,9 +24,9 @@ export function createConstruction(T,parent){
   if(t<70)unlink();
   if(t<44){state='staged';cargo.root.position.copy(staging);cargo.root.quaternion.copy(stagingQ);worker.root.position.copy(parking)}
   else if(t<49){state='pickup';cargo.root.position.copy(staging);cargo.root.quaternion.copy(stagingQ);worker.root.position.copy(lerp(parking,pickup,(t-44)/5))}
-  else if(t<64){state='transit';const u=ease((t-49)/15);cargo.root.position.copy(staging).lerp(approach,u);cargo.root.position.y+=Math.sin(u*Math.PI)*2.5;cargo.root.quaternion.copy(stagingQ).slerp(targetQ,u);worker.root.position.copy(cargo.root.position).add(offset)}
-  else if(t<70){state='alignment';cargo.root.position.copy(lerp(approach,target,(t-64)/6));cargo.root.quaternion.copy(targetQ);worker.root.position.copy(cargo.root.position).add(offset)}
-  else {if(!attached){ship.connect(seed,'radial-2',cargo,'aft');attached=true}state='attached';worker.root.position.copy(lerp(target.clone().add(offset),parking,(t-70)/13))}
+  else if(t<64){state='transit';const u=ease((t-49)/15);cargo.root.position.copy(staging).lerp(approach,u);cargo.root.position.y+=Math.sin(u*Math.PI)*2.5;cargo.root.quaternion.copy(stagingQ).slerp(targetQ,u);worker.root.position.copy(cargo.root.position).add(offset.clone().applyQuaternion(cargo.root.quaternion))}
+  else if(t<70){state='alignment';cargo.root.position.copy(lerp(approach,target,(t-64)/6));cargo.root.quaternion.copy(targetQ);worker.root.position.copy(cargo.root.position).add(offset.clone().applyQuaternion(cargo.root.quaternion))}
+  else {if(!attached){ship.connect(seed,'radial-2',cargo,'aft');attached=true}state='attached';worker.root.position.copy(lerp(target.clone().add(offset.clone().applyQuaternion(targetQ)),parking,(t-70)/13))}
   worker.root.quaternion.copy(cargo.root.quaternion);
  }
  function inspect(){const s=ship.inspect();return {state,attached,cargo:cargo.id,carrier:'tug.core',source:'yard.receiving',destination:'claudia.seed.radial-2',cargoPosition:cargo.root.position.toArray(),workerPosition:worker.root.position.toArray(),maxGap:s.maxGap,minFacing:s.minFacing,modules:s.modules,connections:s.connections,yardModules:yard.registry.size,workerModules:worker.registry.size,time:last}}
