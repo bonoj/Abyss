@@ -152,6 +152,25 @@ export function createKardashev(){
   controls.prepend(screen.querySelector('#k-flight'));controls.append(screen.querySelector('#k-time'));root.append(controls);
   document.body.append(root);const q=id=>document.getElementById(id);
   chapter=q('k-chapter');consolePanel=q('kardashev-console');labButton=q('k-lab');consolePanel.hidden=true;
+  // Native-only Ears input: coarse, ephemeral local feature values. No public Memory or audio persistence.
+  const ears=document.createElement('span');ears.id='k-ears';ears.hidden=true;ears.style.cssText='color:#a1f1ff;font-size:10px;align-self:center;font-variant-numeric:tabular-nums';controls.append(ears);
+  const testTone=document.createElement('button');testTone.type='button';testTone.textContent='EAR TEST';testTone.hidden=true;controls.append(testTone);
+  let earAt=0,earContext=null,earTimer=null;
+  const stopTone=()=>{if(earTimer!==null){clearTimeout(earTimer);earTimer=null}if(earContext){earContext.close().catch(()=>{});earContext=null}};
+  function clearEars(){ears.hidden=true;testTone.hidden=true;earAt=0;stopTone();claudia.setAcoustic(0,0)}
+  addEventListener('jit:ears',e=>{const v=e.detail;if(!v?.active){clearEars();return}const levels=[v.rms,v.low,v.mid,v.high];if(!levels.every(n=>Number.isInteger(n)&&n>=0&&n<=100))return;
+   earAt=performance.now();ears.hidden=false;testTone.hidden=false;ears.textContent='EARS · RMS '+v.rms+' · L '+v.low+' M '+v.mid+' H '+v.high;claudia.setAcoustic(v.rms/100,v.low/100);
+  });
+  addEventListener('pagehide',clearEars);
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)clearEars()});
+  setInterval(()=>{if(earAt&&performance.now()-earAt>1200)clearEars();if(playerState===1&&earContext)stopTone()},250);
+  testTone.onclick=async()=>{if(playerState===1){testTone.textContent='PAUSE VIDEO FIRST';return}stopTone();try{
+   const Audio=window.AudioContext||window.webkitAudioContext;if(!Audio)return;
+   const context=new Audio();earContext=context;await context.resume();if(earContext!==context)return;
+   const start=context.currentTime+.12;
+   [180,800,4000].forEach((hz,i)=>{const t=start+i*.75,o=context.createOscillator(),g=context.createGain();o.frequency.value=hz;o.connect(g);g.connect(context.destination);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.04,t+.03);g.gain.setValueAtTime(.04,t+.4);g.gain.linearRampToValueAtTime(0,t+.45);o.start(t);o.stop(t+.46)});
+   testTone.textContent='EAR TEST';earTimer=setTimeout(stopTone,2600)
+  }catch(e){stopTone();testTone.textContent='TEST UNAVAILABLE'}};
   let screenScale=1; q('k-smaller').onclick=()=>{screenScale=Math.max(.65,screenScale-.15);claudia.setScale(screenScale)};
   q('k-larger').onclick=()=>{screenScale=Math.min(1.2,screenScale+.15);claudia.setScale(screenScale)};
   q('k-center').onclick=()=>{screenScale=1;claudia.reset()};
