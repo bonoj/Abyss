@@ -1,0 +1,18 @@
+{
+  "schema": "conjoiner-workspace-pin/v0",
+  "workspace": "bonoj/Abyss/shell/codex/kardashev",
+  "repository": "bonoj/Conjoiner",
+  "version": "v0",
+  "revision": 2,
+  "ref": "f7a5b78a3268eb860377611681a05afc9148bfb5",
+  "manifest": "v0/MANIFEST.json",
+  "manifestBlob": "824cb49dc147d7d24ed0cefa26eec84e776b4b28",
+  "adoption": "Human-authorized local adoption for Kardashev only; parent Abyss/Shell and other Codex worlds retain existing authorities. Read-only compatibility recovery completed.",
+  "entry": [
+    "v0/CORE.md",
+    "v0/ROUTES.md",
+    "v0/WORKSPACE.md"
+  ],
+  "upgrade": "Explicit scoped human decision; verify compatibility and preserve previous pin.",
+  "rollback": "Remove this local adoption pointer and return to existing Sanctum/Gate and Abyss entry procedure; preserve Chronicle and source."
+}
