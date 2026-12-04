@@ -1,2 +1,105 @@
-// Kardashev world — unmounted until complete.
-export function createKardashev(){throw Error('World not mounted yet')}
+import * as T from 'https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js';
+// A playful, opt-in observatory. Distances and geometry are illustrative, power is calibrated.
+export function createKardashev(){
+ const group=new T.Group(), exhibits=new T.Group(), stars=new T.Group();group.add(stars,exhibits);
+ const palette={ice:0x7adfff,gold:0xffc36c,ink:0x10253c,white:0xfff3d3};
+ let seed=741;const rand=()=>{seed=(1664525*seed+1013904223)>>>0;return seed/4294967296};
+ const basic=(color,extra={})=>new T.MeshBasicMaterial({color,...extra});
+ const sphere=(r,color,parent,x=0,y=0,z=0)=>{const m=new T.Mesh(new T.SphereGeometry(r,32,20),basic(color));m.position.set(x,y,z);parent.add(m);return m};
+ function points(parent,coords,colors,size){let geo=new T.BufferGeometry();geo.setAttribute('position',new T.Float32BufferAttribute(coords,3));geo.setAttribute('color',new T.Float32BufferAttribute(colors,3));let p=new T.Points(geo,new T.PointsMaterial({size,vertexColors:true,transparent:true,opacity:.93,depthWrite:false,sizeAttenuation:true}));parent.add(p);return p}
+ function ring(parent,r,color,opacity=.5){const o=new T.Mesh(new T.TorusGeometry(r,.025,6,100),basic(color,{transparent:true,opacity}));o.rotation.x=Math.PI/2;parent.add(o);return o}
+ function halo(parent,r,color,opacity){let m=sphere(r,color,parent);m.material.transparent=true;m.material.opacity=opacity;m.material.depthWrite=false;m.material.blending=T.AdditiveBlending;return m}
+ function mesh(parent,geom,mat,x=0,y=0,z=0){let o=new T.Mesh(geom,mat);o.position.set(x,y,z);parent.add(o);return o}
+ const bg=[],bc=[];for(let i=0;i<1100;i++){let v=new T.Vector3(rand()-.5,rand()-.5,rand()-.5).normalize().multiplyScalar(12+rand()*37);bg.push(...v.toArray());let c=new T.Color().setHSL(.53+rand()*.14,.25,.48+rand()*.45);bc.push(c.r,c.g,c.b)}points(stars,bg,bc,.075);
+ const modes=['home','ladder','star','galaxy'], groups=modes.map(()=>{let g=new T.Group();exhibits.add(g);return g});
+ const [home,ladder,stellar,galactic]=groups;
+ // Planet, continents and a grid of tiny lights.
+ const planet=new T.Group();home.add(planet);
+ mesh(planet,new T.SphereGeometry(2.15,48,32),new T.MeshStandardMaterial({color:0x205996,roughness:.88}));
+ let pc=[],cc=[];for(let i=0;i<1800;i++){let y=rand()*2-1,a=rand()*Math.PI*2,x=Math.sqrt(1-y*y)*Math.cos(a),z=Math.sqrt(1-y*y)*Math.sin(a);let land=Math.sin(x*7+z*4)+Math.cos(y*9-x*2)+Math.sin(z*12+y*5);if(land>.65){pc.push(x*2.17,y*2.17,z*2.17);let c=new T.Color(land>1.8?0xffd49a:0x70ba8c);cc.push(c.r,c.g,c.b)}}points(planet,pc,cc,.077);
+ halo(planet,2.24,0x43adff,.11);halo(planet,2.37,0x379bff,.045);
+ const homeArray=new T.Group();home.add(homeArray);ring(homeArray,3.35,palette.ice);ring(homeArray,4.15,palette.ice,.2);
+ const panels=[];for(let i=0;i<80;i++){let a=i*2.399963,r=i%2?3.35:4.15,p=mesh(homeArray,new T.BoxGeometry(.33,.035,.58),basic(0x76dcff),Math.cos(a)*r,0,Math.sin(a)*r);p.rotation.y=-a;panels.push(p)}
+ // A literal light experiment: identical emitters, different distance.
+ const lampA=new T.Group(),lampB=new T.Group();ladder.add(lampA,lampB);lampA.position.set(-2.7,0,0);lampB.position.set(2.7,0,-3);
+ for(const g of [lampA,lampB]){sphere(.48,palette.gold,g);halo(g,.8,palette.gold,.12);halo(g,1.1,palette.gold,.04)}
+ const detector=new T.Group();ladder.add(detector);detector.position.set(0,-2.4,2.6);ring(detector,.7,palette.ice);sphere(.25,palette.ice,detector);
+ const rays=[];for(let k=0;k<2;k++){let g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(new Float32Array(6),3));let l=new T.Line(g,new T.LineBasicMaterial({color:k?0xffc36c:0x85dfff,transparent:true,opacity:.75}));ladder.add(l);rays.push(l)}
+ const orbitGrid=new T.Group();ladder.add(orbitGrid);for(let i=1;i<=4;i++)ring(orbitGrid,i*1.5,0x587e9f,.15);
+ // Stellar swarm: panels in many independently oriented orbits, no solid shell.
+ sphere(1.45,0xffd49b,stellar);halo(stellar,1.85,0xffa95a,.18);halo(stellar,2.15,0xffb967,.065);
+ const swarms=[];for(let j=0;j<8;j++){let g=new T.Group();g.rotation.set(j*.51,j*.8,j*.31);stellar.add(g);let radius=2.7+j*.28;ring(g,radius,0x89ceef,.22);for(let i=0;i<25;i++){let a=i*Math.PI*2/25+j*.27;let p=mesh(g,new T.BoxGeometry(.34,.045,.63),basic(j%2?0xf4bd70:0x68c9f5),Math.cos(a)*radius,0,Math.sin(a)*radius);p.rotation.y=-a;swarms.push(p)}}
+ // Galaxy: logarithmic spiral arms and a bright galactic nucleus.
+ const gal=new T.Group();galactic.add(gal);const gp=[],gc=[];for(let i=0;i<4600;i++){let r=.16+Math.sqrt(rand())*6.5,arm=i%4,a=arm*Math.PI/2+r*.83+(rand()-.5)*(.65+.2*r),y=(rand()-.5)*(.16+1.2*Math.exp(-r));gp.push(Math.cos(a)*r,y,Math.sin(a)*r);let c=new T.Color().setHSL(.08+rand()*.52,.55,.53+rand()*.42);gc.push(c.r,c.g,c.b)}points(gal,gp,gc,.083);sphere(.44,palette.gold,gal);halo(gal,.8,palette.gold,.12);
+ const nodes=[];for(let j=0;j<100;j++){let r=.9+rand()*5.6,a=j*2.399963;let n=sphere(.065,0x82faff,gal,Math.cos(a)*r,.15,Math.sin(a)*r);nodes.push(n)}
+ let mode=0,amount=.25,dist=2,ready=false,player=null,follow=false,clock=0,duration=0,playerState=null,playerError=null,root=null,lastRead=-1;
+ const copy=[
+  ['A WORLD','Every city, every machine, every little light.','Turn the dial. How much of a planet can you power?'],
+  ['A LIGHT IN THE DARK','Two equally bright stars. One is farther away.','Move the far star. Which would look brighter from your telescope?'],
+  ['A SUN','What if a civilization caught the light of its entire star?','Grow a swarm of orbiting collectors.'],
+  ['A GALAXY','One star is only the beginning.','Light up the stars of an entire civilization.']
+ ];
+ const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+ const power=k=>Math.pow(10,10*k+6);
+ const formatPower=k=>{let p=10*k+6;return '10^'+p.toFixed(1)+' watts'};
+ let title,sub,hint,reading,dial,dialLabel,buttons,followButton,timeLabel;
+ function apply(){
+  groups.forEach((g,i)=>g.visible=i===mode);
+  panels.forEach((p,i)=>p.visible=i<Math.round(amount*panels.length));
+  swarms.forEach((p,i)=>p.visible=i<Math.round(amount*swarms.length));
+  nodes.forEach((p,i)=>p.visible=i<Math.round(amount*nodes.length));
+  lampB.position.z=2.6-2.5*dist;lampB.position.x=0;lampA.position.set(-2.5,0,0);
+  for(let i=0;i<2;i++){const a=rays[i].geometry.attributes.position;a.setXYZ(0,...[lampA,lampB][i].position.toArray());a.setXYZ(1,...detector.position.toArray());a.needsUpdate=true;rays[i].geometry.computeBoundingSphere()}
+  if(!root)return;
+  title.textContent=copy[mode][0];sub.textContent=copy[mode][1];hint.textContent=copy[mode][2];
+  dialLabel.textContent=mode===1?'Move the distant candle':'Civilization energy reach';
+  dial.value=mode===1?String((dist-1)/7):String(amount);
+  const k=mode===0?.7+.3*amount:mode===2?1+amount:2+amount;
+  reading.textContent=mode===1?'Distance × '+dist.toFixed(1)+' · apparent brightness '+(100/(dist*dist)).toFixed(1)+'% of an equal candle at unit distance':'K '+k.toFixed(2)+' · '+formatPower(k);
+  buttons.forEach((b,i)=>{b.classList.toggle('on',i===mode);b.setAttribute('aria-pressed',String(i===mode))});
+  followButton.textContent=follow?'✦ SONG FLIGHT ON':'✦ SONG FLIGHT';followButton.setAttribute('aria-pressed',String(follow));
+ }
+ function choose(i){mode=clamp(i,0,3);amount=mode===0?.25:.45;apply()}
+ function attachView({renderer,camera}){
+  document.querySelector('#title h1').textContent='KARDASHEV';
+  for(const id of ['meteor','sieveToggle']){const e=document.getElementById(id);if(e)e.style.display='none'}
+  const css=document.createElement('style');css.textContent=`
+  #kardashev-deck{position:fixed;inset:0;z-index:20;pointer-events:none;color:#e9f6ff;font:13px system-ui;--gold:#ffd296}
+  #kardashev-deck *{box-sizing:border-box}#kardashev-deck button,#kardashev-deck input,#kardashev-deck a,#kardashev-screen{pointer-events:auto}
+  #kardashev-screen{position:absolute;right:12px;top:64px;width:clamp(240px,34vw,460px);padding:8px;background:#07111de8;border:1px solid #58758b;border-radius:13px;box-shadow:0 8px 32px #0009}
+  #kardashev-screen iframe{display:block;border:0;width:100%;height:max(200px,calc((clamp(240px,34vw,460px) - 16px)*.5625));background:#000;border-radius:6px}
+  #kardashev-screen .credit{display:flex;justify-content:space-between;gap:7px;align-items:center;margin-top:7px;font-size:10px;color:#a9bfd5}
+  #kardashev-screen a{color:#ffd296;text-decoration:underline}
+  #kardashev-console{position:absolute;bottom:76px;left:50%;transform:translateX(-50%);width:min(94vw,680px);padding:12px;background:#07111dee;border:1px solid #58758b;border-radius:14px;pointer-events:auto;box-shadow:0 8px 24px #0007}
+  #kardashev-console h2{font:500 24px Georgia;margin:0;color:var(--gold);letter-spacing:.13em}
+  #kardashev-console p{margin:5px 0;line-height:1.3}
+  #kardashev-console .hint{color:#9eb9ce;font-size:12px}
+  #kardashev-console .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin:9px 0}
+  #kardashev-deck button{border:1px solid #627e92;background:#122638;color:#d5ebff;padding:9px 4px;border-radius:8px;font:600 11px system-ui;min-height:40px;white-space:nowrap}
+  #kardashev-deck button.on,#kardashev-deck button[aria-pressed=true]{background:#403622;border-color:#ffd296;color:#ffd296}
+  #kardashev-console input{width:100%;accent-color:#ffd296;height:24px;margin:0}
+  #kardashev-console .reading{color:#a1f1ff;font-variant-numeric:tabular-nums;font-size:13px}
+  #kardashev-screen .flight{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:6px}
+  #kardashev-screen .flight button{padding:5px 8px;min-height:32px}
+  @media(max-width:680px) and (orientation:portrait){#kardashev-screen{top:51px;right:50%;transform:translateX(50%);width:min(92vw,370px)}#kardashev-screen iframe{height:max(200px,min(49vw,200px))}#kardashev-console{bottom:60px;padding:9px}#kardashev-console h2{font-size:19px}#kardashev-console .steps{margin:5px 0}#kardashev-console button{font-size:10px;min-height:36px}#kardashev-console p{font-size:12px}}
+  @media(max-height:550px) and (orientation:landscape){#kardashev-screen{top:8px;right:8px;width:36vw;min-width:235px}#kardashev-screen iframe{height:200px}#kardashev-console{left:8px;transform:none;width:47vw;bottom:8px;padding:8px}#kardashev-console h2{font-size:17px}#kardashev-console p{font-size:11px;margin:3px 0}#kardashev-console .steps{margin:4px 0}#kardashev-console button{font-size:9px;min-height:30px}}
+  `;document.head.append(css);
+  root=document.createElement('div');root.id='kardashev-deck';
+  root.innerHTML='<section id="kardashev-screen" aria-label="Music video"><iframe id="kardashev-player" title="Keeping Up With The Kardashevs by Peter Hill" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><div class="credit"><span>KEEPING UP WITH THE KARDASHEVS · PETER HILL</span><a href="https://www.youtube.com/watch?v=NrzbZaSMa_k" target="_blank" rel="noopener">YouTube</a></div><div class="flight"><button type="button" id="k-flight" aria-pressed="false">✦ SONG FLIGHT</button><span id="k-time">Manual exploration</span></div></section><section id="kardashev-console"><h2 id="k-title"></h2><p id="k-sub"></p><p id="k-hint" class="hint"></p><div class="steps"><button type="button">🌍 World</button><button type="button">✦ Light</button><button type="button">☀ Star</button><button type="button">✺ Galaxy</button></div><label for="k-dial" id="k-label"></label><input id="k-dial" type="range" min="0" max="1" step=".01" value=".25"><div id="k-reading" class="reading" aria-live="polite"></div></section>';
+  document.body.append(root);const q=id=>document.getElementById(id);
+  title=q('k-title');sub=q('k-sub');hint=q('k-hint');reading=q('k-reading');dial=q('k-dial');dialLabel=q('k-label');followButton=q('k-flight');timeLabel=q('k-time');buttons=[...root.querySelectorAll('.steps button')];
+  buttons.forEach((b,i)=>b.onclick=()=>{follow=false;choose(i)});
+  dial.oninput=()=>{follow=false;if(mode===1)dist=1+7*Number(dial.value);else amount=Number(dial.value);apply()};
+  followButton.onclick=()=>{if(!ready){timeLabel.textContent='Player not ready — explore manually';return}follow=!follow;apply()};
+  const iframe=q('kardashev-player');iframe.src='https://www.youtube.com/embed/NrzbZaSMa_k?enablejsapi=1&playsinline=1&controls=1&origin='+encodeURIComponent(location.origin);
+  function connect(){if(player)return;player=new YT.Player(iframe,{events:{onReady:()=>{ready=true;timeLabel.textContent='Ready · press play in video'},onStateChange:e=>{playerState=e.data},onError:e=>{playerError=e.data;ready=false;follow=false;timeLabel.textContent='Video unavailable here · open YouTube';apply()}}})}
+  if(globalThis.YT?.Player)connect();else{globalThis.onYouTubeIframeAPIReady=connect;const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';s.onerror=()=>{timeLabel.textContent='Player controls unavailable · explore manually'};document.head.append(s)}
+  apply();
+ }
+ function update(dt,now){
+  const d=Math.min(Math.max(dt,0),.1);planet.rotation.y+=d*.12;homeArray.rotation.y+=d*.21;stellar.children.forEach((g,i)=>{if(g.isGroup)g.rotation.y+=d*(.12+i*.017)});gal.rotation.y+=d*.055;stars.rotation.y+=d*.007;
+  if(ready&&now-lastRead>.2){lastRead=now;try{clock=player.getCurrentTime()||0;duration=player.getDuration()||0;if(duration>0){let seconds=Math.floor(clock);timeLabel.textContent=(follow?'Song flight · ':'')+Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');if(follow&&playerState===1){let p=clamp(clock/duration,0,.9999),next=Math.floor(p*4);if(mode!==next)choose(next);let v=p*4-next;if(mode===1)dist=1+7*v;else amount=v;apply()}}}catch(e){playerError=String(e)}}
+ }
+ function inspect(){return {world:'kardashev',mode:modes[mode],amount,distanceRatio:dist,relativeFlux:1/(dist*dist),player:{ready,state:playerState,clock,duration,follow,error:playerError,videoId:'NrzbZaSMa_k'},calibration:'K=(log10(P watts)-6)/10; geometry illustrative; song flight uses duration quartiles, not lyric cues',collectors:{planet:panels.filter(p=>p.visible).length,stellar:swarms.filter(p=>p.visible).length,galactic:nodes.filter(p=>p.visible).length}}}
+ apply();return {group,attachView,update,inspect};
+}
