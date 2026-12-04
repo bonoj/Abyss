@@ -21,7 +21,7 @@ A musical voyage aboard an evolving procedural starship whose permanent cinema m
 - Reuse actual StrandStone and StrandIce factories; prefer OrbitalConstruction Expedition E2 configurable factory for the next design, with Icarus Orbital Foundry as a compatible procedural reference; keep provenance. No unnecessary new engine, shader fork, or remote first-party runtime dependency.
 - Science remains optional. Clearly separate illustrative scales, real engineering constraints and speculative futures. No required quizzes or interruption to the song. Do not expand semantic content until the vessel and voyage are satisfying.
 
-## Current handoff — K0005 closed (E2 factory extraction)
+## Current handoff — K0006 integration candidate
 
 Edition III implementation `0bccf6fef0168a3123716a11ab83f812da15bc61`; [Pages run 47371751888](https://github.com/bonoj/Abyss/actions/runs/47371751888) completed successfully. Exact source readback. The latest runtime witness is for Edition II (executing 62382a69, 59.9 displayed FPS, song at 0:50); user accepted drag and sync, rejected floating-card composition and discontinuous motion. Edition III is retained as an executable historical candidate, not visually accepted and no longer the intended composition. K0001 redirects the design to Starship Claudia; no runtime source changed.
 
@@ -31,7 +31,7 @@ Edition III implementation `0bccf6fef0168a3123716a11ab83f812da15bc61`; [Pages ru
 - world.js: official YouTube player, sampled clock with frame-rate interpolation and correction, optional original science instruments. Prior vignettes retained but disabled for the primary orrery experience.
 - Current risks: dynamic CSS3D import, depth-window compositing and native input on real browsers, viewport framing, frame pacing, startup and seek/pause behavior; no Edition III browser witness yet. Shared runtime regression tests unobserved.
 
-## Next — K0006: visible seed, yard and tug transfer
+## Next — K0007: witness and refine integrated construction
 
 The human redirects the orrery into a continuous journey: seed ship near Earth, visible growth by material delivery and attachment, cislunar or solar staging, onward to the belt. Claudia remains the persistent observer focus; Earth recedes in significance. Pinch zoom between cinema module, vessel and neighborhood without changing physical ship dimensions. The detailed discussion and source recovery are in [Chronicle K0001](CHRONICLE.md).
 
@@ -44,6 +44,10 @@ Implementation commits: station165.js 3f08aee9, vessel 1bd0b5f9, Eye 15c834e6, W
 K0004 supersedes the V1.65 proxy approach: the human's actual reference is **Expedition E2 / Accreted habitation**, not archive. See [STORYBOARD.md](STORYBOARD.md) and Chronicle K0004. Observations #14 and #15 consumed; screenshots confirm actual first ship rendering and identify composition defects. Next arrow: extract the real E2 catalog, materials, batching, port/attachment solver and original habitat/yard recipes into a scoped factory, verify parity, then establish one visible tug/cargo transfer. Do not import legacy UI or renderer ownership. Remove local Hermeticon shell from primary ship scene only during implementation. No runtime edits K0004. Preserve native cinema and Eye transport.
 
 K0005 result: [expedition.mjs](expedition.mjs) actual E2 factory and original habitat/yard recipes, [reference viewer](https://bonoj.github.io/Abyss/shell/codex/kardashev/e2/), [test run](https://github.com/bonoj/Abyss/actions/runs/47381587363) passed with real Three.js. Habitat 25 modules/24 links/145872 triangles; yard 17/16/86184; 37 kinds, near-zero port gaps and opposite normals; deterministic replay and connection rejection passed. Actual GPU appearance not witnessed. Existing Claudia unchanged. Next integrate a bounded seed/yard/tug and one staged module transfer, preserving cinema and removing local shell; use E2 solver and expose custody through Eye. Do not equate graph correctness with visual acceptance.
+
+K0006 human correction: no separate visual laboratory; inspect actual E2 geometry inside the shared Abyss world. User witnessed reference viewer and noted oddly rotated panels, not merely lighting. Source core comparison exact apart from dirty callback; cause of perceived misalignment unresolved. Preserve E2 source rather than rewrite to hide the issue. K0006 integrates [construction.mjs](construction.mjs) with E2 octagon seed, neck/workshop, actual yard recipe, small pod/service/dock worker and persistent long-arm cargo at receiving platform. Song-time pickup 44–49, transfer 49–64, alignment 64–70, attachment at 70, return by 83; backwards seek releases the connection. Local ring/glass and ice crown removed, shared Arcana untouched. Cinema remains on seed; scoped Athanor lighting matches E2 exposure, colors and intensities; shadow pass not enabled in this integration. Cargo is a prebuilt module, not raw resource fabrication. Worker offset follows cargo rotation during transport; no articulated grapple or collision solver yet. Eye adds construction state, positions and joint metrics. Next: human/runtime witness of composition, investigate panel alignment in context, improve worker/grapple and framing. Do not use the standalone reference viewer as a required step.
+
+Implementation commits: construction a0841ca6, vessel 0e0e5621, lighting ab702515, Eye 5ec65b10, test 6d4ca14f. Existing world entry unchanged. Prior source preserved in history. 
 
 ## Runtime Eyes — ordinary development cycle
 
