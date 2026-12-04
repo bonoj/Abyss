@@ -4,7 +4,7 @@
 
 ## Purpose
 
-A musical, manipulable Hermeticon: a procedural vessel and orrery whose central cinema carries *Keeping Up With The Kardashevs* through the ascent of civilization. Discovery precedes explanation. The music is the emotional and temporal spine; engineering, energy scales, parallax, standard candles and the distance ladder become optional physical experiences rather than lessons. This is creative play, not a commercial research program.
+A musical voyage aboard an evolving procedural starship whose permanent cinema module carries *Keeping Up With The Kardashevs* through the ascent of civilization. Discovery precedes explanation. The music is the emotional and temporal spine; engineering, energy scales, parallax, standard candles and the distance ladder become optional physical experiences rather than lessons. This is creative play, not a commercial research program.
 
 ## Cold boot — “Abyss Kardashev”
 
@@ -16,14 +16,14 @@ A musical, manipulable Hermeticon: a procedural vessel and orrery whose central 
 ## Protected invariants
 
 - Reuse shared Athanor, Hermeticon and Arcana. Entropy remains default. Preserve all other worlds; scope the cinema rendering hooks to Kardashev.
-- Preserve official YouTube playback, native controls, timeline synchronization, drag, scaling, orbit/pinch, and an unobstructed Watch option. One iframe; no reload on mode changes. The central screen belongs in the world, not a detached billboard. Foreground machinery must genuinely occlude it.
+- Preserve official YouTube playback, native controls, timeline synchronization, drag, scaling, orbit/pinch, and an unobstructed Watch option. One iframe; no reload on mode changes. The screen belongs to a stable physical ship module, not a detached billboard. Foreground machinery must genuinely occlude it.
 - Continuous render-rate motion; sampled media time determines narrative state, not animation frame cadence. Seeks and pause must not corrupt the score. Smooth orbital changes are an experiential requirement, not a claim established by average FPS.
-- Reuse actual StrandStone and StrandIce factories and extracted OrbitalConstruction components; keep provenance. No unnecessary new engine, shader fork, or remote first-party runtime dependency.
-- Science remains optional. Clearly separate illustrative scales, real engineering constraints and speculative futures. No required quizzes or interruption to the song. Do not expand semantic content until the orrery is satisfying.
+- Reuse actual StrandStone and StrandIce factories; prefer the preserved OrbitalConstruction V1.65 exterior vocabulary for the next design, with Icarus Orbital Foundry as a compatible procedural reference; keep provenance. No unnecessary new engine, shader fork, or remote first-party runtime dependency.
+- Science remains optional. Clearly separate illustrative scales, real engineering constraints and speculative futures. No required quizzes or interruption to the song. Do not expand semantic content until the vessel and voyage are satisfying.
 
-## Current handoff — K0000 closed
+## Current handoff — K0001 closed (planning only)
 
-Edition III implementation `0bccf6fef0168a3123716a11ab83f812da15bc61`; [Pages run 47371751888](https://github.com/bonoj/Abyss/actions/runs/47371751888) completed successfully. Exact source readback. The latest runtime witness is for Edition II (executing 62382a69, 59.9 displayed FPS, song at 0:50); user accepted drag and sync, rejected floating-card composition and discontinuous motion. Edition III is a candidate, not visually accepted.
+Edition III implementation `0bccf6fef0168a3123716a11ab83f812da15bc61`; [Pages run 47371751888](https://github.com/bonoj/Abyss/actions/runs/47371751888) completed successfully. Exact source readback. The latest runtime witness is for Edition II (executing 62382a69, 59.9 displayed FPS, song at 0:50); user accepted drag and sync, rejected floating-card composition and discontinuous motion. Edition III is retained as an executable historical candidate, not visually accepted and no longer the intended composition. K0001 redirects the design to Starship Claudia; no runtime source changed.
 
 - vessel.js: CSS3D screen behind alpha WebGL, transparent depth-writing proxy, before/after-render synchronization, inherited orrery hardware, basalt and ice.
 - orbital-parts.js: source-extracted station primitives from OrbitalConstruction (not full E2 catalog).
@@ -31,11 +31,13 @@ Edition III implementation `0bccf6fef0168a3123716a11ab83f812da15bc61`; [Pages ru
 - world.js: official YouTube player, sampled clock with frame-rate interpolation and correction, optional original science instruments. Prior vignettes retained but disabled for the primary orrery experience.
 - Current risks: dynamic CSS3D import, depth-window compositing and native input on real browsers, viewport framing, frame pacing, startup and seek/pause behavior; no Edition III browser witness yet. Shared runtime regression tests unobserved.
 
-## Next — K0001: witness and refine the orbital cinema
+## Next — K0002: Starship Claudia geometry plan
 
-Recover actual executing SHA and observable runtime first. Inspect the full cinema/orrery composition, not just object counts or source. Confirm front and rear crossing against the depth plane; native controls, drag, scale and Watch; frame-to-frame continuity during play, pause and seek. Compare to Palehorse and the human's Edition II witness. Make a bounded correction where evidence supports it; if observation capability is absent, record the blocker rather than claim a visual pass. Human judgment determines whether we proceed to semantic engineering.
+The human redirects the orrery into a continuous journey: seed ship near Earth, visible growth by material delivery and attachment, cislunar or solar staging, onward to the belt. Claudia remains the persistent observer focus; Earth recedes in significance. Pinch zoom between cinema module, vessel and neighborhood without changing physical ship dimensions. The detailed discussion and source recovery are in [Chronicle K0001](CHRONICLE.md).
 
-Deferred frontier: integrated energy-scale progression, lunar industry, Mars communication, stellar swarm, galactic scale, parallax and standard-candle discovery; retain the recurring ember and lyric-timed score.
+Planning frontier: agree an asymmetric keel and stable cinema module, module attachment graph, V1.65 source extraction boundary, camera-relative multiscale composition, and construction/transport choreography. [Icarus foundry](https://github.com/bonoj/bonoj.github.io/blob/master/jit/icarus/reference/orbital-foundry.js) is actual procedural 3D; current Icarus executable is 2D Canvas. The archived Original V1.65 station is retained in OrbitalConstruction index.html; exact separate historical commit unresolved. No import or runtime changes until authorized. Preserve the existing player and depth-compositing mechanisms as candidates requiring a rendered witness.
+
+Deferred: integrated Kardashev progression, light-time, lunar industry, parallax and standard candles as optional discoveries within the voyage. No compulsory instruction.
 
 ## Provenance and recovery
 
