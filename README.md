@@ -19,6 +19,8 @@
 
 **Sylva — seasonal ecology frontier:** [Sylva README and turn handoff](shell/codex/sylva/README.md). Open with [`?world=sylva`](https://bonoj.github.io/Abyss/shell/?world=sylva). Independent ecological state on shared Shell; Entropy remains default and Strand unchanged.
 
+**Kardashev — orbital cinema:** [Claudia README and Conjoiner handoff](shell/codex/kardashev/README.md). Open with [`?world=kardashev`](https://bonoj.github.io/Abyss/shell/?world=kardashev). Independent creative frontier on shared Shell; scoped local method pin and Chronicle. Entropy remains default.
+
 ## What Shell contains
 
 ```text
