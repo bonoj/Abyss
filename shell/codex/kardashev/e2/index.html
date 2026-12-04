@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>E2 · Reference specimens</title><style>
+html,body{margin:0;overflow:hidden;background:#06080c;color:#d5dce3;font:14px system-ui}canvas{display:block;touch-action:none}header{position:fixed;inset:12px 12px auto;display:flex;gap:8px;flex-wrap:wrap;align-items:center}button,select{background:#111d27;color:inherit;border:1px solid #637585;border-radius:8px;padding:10px;font:inherit}#readout{position:fixed;bottom:12px;left:12px;right:12px;text-align:center;pointer-events:none;color:#b8c6d2}#fault{position:fixed;top:85px;left:12px;color:#ffb196}
+</style></head><body><header><select id="choice" aria-label="Reference composition"><option value="habitat">Accreted habitation</option><option value="yard">Construction yard</option></select><button id="home">Home</button><button id="detail">Detail on</button><a href="../../../?world=kardashev" style="color:#c7b58b">Claudia</a></header><div id="fault"></div><div id="readout">Loading E2</div><script type="module">
+import * as T from 'https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js';
+import {OrbitControls} from 'https://esm.sh/three@0.180.0/examples/jsm/controls/OrbitControls.js?bundle';
+import {createExpedition} from '../expedition.mjs';
+try{
+ const scene=new T.Scene();scene.background=new T.Color(0x05070a);
+ const renderer=new T.WebGLRenderer({antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,1.7));renderer.outputColorSpace=T.SRGBColorSpace;renderer.toneMapping=T.ACESFilmicToneMapping;renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;renderer.shadowMap.autoUpdate=false;document.body.prepend(renderer.domElement);
+ const camera=new T.PerspectiveCamera(42,1,.1,600),controls=new OrbitControls(camera,renderer.domElement);controls.enableDamping=true;
+ scene.add(new T.HemisphereLight(0xa6b6ce,0x465565,.8));const sun=new T.DirectionalLight(0xfff2d9,3);sun.position.set(-22,35,24);sun.castShadow=true;sun.shadow.mapSize.set(1536,1536);Object.assign(sun.shadow.camera,{left:-26,right:26,top:26,bottom:-26,near:1,far:100});sun.shadow.bias=-.00015;sun.shadow.normalBias=.018;scene.add(sun);
+ let x,detail=true;const choice=document.getElementById('choice'),label=document.getElementById('readout');
+ function home(){const box=new T.Box3().setFromObject(x.root),center=box.getCenter(new T.Vector3()),size=box.getSize(new T.Vector3());controls.target.copy(center);const radius=Math.max(size.x,size.y,size.z)*1.4/Math.min(1,camera.aspect);camera.position.copy(center).add(new T.Vector3(.53,.52,.67).normalize().multiplyScalar(radius));controls.update()}
+ function load(){x?.dispose();x=createExpedition(T,{parent:scene,detailOn:detail,dirty:()=>renderer.shadowMap.needsUpdate=true});const a=x.compose(choice.value);home();renderer.shadowMap.needsUpdate=true;label.textContent=a.modules+' modules · '+a.connections+' joints · '+a.triangles.toLocaleString()+' batched triangles · gap '+a.maxGap.toExponential(1);window.e2Inspect=()=>x.inspect()}
+ function resize(){renderer.setSize(innerWidth,innerHeight);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix()}
+ addEventListener('resize',resize);resize();load();choice.onchange=load;document.getElementById('home').onclick=home;document.getElementById('detail').onclick=e=>{detail=!detail;e.target.textContent=detail?'Detail on':'Detail off';for(const m of x.registry.values())m.root.userData.layers.detail.visible=detail;renderer.shadowMap.needsUpdate=true};
+ renderer.setAnimationLoop(()=>{controls.update();renderer.render(scene,camera)});
+}catch(e){document.getElementById('fault').textContent=String(e);console.error(e)}
+</script></body></html>
