@@ -5,15 +5,17 @@ import {createEntropy} from './codex/entropy/world.js';
 import {createEuropa} from './codex/europa/world.js';
 import {createStrand} from './codex/strand/world.js';
 import {createSylva} from './codex/sylva/world.js';
+import {createKardashev} from './codex/kardashev/world.js';
 const selection=new URLSearchParams(location.search).get('world');
+const kardashev=selection==='kardashev';
 const europa=selection==='europa';
 const strand=selection==='strand';
 const sylva=selection==='sylva';
 const settlement=sylva&&new URLSearchParams(location.search).get('settlement')==='1';
 const causal=settlement&&new URLSearchParams(location.search).get('carrier')==='causal';
 const constrained=settlement&&new URLSearchParams(location.search).get('carrier')==='constrained';
-const world=sylva?createSylva({settlement,causal,constrained}):strand?createStrand():europa?createEuropa():createEntropy();
-globalThis.Athanor.mount(sylva?'sylva':strand?'strand':europa?'europa':'entropy',world);
+const world=kardashev?createKardashev():sylva?createSylva({settlement,causal,constrained}):strand?createStrand():europa?createEuropa():createEntropy();
+globalThis.Athanor.mount(kardashev?'kardashev':sylva?'sylva':strand?'strand':europa?'europa':'entropy',world);
 world.attachView(globalThis.Athanor.view());
 
 
