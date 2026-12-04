@@ -156,7 +156,7 @@ export function createKardashev(){
   q('k-larger').onclick=()=>{screenScale=Math.min(1.2,screenScale+.15);claudia.setScale(screenScale)};
   q('k-center').onclick=()=>{screenScale=1;claudia.reset()};
   labButton.onclick=()=>{consolePanel.hidden=!consolePanel.hidden;labButton.setAttribute('aria-pressed',String(!consolePanel.hidden));if(!consolePanel.hidden){follow=false;apply()}};
-  let watch=false;const watchButton=q('k-watch');watchButton.onclick=()=>{watch=!watch;claudia.watchMode(watch);watchButton.textContent=watch?'ORRERY':'WATCH';watchButton.setAttribute('aria-pressed',String(watch))};
+  let watch=false;const watchButton=q('k-watch');watchButton.onclick=()=>{watch=!watch;claudia.watchMode(watch);watchButton.textContent=watch?'SHIP':'WATCH';watchButton.setAttribute('aria-pressed',String(watch))};
   try{await claudia.attach(screen,{renderer,camera},grip)}catch(error){playerError='Spatial cinema unavailable: '+String(error);screen.style.cssText='position:absolute;left:5%;top:22%;width:90%;height:auto';const fallback=document.createElement('style');fallback.textContent='#kardashev-screen iframe{width:100%!important;height:auto!important;aspect-ratio:16/9;min-height:200px}';document.head.append(fallback);grip.textContent='CINEMA FALLBACK';watchButton.disabled=true;}
   title=q('k-title');sub=q('k-sub');hint=q('k-hint');reading=q('k-reading');dial=q('k-dial');dialLabel=q('k-label');followButton=q('k-flight');timeLabel=q('k-time');fluxBar=q('k-flux');skyStrip=q('k-sky');jumpButton=q('k-jump');buttons=[...root.querySelectorAll('.steps button')];
   buttons.forEach((b,i)=>b.onclick=()=>{follow=false;choose(i)});
