@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import {createExpedition} from './expedition.mjs';
 import assert from 'node:assert/strict';
-for(const [kind,count] of [['habitat',24],['yard',17]]){
+for(const [kind,count] of [['habitat',25],['yard',17]]){
  const x=createExpedition(THREE);const a=x.compose(kind);
  console.log(kind,JSON.stringify({...a,graph:undefined,links:undefined}));
  assert.equal(a.modules,count);assert.equal(a.connections,count-1);
