@@ -15,6 +15,23 @@ export function createKardashev(){
  const bg=[],bc=[];for(let i=0;i<1100;i++){let v=new T.Vector3(rand()-.5,rand()-.5,rand()-.5).normalize().multiplyScalar(12+rand()*37);bg.push(...v.toArray());let c=new T.Color().setHSL(.53+rand()*.14,.25,.48+rand()*.45);bc.push(c.r,c.g,c.b)}points(stars,bg,bc,.075);
  const modes=['home','parallax','ladder','star','galaxy'], groups=modes.map(()=>{let g=new T.Group();exhibits.add(g);return g});
  const [home,parallax,ladder,stellar,galactic]=groups;
+ // Time-scored vignettes live around the cinema, leaving the original lab intact.
+ const vignette=new T.Group();group.add(vignette);
+ const emberScene=new T.Group(),machineScene=new T.Group(),marsScene=new T.Group(),voyageScene=new T.Group();vignette.add(emberScene,machineScene,marsScene,voyageScene);
+ const emberCore=sphere(.48,0xffc36c,emberScene,0,-4.8,1);const emberHalo=halo(emberCore,1.25,0xff7a28,.12);
+ const gears=[];for(let i=0;i<3;i++){let g=new T.Group();g.position.set(-4+i*4,-4.4,-1);machineScene.add(g);gears.push(g);let r=1.05+i*.18;const tor=ring(g,r,0xe5ac5c,.8);tor.rotation.x=0;for(let j=0;j<16;j++){let a=j*Math.PI/8,o=mesh(g,new T.BoxGeometry(.26,.37,.16),basic(0xcba15f),Math.cos(a)*r,Math.sin(a)*r,0);o.rotation.z=a-Math.PI/2}}
+ const earth=sphere(1.05,0x4698e3,marsScene,-5.2,-3,0),mars=sphere(.86,0xc66a43,marsScene,5.2,-3,0);halo(earth,1.1,0x55c7ff,.12);halo(mars,.95,0x8dcfff,.12);
+ const beamLine=new T.Line(new T.BufferGeometry().setFromPoints([earth.position,mars.position]),new T.LineDashedMaterial({color:0x91bfff,dashSize:.15,gapSize:.12,transparent:true,opacity:.6}));beamLine.computeLineDistances();marsScene.add(beamLine);
+ const pulse=sphere(.15,0xe0f4ff,marsScene);const moon=sphere(.55,0xb1b9c4,marsScene,-3,-4.7,0);
+ const streaks=[];for(let i=0;i<65;i++){let a=rand()*Math.PI*2,r=4+rand()*5;let o=mesh(voyageScene,new T.CylinderGeometry(.025,.007,.6+rand(),5),basic(i%4?0x78bbff:0xffd296,{transparent:true,opacity:.75}),Math.cos(a)*r,Math.sin(a)*r,-4-rand()*8);o.rotation.x=Math.PI/2;streaks.push({o,base:o.position.z,phase:rand()})}
+ function poseVignette(t){
+  const active=follow;emberScene.visible=active&&cue.ember;machineScene.visible=active&&t>=19&&t<44;
+  marsScene.visible=active&&t>=75&&t<92;voyageScene.visible=active&&t>=132&&t<142;
+  gears.forEach((g,i)=>g.rotation.z=t*(i%2?-.7:.7));emberHalo.scale.setScalar(1+.22*Math.sin(t*5));emberCore.scale.setScalar(1+.08*Math.sin(t*7));
+  pulse.position.copy(earth.position).lerp(mars.position,((t-82)%5+5)%5/5);
+  streaks.forEach(({o,base,phase})=>{o.position.z=base+((t*2+phase*12)%12)});
+ }
+
  // Planet, continents and a grid of tiny lights.
  const planet=new T.Group();home.add(planet);
  mesh(planet,new T.SphereGeometry(2.15,48,32),new T.MeshStandardMaterial({color:0x205996,roughness:.88}));
@@ -56,14 +73,14 @@ export function createKardashev(){
  const formatPower=k=>{let p=10*k+6;return '10^'+p.toFixed(1)+' watts'};
  let title,sub,hint,reading,dial,dialLabel,buttons,followButton,timeLabel,fluxBar,skyStrip,jumpButton,chapter,consolePanel,labButton;let cue=scoreAt(0);
  function apply(){
-  groups.forEach((g,i)=>g.visible=i===mode&&(!follow||!cue.ember));
+  groups.forEach((g,i)=>g.visible=i===mode&&(!follow||(!cue.ember&&!(clock>=19&&clock<44)&&!(clock>=82&&clock<92))));poseVignette(clock);
   panels.forEach((p,i)=>p.visible=i<Math.round(amount*panels.length));
   swarms.forEach((p,i)=>p.visible=i<Math.round(amount*swarms.length));
   nodes.forEach((p,i)=>p.visible=i<Math.round(amount*nodes.length));
   lampA.position.copy(detector.position).add(new T.Vector3(-1.2,0,0));lampB.position.copy(detector.position).add(new T.Vector3(.8,.6,-Math.sqrt(.44)).multiplyScalar(dist));
   for(let i=0;i<2;i++){const a=rays[i].geometry.attributes.position;a.setXYZ(0,...[lampA,lampB][i].position.toArray());a.setXYZ(1,...detector.position.toArray());a.needsUpdate=true;rays[i].geometry.computeBoundingSphere()}
   observer.position.set(baselineX,0,4);sight.forEach((line,i)=>{const a=line.geometry.attributes.position;a.setXYZ(0,baselineX,.65,4);a.setXYZ(1,...[nearStar,farStar][i].position.toArray());a.needsUpdate=true;line.geometry.computeBoundingSphere()});
-  claudia.pose(follow?clock:clock,follow?cue.form:Math.max(.2,amount),follow&&cue.ember);if(!root)return;
+  claudia.pose(clock,follow?cue.form:Math.max(.2,amount),follow&&cue.ember);if(!root)return;
   chapter.textContent=follow?cue.title:copy[mode][0];
   title.textContent=copy[mode][0];sub.textContent=copy[mode][1];hint.textContent=copy[mode][2];
   dialLabel.textContent=mode===1?'Move your telescope':mode===2?'Move the distant candle':'Civilization energy reach';
@@ -112,7 +129,7 @@ export function createKardashev(){
   #k-chapter{font:normal clamp(15px,3vw,23px) Georgia;color:#ffe3b0;letter-spacing:.1em;text-transform:uppercase}
   #k-controls{position:absolute;bottom:max(64px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);display:flex;gap:5px;flex-wrap:wrap;justify-content:center;width:min(95vw,670px);pointer-events:none}
   #k-controls button{pointer-events:auto;font-size:10px;padding:6px 9px;min-height:35px}
-  #k-controls a{color:#ffd296;pointer-events:auto;font-size:11px;align-self:center}
+  #k-controls #k-time{align-self:center;color:#c5def0;font-size:10px}#k-controls a{color:#ffd296;pointer-events:auto;font-size:11px;align-self:center}
   #kardashev-console{bottom:110px;z-index:3;max-height:42vh;overflow:auto}
   #kardashev-console[hidden]{display:none}
   @media(max-height:550px) and (orientation:landscape){.kardashev-world #title{right:0;top:2px}.kardashev-world #title h1{font-size:17px}#k-flightbar{top:35px}#k-chapter{font-size:13px}#k-controls{bottom:5px;left:8px;transform:none;width:75vw;justify-content:flex-start}#k-controls button{min-height:29px}#kardashev-console{left:8px;transform:none;width:46vw;bottom:42px}}
@@ -122,7 +139,7 @@ export function createKardashev(){
   const screen=root.querySelector('#kardashev-screen'),grip=document.createElement('div');grip.id='k-grip';grip.textContent='⠿  CLAUDIA · DRAG SCREEN';screen.append(grip);
   const bar=document.createElement('div');bar.id='k-flightbar';bar.innerHTML='<div id="k-chapter"></div>';root.append(bar);
   const controls=document.createElement('div');controls.id='k-controls';controls.innerHTML='<button id="k-lab" type="button">✧ EXPLORE</button><button id="k-smaller" type="button" aria-label="Smaller screen">−</button><button id="k-larger" type="button" aria-label="Larger screen">+</button><button id="k-center" type="button">CENTER</button><a href="https://www.youtube.com/watch?v=NrzbZaSMa_k" target="_blank" rel="noopener">YouTube</a>';
-  controls.prepend(screen.querySelector('#k-flight'));root.append(controls);
+  controls.prepend(screen.querySelector('#k-flight'));controls.append(screen.querySelector('#k-time'));root.append(controls);
   document.body.append(root);const q=id=>document.getElementById(id);
   chapter=q('k-chapter');consolePanel=q('kardashev-console');labButton=q('k-lab');consolePanel.hidden=true;
   let screenScale=1; q('k-smaller').onclick=()=>{screenScale=Math.max(.65,screenScale-.15);claudia.setScale(screenScale)};
@@ -142,7 +159,7 @@ export function createKardashev(){
  }
  function update(dt,now){
   const d=Math.min(Math.max(dt,0),.1);planet.rotation.y+=d*.12;homeArray.rotation.y+=d*.21;stellar.children.forEach((g,i)=>{if(g.isGroup)g.rotation.y+=d*(.12+i*.017)});gal.rotation.y+=d*.055;stars.rotation.y+=d*.007;
-  if(ready&&now-lastRead>.2){lastRead=now;try{clock=player.getCurrentTime()||0;duration=player.getDuration()||0;if(duration>0){jumpButton.disabled=false;let seconds=Math.floor(clock);timeLabel.textContent=(follow?'Song flight · ':'')+Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');if(follow){cue=scoreAt(clock);mode=cue.mode;amount=cue.amount;apply()}}}catch(e){playerError=String(e)}}
+  if(ready&&now-lastRead>.2){lastRead=now;try{clock=player.getCurrentTime()||0;duration=player.getDuration()||0;if(duration>0){jumpButton.disabled=mode===1||mode===2;let seconds=Math.floor(clock);timeLabel.textContent=(follow?'Song flight · ':'')+Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');if(follow){cue=scoreAt(clock);mode=cue.mode;amount=cue.amount;apply()}}}catch(e){playerError=String(e)}}
  }
  function tap(){if(follow)return; if(consolePanel?.hidden)return;if(mode===1)baselineX=baselineX>0?-2.5:2.5;else if(mode===2)dist=dist>=7.99?1:Math.min(8,dist*1.6);else amount=Math.min(1,amount+.1);apply()}
  function inspect(){return {world:'kardashev',mode:modes[mode],amount,distanceRatio:dist,relativeFlux:1/(dist*dist),parallax:{baselineX,angles:parallaxAngles(baselineX)},cue,claudia:claudia.inspect(),player:{ready,state:playerState,clock,duration,follow,error:playerError,videoId:'NrzbZaSMa_k'},calibration:'K=(log10(P watts)-6)/10; geometry illustrative; song flight uses timestamp cues from supplied transcript; future speculative',collectors:{planet:panels.filter(p=>p.visible).length,stellar:swarms.filter(p=>p.visible).length,galactic:nodes.filter(p=>p.visible).length}}}
