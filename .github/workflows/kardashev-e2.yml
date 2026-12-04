@@ -1,0 +1,17 @@
+name: Kardashev E2 reference checks
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'shell/codex/kardashev/expedition*'
+      - '.github/workflows/kardashev-e2.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reference:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install --no-save --no-package-lock three@0.180.0
+      - run: node shell/codex/kardashev/expedition-test.mjs
