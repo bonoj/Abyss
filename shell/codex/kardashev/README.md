@@ -1,15 +1,44 @@
 # Claudia · Kardashev
 
-[Open the voyage](https://bonoj.github.io/Abyss/shell/?world=kardashev)
+[Enter the orbital cinema](https://bonoj.github.io/Abyss/shell/?world=kardashev) · [Chronicle](CHRONICLE.md) · [Pinned method](CONJOINER.json) · [World](world.js) · [Vessel](vessel.js) · [Flight score](flight.js) · [Orbital parts](orbital-parts.js)
 
-## Edition II — 2026-12-04
-A creative sideload from Exordium, not a commercial experiment. Human approved the evolving Hermeticon vessel, central manipulable video and transcript-scored voyage. No other worlds changed.
+## Purpose
 
-- world.js: existing observatory retained behind Explore, plus original scene vignettes and official YouTube IFrame API clock.
-- vessel.js: reuses Arcana createHermeticon, attaches both groups; evolving orbital hull, permanent ember and camera-projected, draggable billboard. Native player controls remain accessible; screen is intentionally upright, not an occluded or textured iframe.
-- flight.js: nineteen cues from human-supplied screenshots (approximate transcript times); deterministic cue selection, backward seeking, interpolation. Future scenes speculative. The light-time pulse is illustrative, not a scale simulation. No copied lyrics in code.
-- Controls: drag grip, +/- and CENTER; orbit/pinch outside the film. Explore opens the original parallax, candle and energy instruments. Song Flight resumes the score. Player must be started by the viewer.
+A musical, manipulable Hermeticon: a procedural vessel and orrery whose central cinema carries *Keeping Up With The Kardashevs* through the ascent of civilization. Discovery precedes explanation. The music is the emotional and temporal spine; engineering, energy scales, parallax, standard candles and the distance ladder become optional physical experiences rather than lessons. This is creative play, not a commercial research program.
 
-Source readback exact; nine cue assertions and source syntax pass. Browser rendering, layout on physical device and actual YouTube playback/embedding remain unverified. Edition I preserved at abe521ad4922d284c13989f3fe8367681241d526. Edition II implementation at 0f88db14d9b33d1fc2ccf6f0184e23dd69901613. Use normal Abyss Pages route; no shared Athanor/Arcana changes.
+## Cold boot — “Abyss Kardashev”
 
-Next: observe actual rendered composition and player, then refine visual narrative and vessel against human taste. Keep scientific instruments optional. Exordium frontier unchanged.
+1. Read this README, [local pin](CONJOINER.json), verify the exact pinned manifest and member blobs, load its CORE, ROUTES and WORKSPACE entry documents. Respect the existing Sanctum contract and Gate recovery authority; do not publish private method contents.
+2. Recover [parent Abyss](../../../README.md), [Shell handoff](../../HANDOFF.md), the latest [Chronicle](CHRONICLE.md) entry and relevant executable source. Read the actual publisher and current Actions results when publishing.
+3. Reconcile latest committed source, build identity, deployment and runtime witness before repeating work. Use existing Eye and authorized observation tools. Preserve the accepted baseline and historical evidence.
+4. An arrow in this selected workstream authorizes one bounded next increment. No automatic continuation, other-workspace migration, or administrative gates. End with exact source readback, appropriate tests and observations, append UTC Chronicle, concise updated handoff. No reauthorization for ordinary in-scope creative work; human steering and aesthetic judgment remain live.
+
+## Protected invariants
+
+- Reuse shared Athanor, Hermeticon and Arcana. Entropy remains default. Preserve all other worlds; scope the cinema rendering hooks to Kardashev.
+- Preserve official YouTube playback, native controls, timeline synchronization, drag, scaling, orbit/pinch, and an unobstructed Watch option. One iframe; no reload on mode changes. The central screen belongs in the world, not a detached billboard. Foreground machinery must genuinely occlude it.
+- Continuous render-rate motion; sampled media time determines narrative state, not animation frame cadence. Seeks and pause must not corrupt the score. Smooth orbital changes are an experiential requirement, not a claim established by average FPS.
+- Reuse actual StrandStone and StrandIce factories and extracted OrbitalConstruction components; keep provenance. No unnecessary new engine, shader fork, or remote first-party runtime dependency.
+- Science remains optional. Clearly separate illustrative scales, real engineering constraints and speculative futures. No required quizzes or interruption to the song. Do not expand semantic content until the orrery is satisfying.
+
+## Current handoff — K0000 closed
+
+Edition III implementation `0bccf6fef0168a3123716a11ab83f812da15bc61`; [Pages run 47371751888](https://github.com/bonoj/Abyss/actions/runs/47371751888) completed successfully. Exact source readback. The latest runtime witness is for Edition II (executing 62382a69, 59.9 displayed FPS, song at 0:50); user accepted drag and sync, rejected floating-card composition and discontinuous motion. Edition III is a candidate, not visually accepted.
+
+- vessel.js: CSS3D screen behind alpha WebGL, transparent depth-writing proxy, before/after-render synchronization, inherited orrery hardware, basalt and ice.
+- orbital-parts.js: source-extracted station primitives from OrbitalConstruction (not full E2 catalog).
+- flight.js: 19 transcript-derived cues; scoreAt is deterministic. Historical cue assertions passed.
+- world.js: official YouTube player, sampled clock with frame-rate interpolation and correction, optional original science instruments. Prior vignettes retained but disabled for the primary orrery experience.
+- Current risks: dynamic CSS3D import, depth-window compositing and native input on real browsers, viewport framing, frame pacing, startup and seek/pause behavior; no Edition III browser witness yet. Shared runtime regression tests unobserved.
+
+## Next — K0001: witness and refine the orbital cinema
+
+Recover actual executing SHA and observable runtime first. Inspect the full cinema/orrery composition, not just object counts or source. Confirm front and rear crossing against the depth plane; native controls, drag, scale and Watch; frame-to-frame continuity during play, pause and seek. Compare to Palehorse and the human's Edition II witness. Make a bounded correction where evidence supports it; if observation capability is absent, record the blocker rather than claim a visual pass. Human judgment determines whether we proceed to semantic engineering.
+
+Deferred frontier: integrated energy-scale progression, lunar industry, Mars communication, stellar swarm, galactic scale, parallax and standard-candle discovery; retain the recurring ember and lyric-timed score.
+
+## Provenance and recovery
+
+[Palehorse](https://github.com/bonoj/bonoj.github.io/blob/master/jit/palehorse/index.html) · [OrbitalConstruction](https://github.com/bonoj/OrbitalConstruction/blob/main/index.html) · [Strand stone](../strand/strand-stone.js) · [Strand ice](../strand/strand-ice.js) · [Hermeticon](../../arcana/hermeticon.js) · [Exordium visual reference](https://bonoj.github.io/jit/exordium/)
+
+Edition I rollback reference abe521ad; Edition II implementation 0f88db14, witnessed build 62382a69. Revert only affected Kardashev code and scoped Athanor changes; preserve other worlds and Chronicle. No global reset. Follow parent publication contract; documentation under shell triggers Pages too, so documentation-only builds do not imply a new runtime behavior.
