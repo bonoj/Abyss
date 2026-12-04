@@ -23,7 +23,7 @@ export function createKardashev(){
  // A literal light experiment: identical emitters, different distance.
  const lampA=new T.Group(),lampB=new T.Group();ladder.add(lampA,lampB);lampA.position.set(-2.7,0,0);lampB.position.set(2.7,0,-3);
  for(const g of [lampA,lampB]){sphere(.48,palette.gold,g);halo(g,.8,palette.gold,.12);halo(g,1.1,palette.gold,.04)}
- const detector=new T.Group();ladder.add(detector);detector.position.set(0,-2.4,2.6);ring(detector,.7,palette.ice);sphere(.25,palette.ice,detector);
+ const detector=new T.Group();ladder.add(detector);detector.position.set(0,-1.6,1.6);ring(detector,.7,palette.ice);sphere(.25,palette.ice,detector);
  const rays=[];for(let k=0;k<2;k++){let g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(new Float32Array(6),3));let l=new T.Line(g,new T.LineBasicMaterial({color:k?0xffc36c:0x85dfff,transparent:true,opacity:.75}));ladder.add(l);rays.push(l)}
  const orbitGrid=new T.Group();ladder.add(orbitGrid);for(let i=1;i<=4;i++)ring(orbitGrid,i*1.5,0x587e9f,.15);
  // Stellar swarm: panels in many independently oriented orbits, no solid shell.
@@ -35,27 +35,27 @@ export function createKardashev(){
  let mode=0,amount=.25,dist=2,ready=false,player=null,follow=false,clock=0,duration=0,playerState=null,playerError=null,root=null,lastRead=-1;
  const copy=[
   ['A WORLD','Every city, every machine, every little light.','Turn the dial. How much of a planet can you power?'],
-  ['A LIGHT IN THE DARK','Two equally bright stars. One is farther away.','Move the far star. Which would look brighter from your telescope?'],
+  ['A LIGHT IN THE DARK','Two stars with the same true brightness.','Move one farther from the telescope. The same light now looks fainter.'],
   ['A SUN','What if a civilization caught the light of its entire star?','Grow a swarm of orbiting collectors.'],
   ['A GALAXY','One star is only the beginning.','Light up the stars of an entire civilization.']
  ];
  const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
- const power=k=>Math.pow(10,10*k+6);
  const formatPower=k=>{let p=10*k+6;return '10^'+p.toFixed(1)+' watts'};
- let title,sub,hint,reading,dial,dialLabel,buttons,followButton,timeLabel;
+ let title,sub,hint,reading,dial,dialLabel,buttons,followButton,timeLabel,fluxBar;
  function apply(){
   groups.forEach((g,i)=>g.visible=i===mode);
   panels.forEach((p,i)=>p.visible=i<Math.round(amount*panels.length));
   swarms.forEach((p,i)=>p.visible=i<Math.round(amount*swarms.length));
   nodes.forEach((p,i)=>p.visible=i<Math.round(amount*nodes.length));
-  lampB.position.z=2.6-2.5*dist;lampB.position.x=0;lampA.position.set(-2.5,0,0);
+  lampA.position.copy(detector.position).add(new T.Vector3(-1.2,0,0));lampB.position.copy(detector.position).add(new T.Vector3(.8,.6,-Math.sqrt(.44)).multiplyScalar(dist));
   for(let i=0;i<2;i++){const a=rays[i].geometry.attributes.position;a.setXYZ(0,...[lampA,lampB][i].position.toArray());a.setXYZ(1,...detector.position.toArray());a.needsUpdate=true;rays[i].geometry.computeBoundingSphere()}
   if(!root)return;
   title.textContent=copy[mode][0];sub.textContent=copy[mode][1];hint.textContent=copy[mode][2];
   dialLabel.textContent=mode===1?'Move the distant candle':'Civilization energy reach';
   dial.value=mode===1?String((dist-1)/7):String(amount);
   const k=mode===0?.7+.3*amount:mode===2?1+amount:2+amount;
-  reading.textContent=mode===1?'Distance × '+dist.toFixed(1)+' · apparent brightness '+(100/(dist*dist)).toFixed(1)+'% of an equal candle at unit distance':'K '+k.toFixed(2)+' · '+formatPower(k);
+  reading.textContent=mode===1?'Relative distance × '+dist.toFixed(1)+' · apparent brightness '+(100/(dist*dist)).toFixed(1)+'% of an equal candle at unit distance':'K '+k.toFixed(2)+' · '+formatPower(k);
+  if(fluxBar){fluxBar.hidden=mode!==1;fluxBar.querySelector('i').style.width=(100/(dist*dist))+'%'}
   buttons.forEach((b,i)=>{b.classList.toggle('on',i===mode);b.setAttribute('aria-pressed',String(i===mode))});
   followButton.textContent=follow?'✦ SONG FLIGHT ON':'✦ SONG FLIGHT';followButton.setAttribute('aria-pressed',String(follow));
  }
@@ -78,16 +78,16 @@ export function createKardashev(){
   #kardashev-deck button{border:1px solid #627e92;background:#122638;color:#d5ebff;padding:9px 4px;border-radius:8px;font:600 11px system-ui;min-height:40px;white-space:nowrap}
   #kardashev-deck button.on,#kardashev-deck button[aria-pressed=true]{background:#403622;border-color:#ffd296;color:#ffd296}
   #kardashev-console input{width:100%;accent-color:#ffd296;height:24px;margin:0}
-  #kardashev-console .reading{color:#a1f1ff;font-variant-numeric:tabular-nums;font-size:13px}
+  #kardashev-console .flux{margin-top:5px;display:grid;grid-template-columns:45px 1fr;gap:3px;font:10px system-ui;color:#b9d3e4}#kardashev-console .flux[hidden]{display:none}#kardashev-console .flux b,#kardashev-console .flux i{display:block;height:7px;background:#ffd296;border-radius:4px}#kardashev-console .flux span{background:#243444;border-radius:4px;overflow:hidden}#kardashev-console .reading{color:#a1f1ff;font-variant-numeric:tabular-nums;font-size:13px}
   #kardashev-screen .flight{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:6px}
   #kardashev-screen .flight button{padding:5px 8px;min-height:32px}
   @media(max-width:680px) and (orientation:portrait){#kardashev-screen{top:51px;right:50%;transform:translateX(50%);width:min(92vw,370px)}#kardashev-screen iframe{height:max(200px,min(49vw,200px))}#kardashev-console{bottom:60px;padding:9px}#kardashev-console h2{font-size:19px}#kardashev-console .steps{margin:5px 0}#kardashev-console button{font-size:10px;min-height:36px}#kardashev-console p{font-size:12px}}
   @media(max-height:550px) and (orientation:landscape){#kardashev-screen{top:8px;right:8px;width:36vw;min-width:235px}#kardashev-screen iframe{height:200px}#kardashev-console{left:8px;transform:none;width:47vw;bottom:8px;padding:8px}#kardashev-console h2{font-size:17px}#kardashev-console p{font-size:11px;margin:3px 0}#kardashev-console .steps{margin:4px 0}#kardashev-console button{font-size:9px;min-height:30px}}
   `;document.head.append(css);
   root=document.createElement('div');root.id='kardashev-deck';
-  root.innerHTML='<section id="kardashev-screen" aria-label="Music video"><iframe id="kardashev-player" title="Keeping Up With The Kardashevs by Peter Hill" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><div class="credit"><span>KEEPING UP WITH THE KARDASHEVS · PETER HILL</span><a href="https://www.youtube.com/watch?v=NrzbZaSMa_k" target="_blank" rel="noopener">YouTube</a></div><div class="flight"><button type="button" id="k-flight" aria-pressed="false">✦ SONG FLIGHT</button><span id="k-time">Manual exploration</span></div></section><section id="kardashev-console"><h2 id="k-title"></h2><p id="k-sub"></p><p id="k-hint" class="hint"></p><div class="steps"><button type="button">🌍 World</button><button type="button">✦ Light</button><button type="button">☀ Star</button><button type="button">✺ Galaxy</button></div><label for="k-dial" id="k-label"></label><input id="k-dial" type="range" min="0" max="1" step=".01" value=".25"><div id="k-reading" class="reading" aria-live="polite"></div></section>';
+  root.innerHTML='<section id="kardashev-screen" aria-label="Music video"><iframe id="kardashev-player" title="Keeping Up With The Kardashevs by Peter Hill" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><div class="credit"><span>KEEPING UP WITH THE KARDASHEVS · PETER HILL</span><a href="https://www.youtube.com/watch?v=NrzbZaSMa_k" target="_blank" rel="noopener">YouTube</a></div><div class="flight"><button type="button" id="k-flight" aria-pressed="false">✦ SONG FLIGHT</button><span id="k-time">Manual exploration</span></div></section><section id="kardashev-console"><h2 id="k-title"></h2><p id="k-sub"></p><p id="k-hint" class="hint"></p><div class="steps"><button type="button">🌍 World</button><button type="button">✦ Light</button><button type="button">☀ Star</button><button type="button">✺ Galaxy</button></div><label for="k-dial" id="k-label"></label><input id="k-dial" type="range" min="0" max="1" step=".01" value=".25"><div id="k-reading" class="reading"></div><div id="k-flux" class="flux" hidden>Near<span><b></b></span>Far<span><i></i></span></div></section>';
   document.body.append(root);const q=id=>document.getElementById(id);
-  title=q('k-title');sub=q('k-sub');hint=q('k-hint');reading=q('k-reading');dial=q('k-dial');dialLabel=q('k-label');followButton=q('k-flight');timeLabel=q('k-time');buttons=[...root.querySelectorAll('.steps button')];
+  title=q('k-title');sub=q('k-sub');hint=q('k-hint');reading=q('k-reading');dial=q('k-dial');dialLabel=q('k-label');followButton=q('k-flight');timeLabel=q('k-time');fluxBar=q('k-flux');buttons=[...root.querySelectorAll('.steps button')];
   buttons.forEach((b,i)=>b.onclick=()=>{follow=false;choose(i)});
   dial.oninput=()=>{follow=false;if(mode===1)dist=1+7*Number(dial.value);else amount=Number(dial.value);apply()};
   followButton.onclick=()=>{if(!ready){timeLabel.textContent='Player not ready — explore manually';return}follow=!follow;apply()};
