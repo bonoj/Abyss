@@ -38,7 +38,8 @@ document.querySelector('#fresh').onclick=()=>{
 
 
 try {
-const scene=new T.Scene();scene.background=new T.Color(0x06101b);scene.fog=new T.FogExp2(0x071827,.012);
+const spatialCinema=new URLSearchParams(location.search).get('world')==='kardashev';
+const scene=new T.Scene();scene.background=spatialCinema?null:new T.Color(0x06101b);scene.fog=new T.FogExp2(0x071827,.012);
 const world=new T.Group();scene.add(world);
 // A world supplies its reality; Athanor supplies mounting, scheduling and observation.
 // Parentage, visibility and update participation are deliberately independent.
@@ -87,19 +88,21 @@ globalThis.Athanor=Athanor;
 // Read-only observation: Athanor.inspect() retains the full report; this is the material-only view.
 globalThis.HermeticonSurvey=()=>[...mounts.values()].filter(m=>m.active).map(m=>({id:m.id,material:m.source.materialSurvey?.()??null}));
 
-const renderer=new T.WebGLRenderer({antialias:true,powerPreference:'high-performance'});renderer.setPixelRatio(Math.min(devicePixelRatio,1.7));renderer.outputColorSpace=T.SRGBColorSpace;renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.38;document.querySelector('#stage').append(renderer.domElement);
+const renderer=new T.WebGLRenderer({antialias:true,alpha:spatialCinema,powerPreference:'high-performance'});renderer.setPixelRatio(Math.min(devicePixelRatio,1.7));renderer.outputColorSpace=T.SRGBColorSpace;renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.38;document.querySelector('#stage').append(renderer.domElement);
 const camera=new T.PerspectiveCamera(42,1,.1,150);scene.add(new T.HemisphereLight(0x82c6dc,0x17202d,1.5));const sun=new T.DirectionalLight(0xffc77e,2.4);sun.position.set(-7,13,7);scene.add(sun);const blue=new T.PointLight(0x2cbed7,95,36);blue.position.set(2,-2,2);scene.add(blue);
-let angle=.6,elev=.52,dist=27,targetY=0,lastX=0,lastY=0;
+if(spatialCinema){renderer.setClearColor(0x000000,0);renderer.domElement.style.cssText='position:fixed;inset:0;z-index:2;pointer-events:none';}
+const inputSurface=spatialCinema?document.querySelector('#stage'):renderer.domElement;
+let angle=spatialCinema?.18:.6,elev=spatialCinema?.19:.52,dist=27,targetY=0,lastX=0,lastY=0;
 const pointers=new Map(),pointerStarts=new Map();let pinch=0,multiGesture=false;
 const TAP_SLOP=12;
-renderer.domElement.addEventListener('pointerdown',e=>{
+inputSurface.addEventListener('pointerdown',e=>{
  if(pointers.size)multiGesture=true;
  pointerStarts.set(e.pointerId,[e.clientX,e.clientY]);
  pointers.set(e.pointerId,[e.clientX,e.clientY]);
  lastX=e.clientX;lastY=e.clientY;
- renderer.domElement.setPointerCapture(e.pointerId);
+ inputSurface.setPointerCapture(e.pointerId);
 });
-renderer.domElement.addEventListener('pointermove',e=>{
+inputSurface.addEventListener('pointermove',e=>{
  if(!pointers.has(e.pointerId))return;
  const old=pointers.get(e.pointerId),start=pointerStarts.get(e.pointerId);
  pointers.set(e.pointerId,[e.clientX,e.clientY]);
@@ -123,9 +126,9 @@ function end(e,canceled=false){
  pointerStarts.delete(e.pointerId);pointers.delete(e.pointerId);
  if(!pointers.size){pinch=0;multiGesture=false}
 }
-renderer.domElement.addEventListener('pointerup',e=>end(e));
-renderer.domElement.addEventListener('pointercancel',e=>end(e,true));
-renderer.domElement.addEventListener('wheel',e=>{e.preventDefault();dist=T.MathUtils.clamp(dist+e.deltaY*.022,2,100)},{passive:false});
+inputSurface.addEventListener('pointerup',e=>end(e));
+inputSurface.addEventListener('pointercancel',e=>end(e,true));
+inputSurface.addEventListener('wheel',e=>{e.preventDefault();dist=T.MathUtils.clamp(dist+e.deltaY*.022,2,100)},{passive:false});
 function fitBaubleDistance(){const halfV=T.MathUtils.degToRad(camera.fov)/2;const halfH=Math.atan(Math.tan(halfV)*camera.aspect);return 10.25/Math.sin(Math.min(halfV,halfH))*1.12}let firstFit=true;function resize(){const w=innerWidth,h=innerHeight;renderer.setSize(w,h);camera.aspect=w/h;camera.updateProjectionMatrix();const fit=fitBaubleDistance();if(firstFit){dist=fit;firstFit=false}else dist=T.MathUtils.clamp(dist,2,100)}addEventListener('resize',resize);resize();
 
 
@@ -193,6 +196,6 @@ for(const entry of mounts.values()){
  if(!entry.active||entry.error||typeof entry.source.update!=='function')continue;
  try{entry.source.update(elapsed/1000,now/1000)}catch(error){entry.error=String(error&&error.stack||error);console.error('World update failed: '+entry.id,error)}
 }
-camera.position.set(Math.sin(angle)*Math.cos(elev)*dist,Math.sin(elev)*dist+targetY,Math.cos(angle)*Math.cos(elev)*dist);camera.lookAt(0,targetY,0);edgeDetection.render(scene,camera)}
+camera.position.set(Math.sin(angle)*Math.cos(elev)*dist,Math.sin(elev)*dist+targetY,Math.cos(angle)*Math.cos(elev)*dist);camera.lookAt(0,targetY,0);edgeDetection.render(scene,camera);if(spatialCinema){for(const entry of mounts.values())if(entry.active&&!entry.error&&typeof entry.source.afterRender==='function'){try{entry.source.afterRender()}catch(error){entry.error=String(error);console.error(error)}}}}
 requestAnimationFrame(frame);
 }catch(e){window.BaubleFatal(e);console.error(e)}
