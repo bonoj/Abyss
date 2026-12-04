@@ -71,16 +71,16 @@ export function createKardashev(){
  ];
  const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
  const formatPower=k=>{let p=10*k+6;return '10^'+p.toFixed(1)+' watts'};
- let title,sub,hint,reading,dial,dialLabel,buttons,followButton,timeLabel,fluxBar,skyStrip,jumpButton,chapter,consolePanel,labButton;let cue=scoreAt(0);
+ let title,sub,hint,reading,dial,dialLabel,buttons,followButton,timeLabel,fluxBar,skyStrip,jumpButton,chapter,consolePanel,labButton;let cue=scoreAt(0),sampleClock=0,sampleAt=0,sampleRate=1,clockLocked=false;
  function apply(){
-  groups.forEach((g,i)=>g.visible=i===mode&&(!follow||(!cue.ember&&!(clock>=19&&clock<44)&&!(clock>=82&&clock<92))));poseVignette(clock);
+  groups.forEach((g,i)=>g.visible=i===mode&&(!follow||(!cue.ember&&!(clock>=19&&clock<44)&&!(clock>=82&&clock<92))));poseVignette(clock);exhibits.visible=!follow&&!!consolePanel&&!consolePanel.hidden;vignette.visible=false;
   panels.forEach((p,i)=>p.visible=i<Math.round(amount*panels.length));
   swarms.forEach((p,i)=>p.visible=i<Math.round(amount*swarms.length));
   nodes.forEach((p,i)=>p.visible=i<Math.round(amount*nodes.length));
   lampA.position.copy(detector.position).add(new T.Vector3(-1.2,0,0));lampB.position.copy(detector.position).add(new T.Vector3(.8,.6,-Math.sqrt(.44)).multiplyScalar(dist));
   for(let i=0;i<2;i++){const a=rays[i].geometry.attributes.position;a.setXYZ(0,...[lampA,lampB][i].position.toArray());a.setXYZ(1,...detector.position.toArray());a.needsUpdate=true;rays[i].geometry.computeBoundingSphere()}
   observer.position.set(baselineX,0,4);sight.forEach((line,i)=>{const a=line.geometry.attributes.position;a.setXYZ(0,baselineX,.65,4);a.setXYZ(1,...[nearStar,farStar][i].position.toArray());a.needsUpdate=true;line.geometry.computeBoundingSphere()});
-  claudia.pose(clock,follow?cue.form:Math.max(.2,amount),follow&&cue.ember);if(!root)return;
+  if(!root)return;
   chapter.textContent=follow?cue.title:copy[mode][0];
   title.textContent=copy[mode][0];sub.textContent=copy[mode][1];hint.textContent=copy[mode][2];
   dialLabel.textContent=mode===1?'Move your telescope':mode===2?'Move the distant candle':'Civilization energy reach';
@@ -93,7 +93,7 @@ export function createKardashev(){
   followButton.textContent=follow?'✦ SONG FLIGHT ON':'✦ SONG FLIGHT';followButton.setAttribute('aria-pressed',String(follow));
  }
  function choose(i){mode=clamp(i,0,4);amount=mode===0?.25:.45;apply()}
- function attachView({renderer,camera}){
+ async function attachView({renderer,camera}){
   document.querySelector('#title h1').textContent='CLAUDIA';document.body.classList.add('kardashev-world');
   const frameView=()=>{camera.clearViewOffset();};
   frameView();addEventListener('resize',frameView);
@@ -133,12 +133,22 @@ export function createKardashev(){
   #kardashev-console{bottom:110px;z-index:3;max-height:42vh;overflow:auto}
   #kardashev-console[hidden]{display:none}
   @media(max-height:550px) and (orientation:landscape){.kardashev-world #title{right:0;top:2px}.kardashev-world #title h1{font-size:17px}#k-flightbar{top:35px}#k-chapter{font-size:13px}#k-controls{bottom:5px;left:8px;transform:none;width:75vw;justify-content:flex-start}#k-controls button{min-height:29px}#kardashev-console{left:8px;transform:none;width:46vw;bottom:42px}}
+  /* Shared cinema geometry has one CSS pixel size, transformed in 3D.
+     No responsive floating-card overrides or metadata over the picture. */
+  .kardashev-world #title{top:8px;left:0;right:0;pointer-events:none}
+  .kardashev-world #buildRow{font-size:9px;opacity:.7}
+  #k-flightbar{top:70px;pointer-events:none}
+  #kardashev-screen iframe{display:block;width:1024px!important;height:576px!important;max-width:none!important;border:0;border-radius:0!important}
+  #k-grip{height:28px;background:#151c29;cursor:grab;touch-action:none;font:12px system-ui;letter-spacing:.15em}
+  .kardashev-world #stage{touch-action:none}
+  #k-controls{bottom:64px}
+  @media(max-height:550px) and (orientation:landscape){#k-flightbar{top:32px}#k-controls{bottom:6px}}
   `;document.head.append(css);
   root=document.createElement('div');root.id='kardashev-deck';
   root.innerHTML='<section id="kardashev-screen" aria-label="Music video"><iframe id="kardashev-player" title="Keeping Up With The Kardashevs by Peter Hill" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><div class="credit"><span>KEEPING UP WITH THE KARDASHEVS · PETER HILL</span><a href="https://www.youtube.com/watch?v=NrzbZaSMa_k" target="_blank" rel="noopener">YouTube</a></div><div class="flight"><button type="button" id="k-flight" aria-pressed="false">✦ SONG FLIGHT</button><button type="button" id="k-jump" disabled title="Jump to the associated song cue">↪ JUMP HERE</button><span id="k-time">Explore</span></div></section><section id="kardashev-console"><h2 id="k-title"></h2><p id="k-sub"></p><p id="k-hint" class="hint"></p><div class="steps"><button type="button">🌍 World</button><button type="button">↔ Blink</button><button type="button">✦ Light</button><button type="button">☀ Star</button><button type="button">✺ Galaxy</button></div><label for="k-dial" id="k-label"></label><input id="k-dial" type="range" min="0" max="1" step=".01" value=".25"><div id="k-reading" class="reading"></div><div id="k-sky" class="sky" hidden><span>✦</span><span>✦</span></div><div id="k-flux" class="flux" hidden>Near<span><b></b></span>Far<span><i></i></span></div></section>';
   const screen=root.querySelector('#kardashev-screen'),grip=document.createElement('div');grip.id='k-grip';grip.textContent='⠿  CLAUDIA · DRAG SCREEN';screen.append(grip);
   const bar=document.createElement('div');bar.id='k-flightbar';bar.innerHTML='<div id="k-chapter"></div>';root.append(bar);
-  const controls=document.createElement('div');controls.id='k-controls';controls.innerHTML='<button id="k-lab" type="button">✧ EXPLORE</button><button id="k-smaller" type="button" aria-label="Smaller screen">−</button><button id="k-larger" type="button" aria-label="Larger screen">+</button><button id="k-center" type="button">CENTER</button><a href="https://www.youtube.com/watch?v=NrzbZaSMa_k" target="_blank" rel="noopener">YouTube</a>';
+  const controls=document.createElement('div');controls.id='k-controls';controls.innerHTML='<button id="k-lab" type="button">✧ EXPLORE</button><button id="k-smaller" type="button" aria-label="Smaller screen">−</button><button id="k-larger" type="button" aria-label="Larger screen">+</button><button id="k-center" type="button">CENTER</button><button id="k-watch" type="button" aria-pressed="false">WATCH</button><a href="https://www.youtube.com/watch?v=NrzbZaSMa_k" target="_blank" rel="noopener">YouTube</a>';
   controls.prepend(screen.querySelector('#k-flight'));controls.append(screen.querySelector('#k-time'));root.append(controls);
   document.body.append(root);const q=id=>document.getElementById(id);
   chapter=q('k-chapter');consolePanel=q('kardashev-console');labButton=q('k-lab');consolePanel.hidden=true;
@@ -146,22 +156,37 @@ export function createKardashev(){
   q('k-larger').onclick=()=>{screenScale=Math.min(1.5,screenScale+.15);claudia.setScale(screenScale)};
   q('k-center').onclick=()=>{screenScale=1;claudia.reset()};
   labButton.onclick=()=>{consolePanel.hidden=!consolePanel.hidden;labButton.setAttribute('aria-pressed',String(!consolePanel.hidden));if(!consolePanel.hidden){follow=false;apply()}};
-  claudia.attach(screen,{renderer,camera},grip);
+  let watch=false;const watchButton=q('k-watch');watchButton.onclick=()=>{watch=!watch;claudia.watchMode(watch);watchButton.textContent=watch?'ORRERY':'WATCH';watchButton.setAttribute('aria-pressed',String(watch))};
+  try{await claudia.attach(screen,{renderer,camera},grip)}catch(error){playerError='Spatial cinema unavailable: '+String(error);screen.style.cssText='position:absolute;left:5%;top:22%;width:90%;height:auto';const fallback=document.createElement('style');fallback.textContent='#kardashev-screen iframe{width:100%!important;height:auto!important;aspect-ratio:16/9;min-height:200px}';document.head.append(fallback);grip.textContent='CINEMA FALLBACK';watchButton.disabled=true;}
   title=q('k-title');sub=q('k-sub');hint=q('k-hint');reading=q('k-reading');dial=q('k-dial');dialLabel=q('k-label');followButton=q('k-flight');timeLabel=q('k-time');fluxBar=q('k-flux');skyStrip=q('k-sky');jumpButton=q('k-jump');buttons=[...root.querySelectorAll('.steps button')];
   buttons.forEach((b,i)=>b.onclick=()=>{follow=false;choose(i)});
   dial.oninput=()=>{follow=false;if(mode===1)baselineX=-2.5+5*Number(dial.value);else if(mode===2)dist=1+7*Number(dial.value);else amount=Number(dial.value);apply()};
   followButton.onclick=()=>{if(!ready){timeLabel.textContent='Player not ready — explore manually';return}follow=!follow;if(follow){consolePanel.hidden=true;labButton.setAttribute('aria-pressed','false');cue=scoreAt(clock);mode=cue.mode;amount=cue.amount}apply()};
   jumpButton.onclick=()=>{if(ready&&duration>0){player.seekTo(STATION_TIMES[mode],true);timeLabel.textContent='Jumped to station'}};
   const iframe=q('kardashev-player');iframe.src='https://www.youtube.com/embed/NrzbZaSMa_k?enablejsapi=1&playsinline=1&controls=1&origin='+encodeURIComponent(location.origin);
-  function connect(){if(player)return;player=new YT.Player(iframe,{events:{onReady:()=>{ready=true;timeLabel.textContent='Ready · press play in video'},onStateChange:e=>{playerState=e.data},onError:e=>{playerError=e.data;ready=false;follow=false;timeLabel.textContent='Video unavailable here · open YouTube';jumpButton.disabled=true;apply()}}})}
+  function connect(){if(player)return;player=new YT.Player(iframe,{events:{onReady:()=>{ready=true;timeLabel.textContent='Ready · press play in video'},onStateChange:e=>{playerState=e.data;clockLocked=false;lastRead=-1},onError:e=>{playerError=e.data;ready=false;follow=false;timeLabel.textContent='Video unavailable here · open YouTube';jumpButton.disabled=true;apply()}}})}
   if(globalThis.YT?.Player)connect();else{globalThis.onYouTubeIframeAPIReady=connect;const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';s.onerror=()=>{timeLabel.textContent='Player controls unavailable · explore manually'};document.head.append(s)}
   apply();
  }
  function update(dt,now){
   const d=Math.min(Math.max(dt,0),.1);planet.rotation.y+=d*.12;homeArray.rotation.y+=d*.21;stellar.children.forEach((g,i)=>{if(g.isGroup)g.rotation.y+=d*(.12+i*.017)});gal.rotation.y+=d*.055;stars.rotation.y+=d*.007;
-  if(ready&&now-lastRead>.2){lastRead=now;try{clock=player.getCurrentTime()||0;duration=player.getDuration()||0;if(duration>0){jumpButton.disabled=mode===1||mode===2;let seconds=Math.floor(clock);timeLabel.textContent=(follow?'Song flight · ':'')+Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');if(follow){cue=scoreAt(clock);mode=cue.mode;amount=cue.amount;apply()}}}catch(e){playerError=String(e)}}
+  // The media API is a sampled reference, not the animation clock.
+  // Advance at RAF frequency, gently correct small phase error; snap seeks.
+  if(ready&&playerState===1&&clockLocked){const prediction=sampleClock+(now-sampleAt)*sampleRate;
+   clock+=d*sampleRate;clock+=(prediction-clock)*(1-Math.exp(-d*5));
+  }
+  let sampled=false;
+  if(ready&&now-lastRead>.16){lastRead=now;try{
+   const observed=player.getCurrentTime()||0;duration=player.getDuration()||0;sampleRate=player.getPlaybackRate?.()||1;
+   if(!clockLocked||Math.abs(observed-clock)>.85||playerState!==1)clock=observed;
+   sampleClock=observed;sampleAt=now;clockLocked=true;sampled=true;
+   if(duration>0){jumpButton.disabled=mode===1||mode===2;const seconds=Math.floor(clock);timeLabel.textContent=(follow?'Song flight · ':'')+Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0')}
+  }catch(e){playerError=String(e)}}
+  if(follow){const next=scoreAt(clock),changed=next.index!==cue.index;cue=next;mode=cue.mode;amount=cue.amount;if(sampled||changed)apply()}
+  claudia.pose(clock,follow?cue.form:Math.max(.2,amount),follow&&cue.ember,d);
+
  }
  function tap(){if(follow)return; if(consolePanel?.hidden)return;if(mode===1)baselineX=baselineX>0?-2.5:2.5;else if(mode===2)dist=dist>=7.99?1:Math.min(8,dist*1.6);else amount=Math.min(1,amount+.1);apply()}
- function inspect(){return {world:'kardashev',mode:modes[mode],amount,distanceRatio:dist,relativeFlux:1/(dist*dist),parallax:{baselineX,angles:parallaxAngles(baselineX)},cue,claudia:claudia.inspect(),player:{ready,state:playerState,clock,duration,follow,error:playerError,videoId:'NrzbZaSMa_k'},calibration:'K=(log10(P watts)-6)/10; geometry illustrative; song flight uses timestamp cues from supplied transcript; future speculative',collectors:{planet:panels.filter(p=>p.visible).length,stellar:swarms.filter(p=>p.visible).length,galactic:nodes.filter(p=>p.visible).length}}}
- apply();return {group,attachView,update,inspect,tap};
+ function inspect(){return {world:'kardashev',mode:modes[mode],amount,distanceRatio:dist,relativeFlux:1/(dist*dist),parallax:{baselineX,angles:parallaxAngles(baselineX)},cue,claudia:claudia.inspect(),player:{ready,state:playerState,clock,duration,follow,error:playerError,videoId:'NrzbZaSMa_k'},clockSampling:{sampleClock,sampleRate,clockLocked},calibration:'K=(log10(P watts)-6)/10; geometry illustrative; song flight uses timestamp cues from supplied transcript; future speculative',collectors:{planet:panels.filter(p=>p.visible).length,stellar:swarms.filter(p=>p.visible).length,galactic:nodes.filter(p=>p.visible).length}}}
+ apply();return {group,attachView,update,inspect,tap,afterRender:()=>claudia.afterRender()};
 }
